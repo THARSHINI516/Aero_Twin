@@ -1,0 +1,15 @@
+# AeroTwin backend dependencies (Week 1)
+# Install with:
+#   python -m pip install -r requirements.txt
+# If your network uses a proxy with self-signed certificates, add:
+#   --trusted-host pypi.org --trusted-host files.pythonhosted.org
+
+numpy>=1.24
+torch>=2.0        # CPU build is sufficient for Week 1
+
+# Week 2: Physics-Informed Neural Network
+deepxde>=1.11     # PINN library; run with PyTorch backend (DDE_BACKEND=pytorch)
+
+# Day 4: LS94 real-data loaders
+openpyxl>=3.1      # reads coordinates_LS94.xlsx (blade profile)
+xlrd>=2.0          # reads tests_list.xls (test conditions)

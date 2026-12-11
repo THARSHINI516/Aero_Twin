@@ -1,0 +1,117 @@
+/* AeroTwin – global styles (Week 1) */
+:root {
+  --bg: #0b1220;
+  --panel: #121b2c;
+  --panel-2: #0e1626;
+  --border: #22304a;
+  --text: #e6ecf5;
+  --muted: #8fa3bf;
+  --accent: #4da3ff;
+  --accent-2: #7ee0b0;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.app { display: flex; flex-direction: column; height: 100vh; }
+
+.app-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 22px;
+  background: var(--panel);
+  border-bottom: 1px solid var(--border);
+}
+
+.app-header h1 { font-size: 1.15rem; margin: 0; font-weight: 600; }
+.app-header .subtitle { color: var(--muted); font-size: 0.85rem; }
+.logo-dot {
+  width: 14px; height: 14px; border-radius: 50%;
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  box-shadow: 0 0 10px var(--accent);
+}
+
+.app-main { flex: 1; display: flex; min-height: 0; }
+
+.app-footer {
+  padding: 8px 22px;
+  color: var(--muted);
+  font-size: 0.75rem;
+  background: var(--panel);
+  border-top: 1px solid var(--border);
+}
+
+/* Dashboard grid: 3D viewer (left) + control panel (right) */
+.dashboard {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 14px;
+  padding: 14px;
+  min-height: 0;
+}
+
+.viewer-card, .controls-card, .info-card {
+  background: var(--panel-2);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.card-title {
+  margin: 0;
+  padding: 10px 14px;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  border-bottom: 1px solid var(--border);
+}
+
+.viewer-card { display: flex; flex-direction: column; }
+
+/* Right column: stack of panels */
+.side-column {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-height: 0;
+  overflow-y: auto;
+}
+
+.control-row {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 10px 14px;
+}
+
+.control-row label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  color: var(--text);
+}
+
+.control-row input[type='range'] { width: 100%; accent-color: var(--accent); }
+
+.readout {
+  padding: 12px 14px;
+  font-size: 0.9rem;
+  color: var(--accent-2);
+}
+
+.info-card p { margin: 0; padding: 10px 14px; font-size: 0.8rem; color: var(--muted); line-height: 1.5; }
+
+canvas { display: block; }
+
+@media (max-width: 900px) {
+  .dashboard { grid-template-columns: 1fr; }
+}
