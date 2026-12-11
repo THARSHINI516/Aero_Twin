@@ -1,0 +1,30 @@
+# AeroTwin — Day 2 Task: Backend Setup
+
+Continue developing the AeroTwin project.
+
+Today's objective is to configure and initialize the FastAPI backend.
+
+Requirements:
+
+1. Inspect the existing backend structure before making changes.
+2. Configure the Python environment and dependencies.
+3. Set up the FastAPI application entry point.
+4. Configure CORS to allow communication with the React frontend.
+5. Create a health-check endpoint:
+   GET /health
+6. Return a JSON response containing:
+   - Application name: AeroTwin
+   - Status: healthy
+   - Backend framework: FastAPI
+7. Enable Swagger API documentation at /docs.
+8. Configure basic error handling and application logging.
+9. Avoid duplicating existing modules or overwriting completed functionality.
+10. Add tests for the health endpoint and application initialization.
+11. Run the backend tests and verify that the application starts successfully.
+
+At the end, provide a report containing:
+- Files created and modified
+- Dependencies installed
+- API endpoint details
+- Test results
+- Any remaining issues
