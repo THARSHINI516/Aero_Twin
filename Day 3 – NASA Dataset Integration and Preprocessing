@@ -1,0 +1,69 @@
+# Day 3 – NASA Dataset Integration and Preprocessing
+
+## Project
+**AeroTwin – NASA EEE-HPT Digital Twin Using Physics-Informed Neural Networks (PINNs)**
+
+## 1. Objective
+The objective of Day 3 was to explore and organize the NASA datasets required for the AeroTwin project and establish the foundation for dataset loading, validation and preprocessing.
+
+## 2. Datasets Identified
+
+### NASA EEE-HPT CFD Dataset
+- Contains High Pressure Turbine computational fluid dynamics data.
+- Used to study turbine blade geometry, flow properties and thermal behaviour.
+
+### NASA EEE Geometry and Boundary Conditions
+- Contains turbine geometry and related configuration information.
+- Used for understanding the turbine structure and simulation setup.
+
+### NASA Film Cooling IR Dataset
+- Contains infrared temperature measurements and film cooling effectiveness data.
+- Used for studying cooling behaviour.
+
+### LS94 Film-Cooled Turbine Cascade Database
+- Contains experimental turbine cascade measurements.
+- Used for additional heat-transfer and film-cooling analysis.
+
+## 3. Dataset Processing
+
+The dataset preparation process includes:
+
+- Identifying available dataset formats.
+- Organizing datasets into separate directories.
+- Loading structured data using Python.
+- Checking missing values and duplicate records.
+- Identifying relevant temperature, pressure and coordinate fields.
+- Preserving original units and dataset information.
+
+## 4. Technologies Used
+
+- Python
+- NumPy
+- Pandas
+- SciPy
+- FastAPI
+
+## 5. Expected Dataset Organization
+
+```text
+backend/
+└── data/
+    ├── raw/
+    │   ├── nasa_eee/
+    │   ├── nasa_film_cooling/
+    │   └── ls94/
+    └── processed/
+```
+
+## 6. Outcome
+
+Identified the primary NASA datasets required for AeroTwin and established the data organization and preprocessing approach for future PINN model development.
+
+## 7. Next Step
+
+Continue dataset validation, preprocessing and preparation of the data required for PINN training.
+
+---
+
+**Project:** AeroTwin  
+**Progress:** Day 3
