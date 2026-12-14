@@ -1,0 +1,47 @@
+# AeroTwin — Day 3 : NASA Dataset Ingestion
+
+Continue the existing AeroTwin project.
+
+Today's objective is to implement the initial NASA dataset ingestion and validation pipeline.
+
+Requirements:
+
+1. Inspect the existing backend architecture and dataset folders before making changes.
+2. Identify the available NASA datasets:
+   - NASA EEE-HPT CFD dataset
+   - NASA EEE Geometry and Boundary Conditions
+   - NASA Film Cooling IR dataset
+   - LS94 Film-Cooled Turbine Cascade Database
+3. Inspect the available files and identify their formats, columns, units and structure.
+4. Create modular data-loading utilities using Python, NumPy and Pandas.
+5. Implement separate loaders for each supported dataset.
+6. Add validation for:
+   - Missing values
+   - Duplicate records
+   - Column names
+   - Data types
+   - Invalid numerical values
+7. Preserve the original measurement units. Do not combine datasets with different coordinate systems or physical configurations.
+8. Generate dataset metadata containing:
+   - Dataset name
+   - File name
+   - Number of rows and columns
+   - Available variables
+   - Units, wherever known
+   - Missing-value count
+   - Validation status
+9. Save validation reports in an appropriate backend data or reports folder.
+10. Add unit tests for the loaders and validation utilities.
+11. Do not fabricate missing data or assume unknown units.
+12. Do not overwrite existing working loaders or preprocessing modules.
+
+Run the relevant backend tests.
+
+Final report:
+- Datasets inspected
+- Files and formats identified
+- Loaders implemented
+- Validation results
+- Files created and modified
+- Test results
+- Remaining limitations
