@@ -1,0 +1,82 @@
+# Day 4 – PINN Mathematical Modelling
+
+## Project
+AeroTwin – NASA EEE-HPT Digital Twin Using Physics-Informed Neural Networks (PINNs)
+
+## 1. Objective
+To establish the mathematical foundation for applying Physics-Informed Neural Networks to turbine blade thermal modelling.
+
+## 2. Introduction to PINNs
+Physics-Informed Neural Networks combine neural networks with mathematical equations governing physical systems. They use both available data and physical constraints during model training.
+
+## 3. Heat Transfer Equation
+The heat equation describes the temperature distribution within a material.
+
+General transient heat equation:
+
+ρCp ∂T/∂t = k∇²T + Q
+
+Where:
+- ρ = Material density
+- Cp = Specific heat capacity
+- T = Temperature
+- t = Time
+- k = Thermal conductivity
+- Q = Heat generation per unit volume
+
+## 4. Steady-State Heat Equation
+For steady-state conditions without internal heat generation:
+
+∇²T = 0
+
+This is the Laplace equation.
+
+## 5. PINN Model Structure
+
+**Input variables:**
+- Spatial coordinates of the turbine blade.
+
+**Output variable:**
+- Predicted temperature distribution.
+
+**Model components:**
+- Neural network
+- Governing physical equation
+- Boundary conditions
+- Training data
+- Physics-based loss function
+
+## 6. Physics-Informed Loss Function
+
+The total training loss can be represented as:
+
+L_total = w_data L_data + w_pde L_pde + w_bc L_bc
+
+Where:
+- L_data = Data loss
+- L_pde = Governing equation residual loss
+- L_bc = Boundary condition loss
+- w_data, w_pde and w_bc = Loss weights
+
+## 7. Boundary Conditions
+
+The model considers relevant thermal boundary conditions, such as:
+
+- Dirichlet boundary condition: specified temperature.
+- Neumann boundary condition: specified heat flux.
+- Robin boundary condition: convective heat transfer.
+
+The appropriate boundary conditions depend on the available NASA dataset and physical problem.
+
+## 8. Expected Outcome
+
+Establish the mathematical formulation required for developing a PINN-based thermal modelling framework for the AeroTwin project.
+
+## 9. Next Step
+
+Develop and organize the PINN model architecture and connect the mathematical formulation with the backend implementation.
+
+---
+
+**Project:** AeroTwin  
+**Progress:** Day 4
