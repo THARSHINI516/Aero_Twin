@@ -1,0 +1,30 @@
+# ─── Web framework ──────────────────────────────────────────────────────────────
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+python-multipart==0.0.9
+
+# ─── Configuration & validation ─────────────────────────────────────────────────
+pydantic==2.7.1
+pydantic-settings==2.2.1
+python-dotenv==1.0.1
+
+# ─── Scientific computing ───────────────────────────────────────────────────────
+numpy==1.26.4
+scipy==1.13.0
+pandas==2.2.2
+
+# ─── Deep learning ──────────────────────────────────────────────────────────────
+torch==2.3.0
+# deepxde is installed separately; pin to a compatible version:
+deepxde==1.11.1
+
+# ─── Database ───────────────────────────────────────────────────────────────────
+sqlalchemy==2.0.30
+aiosqlite==0.20.0          # async SQLite driver for SQLAlchemy
+
+# ─── HTTP client (for integration tests / external data) ────────────────────────
+httpx==0.27.0
+
+# ─── Testing ────────────────────────────────────────────────────────────────────
+pytest==8.2.0
+pytest-asyncio==0.23.6

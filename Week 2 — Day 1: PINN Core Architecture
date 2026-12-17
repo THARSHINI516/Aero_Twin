@@ -1,0 +1,27 @@
+# Week 2 — Day 1: PINN Core Architecture
+
+## Overview
+Implemented the foundational neural network architecture for the AeroTwin project using PyTorch.
+
+## Work Completed
+- Developed reusable neural network components.
+- Implemented custom activation functions.
+- Added weight initialization techniques.
+- Configured network layers and architecture.
+- Updated the required project dependencies.
+
+## Files Uploaded
+- `backend/app/pinn/__init__.py`
+- `backend/app/pinn/activations.py`
+- `backend/app/pinn/initialization.py`
+- `backend/app/pinn/architecture.py`
+- `backend/requirements.txt`
+
+## Technologies Used
+- Python
+- PyTorch
+- NumPy
+
+## Outcome
+Successfully established the core neural network components that will serve as the foundation for building and training PINN models in AeroTwin.
+
