@@ -1,0 +1,36 @@
+# Week 2 — Day 2: PINN Mathematical Formulation
+
+## Overview
+Implemented the mathematical foundation of the AeroTwin PINN model, including heat equation formulation, boundary conditions and physics-based loss functions.
+
+## Work Completed
+- Implemented heat equation residual calculations.
+- Defined coordinate systems and normalization methods.
+- Added Dirichlet, Neumann and Robin boundary conditions.
+- Implemented physics-based loss functions.
+- Created problem definitions for different NASA datasets.
+- Added initial-condition handling for steady-state problems.
+
+## Files to Upload
+
+```text
+backend/app/pinn/__init__.py
+backend/app/pinn/coordinate_system.py
+backend/app/pinn/heat_equation.py
+backend/app/pinn/boundary_conditions.py
+backend/app/pinn/initial_conditions.py
+backend/app/pinn/physics_loss.py
+backend/app/pinn/problem_definition.py
+backend/tests/test_heat_equation.py
+backend/tests/test_boundary_conditions.py
+backend/tests/test_physics_loss.py
+```
+
+## Technologies Used
+- Python
+- PyTorch
+- NumPy
+- SciPy
+
+## Outcome
+Established the mathematical and physics-based foundation required for PINN training by combining heat equation residuals, boundary conditions and data-driven loss functions.
