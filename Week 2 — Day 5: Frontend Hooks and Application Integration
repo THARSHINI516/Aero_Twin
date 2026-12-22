@@ -1,0 +1,39 @@
+# Week 2 — Day 5: Frontend Hooks and Application Integration
+
+## Overview
+Worked on improving the AeroTwin application by updating backend modules, developing reusable frontend hooks and integrating application pages.
+
+## Work Completed
+- Updated the backend application modules.
+- Developed and updated reusable frontend hooks.
+- Improved frontend page components.
+- Integrated application functionality across different pages.
+- Improved the connection between frontend components and backend services.
+- Continued refining the AeroTwin user interface and application structure.
+
+## Files Uploaded
+
+### Backend Application
+```text
+backend/app/
+```
+
+### Frontend Hooks
+```text
+frontend/src/hooks/
+```
+
+### Frontend Pages
+```text
+frontend/src/pages/
+```
+
+## Technologies Used
+- Python
+- FastAPI
+- React
+- JavaScript
+- PyTorch
+
+## Outcome
+Improved the overall application structure by updating backend functionality, developing reusable frontend hooks and refining the user interface of the AeroTwin Digital Twin application.
