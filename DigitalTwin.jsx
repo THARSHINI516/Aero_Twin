@@ -95,7 +95,7 @@ export default function DigitalTwin() {
           {/* 3D canvas viewer */}
           <BladeRowViewer
             visibility={visibility}
-            heatData={showHeatmap && !heatLoading ? heatData?.blades : null}
+            showHeatmap={showHeatmap}
             className="w-full"
           />
 
