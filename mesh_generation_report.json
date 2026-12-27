@@ -1,0 +1,272 @@
+{
+  "tool": "pyiges 0.4.0 + geomdl 5.5.1",
+  "tessellation_method": "NURBS surface evaluation (geomdl) + grid triangulation",
+  "coordinate_note": "Stage1 IGES in INCHES (original); Stage2 IGES in MM (STL frame).",
+  "label_swap_applied": true,
+  "blades": [
+    {
+      "blade_row": "Stator_1",
+      "source_file": "C:\\Users\\tharshini\\Downloads\\EEE_Files\\EEE_Files\\CAD_files\\hpt_stage1_rotor.igs",
+      "file_label": "hpt_stage1_rotor.igs (mislabelled \u2014 actually Stator1)",
+      "units": "INCHES",
+      "scale_to_mm": 25.4,
+      "delta": 0.005,
+      "note": "IBM CADAM 1994 export. INCHES \u00d7 25.4 = solver mm.",
+      "output_file": "C:\\Users\\tharshini\\Desktop\\AeroTwin\\backend\\data\\thermal\\meshes\\stator1.stl",
+      "status": "SUCCESS",
+      "surfaces_found": 1,
+      "surfaces_tessellated": 1,
+      "tessellation_errors": [],
+      "total_triangles": 79202,
+      "total_vertices": 237606,
+      "iges_bbox_inches": null,
+      "mesh_bbox_mm": null,
+      "identity_verified": true,
+      "identity_note": "X range [6305.8, 6340.5] mm matches expected [6305.0, 6341.0] mm",
+      "mesh_stl_info": {
+        "n_triangles": 79202,
+        "n_vertices_with_dups": 237606,
+        "x_range": [
+          248.259521484375,
+          249.62599182128906
+        ],
+        "y_range": [
+          -2.436800241470337,
+          0.06482347100973129
+        ],
+        "z_range": [
+          12.371100425720215,
+          14.51830005645752
+        ],
+        "size_bytes": 3960184
+      },
+      "iges_bbox_original_units": {
+        "X": [
+          248.25951870947858,
+          249.62599506450493
+        ],
+        "Y": [
+          -2.436800213220974,
+          0.06482347161771898
+        ],
+        "Z": [
+          12.371099999999997,
+          14.518300000000004
+        ],
+        "unit": "INCHES"
+      },
+      "bbox_mm": {
+        "X": [
+          6305.791775220756,
+          6340.500274638425
+        ],
+        "Y": [
+          -61.89472541581274,
+          1.646516179090062
+        ],
+        "Z": [
+          314.2259399999999,
+          368.76482000000004
+        ]
+      }
+    },
+    {
+      "blade_row": "Rotor_1",
+      "source_file": "C:\\Users\\tharshini\\Downloads\\EEE_Files\\EEE_Files\\CAD_files\\hpt_stage1_vane.igs",
+      "file_label": "hpt_stage1_vane.igs (mislabelled \u2014 actually Rotor1)",
+      "units": "INCHES",
+      "scale_to_mm": 25.4,
+      "delta": 0.005,
+      "note": "IBM CADAM 1994 export. INCHES \u00d7 25.4 = solver mm.",
+      "output_file": "C:\\Users\\tharshini\\Desktop\\AeroTwin\\backend\\data\\thermal\\meshes\\rotor1.stl",
+      "status": "SUCCESS",
+      "surfaces_found": 1,
+      "surfaces_tessellated": 1,
+      "tessellation_errors": [],
+      "total_triangles": 79202,
+      "total_vertices": 237606,
+      "iges_bbox_inches": null,
+      "mesh_bbox_mm": null,
+      "identity_verified": true,
+      "identity_note": "X range [6350.6, 6379.7] mm matches expected [6349.0, 6381.0] mm",
+      "mesh_stl_info": {
+        "n_triangles": 79202,
+        "n_vertices_with_dups": 237606,
+        "x_range": [
+          250.0231170654297,
+          251.16856384277344
+        ],
+        "y_range": [
+          -0.8008006811141968,
+          0.4111560583114624
+        ],
+        "z_range": [
+          12.711000442504883,
+          14.420000076293945
+        ],
+        "size_bytes": 3960184
+      },
+      "iges_bbox_original_units": {
+        "X": [
+          250.0231243221527,
+          251.16856289597044
+        ],
+        "Y": [
+          -0.8008006917107113,
+          0.4111560592825245
+        ],
+        "Z": [
+          12.710999999999997,
+          14.420000000000005
+        ],
+        "unit": "INCHES"
+      },
+      "bbox_mm": {
+        "X": [
+          6350.587357782679,
+          6379.681497557649
+        ],
+        "Y": [
+          -20.340337569452068,
+          10.443363905776122
+        ],
+        "Z": [
+          322.8593999999999,
+          366.2680000000001
+        ]
+      }
+    },
+    {
+      "blade_row": "Stator_2",
+      "source_file": "C:\\Users\\tharshini\\Downloads\\EEE_Files\\EEE_Files\\CAD_files\\hpt_stage2_vane.IGS",
+      "file_label": "hpt_stage2_vane.IGS (Stator2, label correct)",
+      "units": "MM",
+      "scale_to_mm": 1.0,
+      "delta": 0.005,
+      "note": "SolidWorks 2016 export. Units = MM (STL frame, not solver).",
+      "output_file": "C:\\Users\\tharshini\\Desktop\\AeroTwin\\backend\\data\\thermal\\meshes\\stator2.stl",
+      "status": "SUCCESS",
+      "surfaces_found": 2,
+      "surfaces_tessellated": 2,
+      "tessellation_errors": [],
+      "total_triangles": 158404,
+      "total_vertices": 475212,
+      "iges_bbox_inches": null,
+      "mesh_bbox_mm": null,
+      "identity_verified": true,
+      "identity_note": "X range [96.6, 148.8] mm matches expected [96.0, 150.0] mm",
+      "mesh_stl_info": {
+        "n_triangles": 158404,
+        "n_vertices_with_dups": 475212,
+        "x_range": [
+          96.59969329833984,
+          148.82162475585938
+        ],
+        "y_range": [
+          -52.767520904541016,
+          5.8212995529174805
+        ],
+        "z_range": [
+          293.6537170410156,
+          397.8216247558594
+        ],
+        "size_bytes": 7920284
+      },
+      "iges_bbox_original_units": {
+        "X": [
+          96.59969440770338,
+          148.821621939
+        ],
+        "Y": [
+          -52.76752022632613,
+          5.821299487968749
+        ],
+        "Z": [
+          293.6537027799999,
+          397.8216355420002
+        ],
+        "unit": "MM"
+      },
+      "bbox_mm": {
+        "X": [
+          96.59969440770338,
+          148.821621939
+        ],
+        "Y": [
+          -52.76752022632613,
+          5.821299487968749
+        ],
+        "Z": [
+          293.6537027799999,
+          397.8216355420002
+        ]
+      }
+    },
+    {
+      "blade_row": "Rotor_2",
+      "source_file": "C:\\Users\\tharshini\\Downloads\\EEE_Files\\EEE_Files\\CAD_files\\hpt_stage2_rotor.IGS",
+      "file_label": "hpt_stage2_rotor.IGS (Rotor2, label correct)",
+      "units": "MM",
+      "scale_to_mm": 1.0,
+      "delta": 0.005,
+      "note": "SolidWorks 2016 export. Units = MM (STL frame, not solver).",
+      "output_file": "C:\\Users\\tharshini\\Desktop\\AeroTwin\\backend\\data\\thermal\\meshes\\rotor2.stl",
+      "status": "SUCCESS",
+      "surfaces_found": 2,
+      "surfaces_tessellated": 2,
+      "tessellation_errors": [],
+      "total_triangles": 158404,
+      "total_vertices": 475212,
+      "iges_bbox_inches": null,
+      "mesh_bbox_mm": null,
+      "identity_verified": true,
+      "identity_note": "X range [158.7, 192.3] mm matches expected [157.0, 194.0] mm",
+      "mesh_stl_info": {
+        "n_triangles": 158404,
+        "n_vertices_with_dups": 475212,
+        "x_range": [
+          158.73838806152344,
+          192.29502868652344
+        ],
+        "y_range": [
+          -19.17626953125,
+          12.349944114685059
+        ],
+        "z_range": [
+          293.09820556640625,
+          398.5810241699219
+        ],
+        "size_bytes": 7920284
+      },
+      "iges_bbox_original_units": {
+        "X": [
+          158.73838905427678,
+          192.2950236809423
+        ],
+        "Y": [
+          -19.176270223560305,
+          12.349944118156547
+        ],
+        "Z": [
+          293.0981952939999,
+          398.5810372320002
+        ],
+        "unit": "MM"
+      },
+      "bbox_mm": {
+        "X": [
+          158.73838905427678,
+          192.2950236809423
+        ],
+        "Y": [
+          -19.176270223560305,
+          12.349944118156547
+        ],
+        "Z": [
+          293.0981952939999,
+          398.5810372320002
+        ]
+      }
+    }
+  ]
+}

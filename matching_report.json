@@ -1,0 +1,94 @@
+{
+  "Stator_1": {
+    "blade_row": "Stator_1",
+    "coordinate_frame": "solver mm (IGES_inches * 25.4)",
+    "n_load_points": 640,
+    "n_mesh_vertices": 237606,
+    "n_mesh_triangles": 79202,
+    "mesh_x_range_mm": [
+      6305.7919921875,
+      6340.5
+    ],
+    "mean_distance_mm": 0.45518656506884936,
+    "median_distance_mm": 0.38398307946655774,
+    "p95_distance_mm": 1.0280483775376403,
+    "max_distance_mm": 1.3327147517452933,
+    "pct_within": {
+      "1": 94.6875,
+      "2": 100.0,
+      "5": 100.0,
+      "10": 100.0,
+      "20": 100.0
+    },
+    "status": "MATCHED"
+  },
+  "Rotor_1": {
+    "blade_row": "Rotor_1",
+    "coordinate_frame": "solver mm (IGES_inches * 25.4)",
+    "n_load_points": 640,
+    "n_mesh_vertices": 237606,
+    "n_mesh_triangles": 79202,
+    "mesh_x_range_mm": [
+      6350.5869140625,
+      6379.681640625
+    ],
+    "mean_distance_mm": 0.19552604313743766,
+    "median_distance_mm": 0.1850715427666998,
+    "p95_distance_mm": 0.35359805120093624,
+    "max_distance_mm": 0.45716416402726756,
+    "pct_within": {
+      "1": 100.0,
+      "2": 100.0,
+      "5": 100.0,
+      "10": 100.0,
+      "20": 100.0
+    },
+    "status": "MATCHED"
+  },
+  "Stator_2": {
+    "blade_row": "Stator_2",
+    "coordinate_frame": "SolidWorks mm frame (X-=6305.49, RT unchanged)",
+    "n_load_points": 640,
+    "n_mesh_vertices": 475212,
+    "n_mesh_triangles": 158404,
+    "mesh_x_range_mm": [
+      96.59969329833984,
+      148.82162475585938
+    ],
+    "mean_distance_mm": 1.1477724086503784,
+    "median_distance_mm": 0.9522155917330226,
+    "p95_distance_mm": 2.87597376994701,
+    "max_distance_mm": 3.776106120595712,
+    "pct_within": {
+      "1": 54.53125,
+      "2": 88.28125,
+      "5": 100.0,
+      "10": 100.0,
+      "20": 100.0
+    },
+    "status": "MATCHED"
+  },
+  "Rotor_2": {
+    "blade_row": "Rotor_2",
+    "coordinate_frame": "SolidWorks mm frame (X-=6305.49, RT unchanged)",
+    "n_load_points": 640,
+    "n_mesh_vertices": 475212,
+    "n_mesh_triangles": 158404,
+    "mesh_x_range_mm": [
+      158.73838806152344,
+      192.29502868652344
+    ],
+    "mean_distance_mm": 0.2613651882700737,
+    "median_distance_mm": 0.23230974619356054,
+    "p95_distance_mm": 0.47881653889024267,
+    "max_distance_mm": 0.613848001724569,
+    "pct_within": {
+      "1": 100.0,
+      "2": 100.0,
+      "5": 100.0,
+      "10": 100.0,
+      "20": 100.0
+    },
+    "status": "MATCHED"
+  }
+}

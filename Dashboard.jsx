@@ -6,6 +6,7 @@ import MetricCard from '../components/common/MetricCard'
 import ModelStatusRow from '../components/dashboard/ModelStatusRow'
 import R2ComparisonChart from '../components/charts/R2ComparisonChart'
 import MAEComparisonChart from '../components/charts/MAEComparisonChart'
+import CFDBenchmarkSection from '../components/charts/CFDBenchmarkChart'
 import ScientificLimitations from '../components/common/ScientificLimitations'
 import LoadingSpinner from '../components/common/LoadingSpinner'
 import ErrorState from '../components/common/ErrorState'
@@ -97,6 +98,11 @@ export default function Dashboard() {
             </div>
           ))}
         </div>
+      </div>
+
+      {/* CFD Benchmark — Week 4 deliverable */}
+      <div className="card">
+        <CFDBenchmarkSection />
       </div>
 
       {/* Scientific limitations */}
