@@ -1,0 +1,52 @@
+[
+  {
+    "epoch": 1,
+    "phase": "train",
+    "loss_total": 0.7438322305679321,
+    "loss_data": 0.37191611528396606,
+    "loss_pde": 0.0,
+    "loss_bc": 0.37191611528396606,
+    "mae": 0.0,
+    "rmse": 0.0
+  },
+  {
+    "epoch": 2,
+    "phase": "train",
+    "loss_total": 0.6500059366226196,
+    "loss_data": 0.3250029683113098,
+    "loss_pde": 0.0,
+    "loss_bc": 0.3250029683113098,
+    "mae": 0.0,
+    "rmse": 0.0
+  },
+  {
+    "epoch": 3,
+    "phase": "train",
+    "loss_total": 0.5661125779151917,
+    "loss_data": 0.2830562889575958,
+    "loss_pde": 0.0,
+    "loss_bc": 0.2830562889575958,
+    "mae": 0.0,
+    "rmse": 0.0
+  },
+  {
+    "epoch": 4,
+    "phase": "train",
+    "loss_total": 0.4921022057533264,
+    "loss_data": 0.2460511028766632,
+    "loss_pde": 0.0,
+    "loss_bc": 0.2460511028766632,
+    "mae": 0.0,
+    "rmse": 0.0
+  },
+  {
+    "epoch": 5,
+    "phase": "train",
+    "loss_total": 0.4277407228946686,
+    "loss_data": 0.2138703614473343,
+    "loss_pde": 0.0,
+    "loss_bc": 0.2138703614473343,
+    "mae": 0.0,
+    "rmse": 0.0
+  }
+]
