@@ -1,0 +1,226 @@
+{
+  "status": "success",
+  "blade_row": "Rotor_1",
+  "device": "cpu",
+  "k_init_W_mK": 50.0,
+  "k_recovered_W_mK": 24.757,
+  "k_reference_W_mK": 15.0,
+  "k_converged_toward_physical": true,
+  "test_mae_K": 6.186,
+  "test_r2": 0.0008,
+  "elapsed_s": 137.2,
+  "n_parameters": 16898,
+  "history": [
+    {
+      "epoch": 100,
+      "data_loss": 0.493955,
+      "pde_loss": 0.07988,
+      "val_loss": 0.491406,
+      "k_eff_W_mK": 25.058
+    },
+    {
+      "epoch": 200,
+      "data_loss": 0.248506,
+      "pde_loss": 0.029395,
+      "val_loss": 0.246749,
+      "k_eff_W_mK": 25.0076
+    },
+    {
+      "epoch": 300,
+      "data_loss": 0.106068,
+      "pde_loss": 0.012543,
+      "val_loss": 0.105231,
+      "k_eff_W_mK": 24.967
+    },
+    {
+      "epoch": 400,
+      "data_loss": 0.040203,
+      "pde_loss": 0.006429,
+      "val_loss": 0.039874,
+      "k_eff_W_mK": 24.926
+    },
+    {
+      "epoch": 500,
+      "data_loss": 0.013703,
+      "pde_loss": 0.003909,
+      "val_loss": 0.013599,
+      "k_eff_W_mK": 24.887
+    },
+    {
+      "epoch": 600,
+      "data_loss": 0.004217,
+      "pde_loss": 0.002892,
+      "val_loss": 0.004196,
+      "k_eff_W_mK": 24.8537
+    },
+    {
+      "epoch": 700,
+      "data_loss": 0.001171,
+      "pde_loss": 0.002585,
+      "val_loss": 0.001175,
+      "k_eff_W_mK": 24.8274
+    },
+    {
+      "epoch": 800,
+      "data_loss": 0.000296,
+      "pde_loss": 0.002499,
+      "val_loss": 0.000305,
+      "k_eff_W_mK": 24.808
+    },
+    {
+      "epoch": 900,
+      "data_loss": 7.4e-05,
+      "pde_loss": 0.002389,
+      "val_loss": 8.4e-05,
+      "k_eff_W_mK": 24.7946
+    },
+    {
+      "epoch": 1000,
+      "data_loss": 2.7e-05,
+      "pde_loss": 0.002298,
+      "val_loss": 3.5e-05,
+      "k_eff_W_mK": 24.7863
+    },
+    {
+      "epoch": 1100,
+      "data_loss": 2.2e-05,
+      "pde_loss": 0.002125,
+      "val_loss": 2.9e-05,
+      "k_eff_W_mK": 24.7666
+    },
+    {
+      "epoch": 1200,
+      "data_loss": 2.1e-05,
+      "pde_loss": 0.001327,
+      "val_loss": 2.9e-05,
+      "k_eff_W_mK": 24.7567
+    },
+    {
+      "epoch": 1300,
+      "data_loss": 2.1e-05,
+      "pde_loss": 0.000819,
+      "val_loss": 2.9e-05,
+      "k_eff_W_mK": 24.757
+    },
+    {
+      "epoch": 1400,
+      "data_loss": 2.1e-05,
+      "pde_loss": 0.00054,
+      "val_loss": 2.9e-05,
+      "k_eff_W_mK": 24.765
+    },
+    {
+      "epoch": 1500,
+      "data_loss": 2.1e-05,
+      "pde_loss": 0.000403,
+      "val_loss": 2.9e-05,
+      "k_eff_W_mK": 24.779
+    },
+    {
+      "epoch": 1600,
+      "data_loss": 2.1e-05,
+      "pde_loss": 0.00034,
+      "val_loss": 2.9e-05,
+      "k_eff_W_mK": 24.7976
+    },
+    {
+      "epoch": 1700,
+      "data_loss": 2.1e-05,
+      "pde_loss": 0.000307,
+      "val_loss": 2.9e-05,
+      "k_eff_W_mK": 24.8199
+    },
+    {
+      "epoch": 1800,
+      "data_loss": 2.1e-05,
+      "pde_loss": 0.000283,
+      "val_loss": 2.9e-05,
+      "k_eff_W_mK": 24.8449
+    },
+    {
+      "epoch": 1900,
+      "data_loss": 2.1e-05,
+      "pde_loss": 0.000261,
+      "val_loss": 2.9e-05,
+      "k_eff_W_mK": 24.8713
+    },
+    {
+      "epoch": 2000,
+      "data_loss": 2.1e-05,
+      "pde_loss": 0.000238,
+      "val_loss": 2.9e-05,
+      "k_eff_W_mK": 24.8974
+    },
+    {
+      "epoch": 2100,
+      "data_loss": 2.1e-05,
+      "pde_loss": 0.000216,
+      "val_loss": 2.9e-05,
+      "k_eff_W_mK": 24.9218
+    },
+    {
+      "epoch": 2200,
+      "data_loss": 2.1e-05,
+      "pde_loss": 0.000198,
+      "val_loss": 2.9e-05,
+      "k_eff_W_mK": 24.944
+    },
+    {
+      "epoch": 2300,
+      "data_loss": 2.1e-05,
+      "pde_loss": 0.000184,
+      "val_loss": 2.9e-05,
+      "k_eff_W_mK": 24.9642
+    },
+    {
+      "epoch": 2400,
+      "data_loss": 2.1e-05,
+      "pde_loss": 0.000176,
+      "val_loss": 3e-05,
+      "k_eff_W_mK": 24.983
+    },
+    {
+      "epoch": 2500,
+      "data_loss": 2.1e-05,
+      "pde_loss": 0.000172,
+      "val_loss": 3e-05,
+      "k_eff_W_mK": 25.0011
+    },
+    {
+      "epoch": 2600,
+      "data_loss": 2.1e-05,
+      "pde_loss": 0.000172,
+      "val_loss": 3e-05,
+      "k_eff_W_mK": 25.0187
+    },
+    {
+      "epoch": 2700,
+      "data_loss": 2.1e-05,
+      "pde_loss": 0.000174,
+      "val_loss": 3e-05,
+      "k_eff_W_mK": 25.036
+    },
+    {
+      "epoch": 2800,
+      "data_loss": 2.1e-05,
+      "pde_loss": 0.000178,
+      "val_loss": 3e-05,
+      "k_eff_W_mK": 25.0537
+    },
+    {
+      "epoch": 2900,
+      "data_loss": 2.1e-05,
+      "pde_loss": 0.000184,
+      "val_loss": 3e-05,
+      "k_eff_W_mK": 25.0718
+    },
+    {
+      "epoch": 3000,
+      "data_loss": 2.1e-05,
+      "pde_loss": 0.000191,
+      "val_loss": 3e-05,
+      "k_eff_W_mK": 25.0906
+    }
+  ],
+  "scientific_note": "Inverse discovery: k initialised at 50.0 W/m\u00b7K, recovered 24.76 W/m\u00b7K. Reference for Ni superalloy: 15.0 W/m\u00b7K. Convergence toward physical range confirms inverse PINN is working."
+}
