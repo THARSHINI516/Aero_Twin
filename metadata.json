@@ -1,0 +1,471 @@
+{
+  "dataset_id": "eee_files",
+  "source_path": "C:\\Users\\tharshini\\Downloads\\EEE_Files\\EEE_Files",
+  "generated_at": "2026-12-04T13:37:02.866166+00:00",
+  "total_records": 20,
+  "total_rows": 0,
+  "total_rows_dropped": 0,
+  "total_warnings": 20,
+  "records": [
+    {
+      "file_key": "combustor.IGS",
+      "source_file": "C:\\Users\\tharshini\\Downloads\\EEE_Files\\EEE_Files\\CAD_files\\combustor.IGS",
+      "section": "cad_geometry",
+      "test_case_id": null,
+      "shape": [
+        0,
+        0
+      ],
+      "variables": [],
+      "units": {},
+      "rows_dropped": 0,
+      "warnings": [
+        "Non-tabular file: no physics data extracted."
+      ],
+      "extra_metadata": {
+        "component": "combustor",
+        "file_format": "IGS",
+        "size_kb": 3953.5,
+        "decodable": false,
+        "note": ".IGS file: binary/document format. Catalogued as metadata only. Use appropriate CAD/PDF tools to extract content."
+      }
+    },
+    {
+      "file_key": "combustor.STEP",
+      "source_file": "C:\\Users\\tharshini\\Downloads\\EEE_Files\\EEE_Files\\CAD_files\\combustor.STEP",
+      "section": "cad_geometry",
+      "test_case_id": null,
+      "shape": [
+        0,
+        0
+      ],
+      "variables": [],
+      "units": {},
+      "rows_dropped": 0,
+      "warnings": [
+        "Non-tabular file: no physics data extracted."
+      ],
+      "extra_metadata": {
+        "component": "combustor",
+        "file_format": "STEP",
+        "size_kb": 2098.7,
+        "decodable": false,
+        "note": ".STEP file: binary/document format. Catalogued as metadata only. Use appropriate CAD/PDF tools to extract content."
+      }
+    },
+    {
+      "file_key": "hpt.IGS",
+      "source_file": "C:\\Users\\tharshini\\Downloads\\EEE_Files\\EEE_Files\\CAD_files\\hpt.IGS",
+      "section": "cad_geometry",
+      "test_case_id": null,
+      "shape": [
+        0,
+        0
+      ],
+      "variables": [],
+      "units": {},
+      "rows_dropped": 0,
+      "warnings": [
+        "Non-tabular file: no physics data extracted."
+      ],
+      "extra_metadata": {
+        "component": "hpt_assembly",
+        "file_format": "IGS",
+        "size_kb": 203.2,
+        "decodable": false,
+        "note": ".IGS file: binary/document format. Catalogued as metadata only. Use appropriate CAD/PDF tools to extract content."
+      }
+    },
+    {
+      "file_key": "hpt.sldprt",
+      "source_file": "C:\\Users\\tharshini\\Downloads\\EEE_Files\\EEE_Files\\CAD_files\\hpt.sldprt",
+      "section": "cad_geometry",
+      "test_case_id": null,
+      "shape": [
+        0,
+        0
+      ],
+      "variables": [],
+      "units": {},
+      "rows_dropped": 0,
+      "warnings": [
+        "Non-tabular file: no physics data extracted."
+      ],
+      "extra_metadata": {
+        "component": "hpt_assembly",
+        "file_format": "SLDPRT",
+        "size_kb": 480.0,
+        "decodable": false,
+        "note": ".SLDPRT file: binary/document format. Catalogued as metadata only. Use appropriate CAD/PDF tools to extract content."
+      }
+    },
+    {
+      "file_key": "hpt.STL",
+      "source_file": "C:\\Users\\tharshini\\Downloads\\EEE_Files\\EEE_Files\\CAD_files\\hpt.STL",
+      "section": "cad_geometry",
+      "test_case_id": null,
+      "shape": [
+        0,
+        0
+      ],
+      "variables": [],
+      "units": {},
+      "rows_dropped": 0,
+      "warnings": [
+        "Non-tabular file: no physics data extracted."
+      ],
+      "extra_metadata": {
+        "component": "hpt_assembly",
+        "file_format": "STL",
+        "size_kb": 980.6,
+        "decodable": false,
+        "note": ".STL file: binary/document format. Catalogued as metadata only. Use appropriate CAD/PDF tools to extract content."
+      }
+    },
+    {
+      "file_key": "hpt_case.igs",
+      "source_file": "C:\\Users\\tharshini\\Downloads\\EEE_Files\\EEE_Files\\CAD_files\\hpt_case.igs",
+      "section": "cad_geometry",
+      "test_case_id": null,
+      "shape": [
+        0,
+        0
+      ],
+      "variables": [],
+      "units": {},
+      "rows_dropped": 0,
+      "warnings": [
+        "Non-tabular file: no physics data extracted."
+      ],
+      "extra_metadata": {
+        "component": "case",
+        "file_format": "IGS",
+        "size_kb": 20.9,
+        "decodable": false,
+        "note": ".IGS file: binary/document format. Catalogued as metadata only. Use appropriate CAD/PDF tools to extract content."
+      }
+    },
+    {
+      "file_key": "hpt_hub.igs",
+      "source_file": "C:\\Users\\tharshini\\Downloads\\EEE_Files\\EEE_Files\\CAD_files\\hpt_hub.igs",
+      "section": "cad_geometry",
+      "test_case_id": null,
+      "shape": [
+        0,
+        0
+      ],
+      "variables": [],
+      "units": {},
+      "rows_dropped": 0,
+      "warnings": [
+        "Non-tabular file: no physics data extracted."
+      ],
+      "extra_metadata": {
+        "component": "hub",
+        "file_format": "IGS",
+        "size_kb": 20.9,
+        "decodable": false,
+        "note": ".IGS file: binary/document format. Catalogued as metadata only. Use appropriate CAD/PDF tools to extract content."
+      }
+    },
+    {
+      "file_key": "hpt_stage1_rotor.igs",
+      "source_file": "C:\\Users\\tharshini\\Downloads\\EEE_Files\\EEE_Files\\CAD_files\\hpt_stage1_rotor.igs",
+      "section": "cad_geometry",
+      "test_case_id": null,
+      "shape": [
+        0,
+        0
+      ],
+      "variables": [],
+      "units": {},
+      "rows_dropped": 0,
+      "warnings": [
+        "Non-tabular file: no physics data extracted."
+      ],
+      "extra_metadata": {
+        "component": "hpt_stage1_rotor",
+        "file_format": "IGS",
+        "size_kb": 115.6,
+        "decodable": false,
+        "note": ".IGS file: binary/document format. Catalogued as metadata only. Use appropriate CAD/PDF tools to extract content."
+      }
+    },
+    {
+      "file_key": "hpt_stage1_vane.igs",
+      "source_file": "C:\\Users\\tharshini\\Downloads\\EEE_Files\\EEE_Files\\CAD_files\\hpt_stage1_vane.igs",
+      "section": "cad_geometry",
+      "test_case_id": null,
+      "shape": [
+        0,
+        0
+      ],
+      "variables": [],
+      "units": {},
+      "rows_dropped": 0,
+      "warnings": [
+        "Non-tabular file: no physics data extracted."
+      ],
+      "extra_metadata": {
+        "component": "hpt_stage1_vane",
+        "file_format": "IGS",
+        "size_kb": 113.9,
+        "decodable": false,
+        "note": ".IGS file: binary/document format. Catalogued as metadata only. Use appropriate CAD/PDF tools to extract content."
+      }
+    },
+    {
+      "file_key": "hpt_stage2_rotor.IGS",
+      "source_file": "C:\\Users\\tharshini\\Downloads\\EEE_Files\\EEE_Files\\CAD_files\\hpt_stage2_rotor.IGS",
+      "section": "cad_geometry",
+      "test_case_id": null,
+      "shape": [
+        0,
+        0
+      ],
+      "variables": [],
+      "units": {},
+      "rows_dropped": 0,
+      "warnings": [
+        "Non-tabular file: no physics data extracted."
+      ],
+      "extra_metadata": {
+        "component": "hpt_stage2_rotor",
+        "file_format": "IGS",
+        "size_kb": 111.4,
+        "decodable": false,
+        "note": ".IGS file: binary/document format. Catalogued as metadata only. Use appropriate CAD/PDF tools to extract content."
+      }
+    },
+    {
+      "file_key": "hpt_stage2_vane.IGS",
+      "source_file": "C:\\Users\\tharshini\\Downloads\\EEE_Files\\EEE_Files\\CAD_files\\hpt_stage2_vane.IGS",
+      "section": "cad_geometry",
+      "test_case_id": null,
+      "shape": [
+        0,
+        0
+      ],
+      "variables": [],
+      "units": {},
+      "rows_dropped": 0,
+      "warnings": [
+        "Non-tabular file: no physics data extracted."
+      ],
+      "extra_metadata": {
+        "component": "hpt_stage2_vane",
+        "file_format": "IGS",
+        "size_kb": 111.7,
+        "decodable": false,
+        "note": ".IGS file: binary/document format. Catalogued as metadata only. Use appropriate CAD/PDF tools to extract content."
+      }
+    },
+    {
+      "file_key": "EEE-GE-grids_BCs.docx",
+      "source_file": "C:\\Users\\tharshini\\Downloads\\EEE_Files\\EEE_Files\\EEE-GE-grids_BCs.docx",
+      "section": "documentation",
+      "test_case_id": null,
+      "shape": [
+        0,
+        0
+      ],
+      "variables": [],
+      "units": {},
+      "rows_dropped": 0,
+      "warnings": [
+        "Non-tabular file: no physics data extracted."
+      ],
+      "extra_metadata": {
+        "component": "other",
+        "file_format": "DOCX",
+        "size_kb": 36.4,
+        "decodable": false,
+        "note": ".DOCX file: binary/document format. Catalogued as metadata only. Use appropriate CAD/PDF tools to extract content."
+      }
+    },
+    {
+      "file_key": "NASA-CR-167955_EEE_HPT_GE_1982.pdf",
+      "source_file": "C:\\Users\\tharshini\\Downloads\\EEE_Files\\EEE_Files\\NASA_reports\\NASA-CR-167955_EEE_HPT_GE_1982.pdf",
+      "section": "documentation",
+      "test_case_id": null,
+      "shape": [
+        0,
+        0
+      ],
+      "variables": [],
+      "units": {},
+      "rows_dropped": 0,
+      "warnings": [
+        "Non-tabular file: no physics data extracted."
+      ],
+      "extra_metadata": {
+        "component": "hpt_assembly",
+        "file_format": "PDF",
+        "size_kb": 6983.9,
+        "decodable": false,
+        "note": ".PDF file: binary/document format. Catalogued as metadata only. Use appropriate CAD/PDF tools to extract content."
+      }
+    },
+    {
+      "file_key": "NASA-CR-167980_EEE_Propulsion_System_GE_1982.pdf",
+      "source_file": "C:\\Users\\tharshini\\Downloads\\EEE_Files\\EEE_Files\\NASA_reports\\NASA-CR-167980_EEE_Propulsion_System_GE_1982.pdf",
+      "section": "documentation",
+      "test_case_id": null,
+      "shape": [
+        0,
+        0
+      ],
+      "variables": [],
+      "units": {},
+      "rows_dropped": 0,
+      "warnings": [
+        "Non-tabular file: no physics data extracted."
+      ],
+      "extra_metadata": {
+        "component": "other",
+        "file_format": "PDF",
+        "size_kb": 2080.2,
+        "decodable": false,
+        "note": ".PDF file: binary/document format. Catalogued as metadata only. Use appropriate CAD/PDF tools to extract content."
+      }
+    },
+    {
+      "file_key": "NASA-CR-168069_EEE_Core_GE_1982.pdf",
+      "source_file": "C:\\Users\\tharshini\\Downloads\\EEE_Files\\EEE_Files\\NASA_reports\\NASA-CR-168069_EEE_Core_GE_1982.pdf",
+      "section": "documentation",
+      "test_case_id": null,
+      "shape": [
+        0,
+        0
+      ],
+      "variables": [],
+      "units": {},
+      "rows_dropped": 0,
+      "warnings": [
+        "Non-tabular file: no physics data extracted."
+      ],
+      "extra_metadata": {
+        "component": "other",
+        "file_format": "PDF",
+        "size_kb": 25956.8,
+        "decodable": false,
+        "note": ".PDF file: binary/document format. Catalogued as metadata only. Use appropriate CAD/PDF tools to extract content."
+      }
+    },
+    {
+      "file_key": "NASA-CR-168274_EEE_Combustor_GE_1984.pdf",
+      "source_file": "C:\\Users\\tharshini\\Downloads\\EEE_Files\\EEE_Files\\NASA_reports\\NASA-CR-168274_EEE_Combustor_GE_1984.pdf",
+      "section": "documentation",
+      "test_case_id": null,
+      "shape": [
+        0,
+        0
+      ],
+      "variables": [],
+      "units": {},
+      "rows_dropped": 0,
+      "warnings": [
+        "Non-tabular file: no physics data extracted."
+      ],
+      "extra_metadata": {
+        "component": "combustor",
+        "file_format": "PDF",
+        "size_kb": 15059.7,
+        "decodable": false,
+        "note": ".PDF file: binary/document format. Catalogued as metadata only. Use appropriate CAD/PDF tools to extract content."
+      }
+    },
+    {
+      "file_key": "NASA-CR-168289_EEE_HPT_GE_1984.pdf",
+      "source_file": "C:\\Users\\tharshini\\Downloads\\EEE_Files\\EEE_Files\\NASA_reports\\NASA-CR-168289_EEE_HPT_GE_1984.pdf",
+      "section": "documentation",
+      "test_case_id": null,
+      "shape": [
+        0,
+        0
+      ],
+      "variables": [],
+      "units": {},
+      "rows_dropped": 0,
+      "warnings": [
+        "Non-tabular file: no physics data extracted."
+      ],
+      "extra_metadata": {
+        "component": "hpt_assembly",
+        "file_format": "PDF",
+        "size_kb": 16219.1,
+        "decodable": false,
+        "note": ".PDF file: binary/document format. Catalogued as metadata only. Use appropriate CAD/PDF tools to extract content."
+      }
+    },
+    {
+      "file_key": "NASA-CR-168301_EEE_Combustor_GE_1984.pdf",
+      "source_file": "C:\\Users\\tharshini\\Downloads\\EEE_Files\\EEE_Files\\NASA_reports\\NASA-CR-168301_EEE_Combustor_GE_1984.pdf",
+      "section": "documentation",
+      "test_case_id": null,
+      "shape": [
+        0,
+        0
+      ],
+      "variables": [],
+      "units": {},
+      "rows_dropped": 0,
+      "warnings": [
+        "Non-tabular file: no physics data extracted."
+      ],
+      "extra_metadata": {
+        "component": "combustor",
+        "file_format": "PDF",
+        "size_kb": 20758.6,
+        "decodable": false,
+        "note": ".PDF file: binary/document format. Catalogued as metadata only. Use appropriate CAD/PDF tools to extract content."
+      }
+    },
+    {
+      "file_key": "NASA-CR-169496_EEE_Integration_GE_1982.pdf",
+      "source_file": "C:\\Users\\tharshini\\Downloads\\EEE_Files\\EEE_Files\\NASA_reports\\NASA-CR-169496_EEE_Integration_GE_1982.pdf",
+      "section": "documentation",
+      "test_case_id": null,
+      "shape": [
+        0,
+        0
+      ],
+      "variables": [],
+      "units": {},
+      "rows_dropped": 0,
+      "warnings": [
+        "Non-tabular file: no physics data extracted."
+      ],
+      "extra_metadata": {
+        "component": "other",
+        "file_format": "PDF",
+        "size_kb": 63221.2,
+        "decodable": false,
+        "note": ".PDF file: binary/document format. Catalogued as metadata only. Use appropriate CAD/PDF tools to extract content."
+      }
+    },
+    {
+      "file_key": "README_files_EEE_GE_Combustor_HPT.docx",
+      "source_file": "C:\\Users\\tharshini\\Downloads\\EEE_Files\\EEE_Files\\README_files_EEE_GE_Combustor_HPT.docx",
+      "section": "documentation",
+      "test_case_id": null,
+      "shape": [
+        0,
+        0
+      ],
+      "variables": [],
+      "units": {},
+      "rows_dropped": 0,
+      "warnings": [
+        "Non-tabular file: no physics data extracted."
+      ],
+      "extra_metadata": {
+        "component": "combustor",
+        "file_format": "DOCX",
+        "size_kb": 21.0,
+        "decodable": false,
+        "note": ".DOCX file: binary/document format. Catalogued as metadata only. Use appropriate CAD/PDF tools to extract content."
+      }
+    }
+  ]
+}
