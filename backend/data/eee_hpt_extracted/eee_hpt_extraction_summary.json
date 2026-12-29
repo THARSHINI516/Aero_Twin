@@ -1,0 +1,118 @@
+{
+  "EEE-HPT-0-SURFDATA.plt": {
+    "file": "EEE-HPT-0-SURFDATA.plt",
+    "variables": [
+      "X",
+      "Y",
+      "Z",
+      "StaticPressure[kPa]",
+      "StaticTemperature[K]",
+      "HeatFlux[Kcal/M^2/H]",
+      "Y+",
+      "WallTemperature[K]",
+      "SkinFriction",
+      "SkinFriction-X",
+      "SkinFriction-Y",
+      "SkinFriction-Z",
+      "Area-X[mm^2]",
+      "Area-Y[mm^2]",
+      "Area-Z[mm^2]",
+      "WallVelocity-X[m/s]",
+      "WallVelocity-Y[m/s]",
+      "WallVelocity-Z[m/s]"
+    ],
+    "zones": [
+      {
+        "name": "Airfoil SurfData",
+        "error": "Expected zone marker 299.0, got 357.0383 at byte 57312"
+      }
+    ]
+  },
+  "EEE-HPT-1-SURFDATA.plt": {
+    "file": "EEE-HPT-1-SURFDATA.plt",
+    "variables": [
+      "X",
+      "Y",
+      "Z",
+      "StaticPressure[kPa]",
+      "StaticTemperature[K]",
+      "HeatFlux[Kcal/M^2/H]",
+      "Y+",
+      "WallTemperature[K]",
+      "SkinFriction",
+      "SkinFriction-X",
+      "SkinFriction-Y",
+      "SkinFriction-Z",
+      "Area-X[mm^2]",
+      "Area-Y[mm^2]",
+      "Area-Z[mm^2]",
+      "WallVelocity-X[m/s]",
+      "WallVelocity-Y[m/s]",
+      "WallVelocity-Z[m/s]"
+    ],
+    "zones": [
+      {
+        "name": "Airfoil SurfData",
+        "error": "Expected zone marker 299.0, got 356.9764 at byte 57548"
+      }
+    ]
+  },
+  "EEE-HPT-2-SURFDATA.plt": {
+    "file": "EEE-HPT-2-SURFDATA.plt",
+    "variables": [
+      "X",
+      "Y",
+      "Z",
+      "StaticPressure[kPa]",
+      "StaticTemperature[K]",
+      "HeatFlux[Kcal/M^2/H]",
+      "Y+",
+      "WallTemperature[K]",
+      "SkinFriction",
+      "SkinFriction-X",
+      "SkinFriction-Y",
+      "SkinFriction-Z",
+      "Area-X[mm^2]",
+      "Area-Y[mm^2]",
+      "Area-Z[mm^2]",
+      "WallVelocity-X[m/s]",
+      "WallVelocity-Y[m/s]",
+      "WallVelocity-Z[m/s]"
+    ],
+    "zones": [
+      {
+        "name": "Airfoil SurfData",
+        "error": "Expected zone marker 299.0, got 352.4953 at byte 924076"
+      }
+    ]
+  },
+  "EEE-HPT-3-SURFDATA.plt": {
+    "file": "EEE-HPT-3-SURFDATA.plt",
+    "variables": [
+      "X",
+      "Y",
+      "Z",
+      "StaticPressure[kPa]",
+      "StaticTemperature[K]",
+      "HeatFlux[Kcal/M^2/H]",
+      "Y+",
+      "WallTemperature[K]",
+      "SkinFriction",
+      "SkinFriction-X",
+      "SkinFriction-Y",
+      "SkinFriction-Z",
+      "Area-X[mm^2]",
+      "Area-Y[mm^2]",
+      "Area-Z[mm^2]",
+      "WallVelocity-X[m/s]",
+      "WallVelocity-Y[m/s]",
+      "WallVelocity-Z[m/s]"
+    ],
+    "zones": [
+      {
+        "name": "Airfoil SurfData",
+        "error": "Expected zone marker 299.0, got 356.6407 at byte 985732"
+      }
+    ]
+  }
+}
