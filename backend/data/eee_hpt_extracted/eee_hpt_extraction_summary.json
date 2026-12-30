@@ -1,118 +1,2557 @@
 {
   "EEE-HPT-0-SURFDATA.plt": {
     "file": "EEE-HPT-0-SURFDATA.plt",
+    "blade_row": "HPT_Stator1",
+    "file_size_bytes": 1258164,
+    "eoh_pos": 1416,
+    "n_data_zones": 3,
     "variables": [
-      "X",
-      "Y",
-      "Z",
-      "StaticPressure[kPa]",
-      "StaticTemperature[K]",
-      "HeatFlux[Kcal/M^2/H]",
-      "Y+",
-      "WallTemperature[K]",
+      "X_mm",
+      "Y_mm",
+      "Z_mm",
+      "StaticPressure_kPa",
+      "StaticTemperature_K",
+      "HeatFlux_KcalM2H",
+      "Yplus",
+      "WallTemperature_K",
       "SkinFriction",
-      "SkinFriction-X",
-      "SkinFriction-Y",
-      "SkinFriction-Z",
-      "Area-X[mm^2]",
-      "Area-Y[mm^2]",
-      "Area-Z[mm^2]",
-      "WallVelocity-X[m/s]",
-      "WallVelocity-Y[m/s]",
-      "WallVelocity-Z[m/s]"
+      "SkinFriction_X",
+      "SkinFriction_Y",
+      "SkinFriction_Z",
+      "Area_X_mm2",
+      "Area_Y_mm2",
+      "Area_Z_mm2",
+      "WallVelocity_X_ms",
+      "WallVelocity_Y_ms",
+      "WallVelocity_Z_ms"
     ],
     "zones": [
       {
-        "name": "Airfoil SurfData",
-        "error": "Expected zone marker 299.0, got 357.0383 at byte 57312"
+        "zone_index": 0,
+        "zone_label": "Zone0_Wall_A",
+        "marker_byte": 1420,
+        "data_start_byte": 1852,
+        "n_pts": 6385,
+        "extra_doubles_skipped": 7,
+        "issues": [],
+        "validation": {
+          "X_mm": {
+            "actual_min": -52.938034,
+            "actual_max": 6340.210449,
+            "header_min": 6305.737793,
+            "header_max": 6340.210449,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385
+          },
+          "Y_mm": {
+            "actual_min": -61.016937,
+            "actual_max": 339.740906,
+            "header_min": -61.016937,
+            "header_max": 1.239723,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385
+          },
+          "Z_mm": {
+            "actual_min": 336.138519,
+            "actual_max": 1257.904541,
+            "header_min": 314.94635,
+            "header_max": 368.355225,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385
+          },
+          "StaticPressure_kPa": {
+            "actual_min": 682.512878,
+            "actual_max": 1587.775513,
+            "header_min": 614.723328,
+            "header_max": 1259.279175,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385
+          },
+          "StaticTemperature_K": {
+            "actual_min": -6.423698,
+            "actual_max": 1588.298096,
+            "header_min": 1570.070923,
+            "header_max": 1588.298096,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385
+          },
+          "HeatFlux_KcalM2H": {
+            "actual_min": 0.0,
+            "actual_max": 1.803903,
+            "header_min": -6.423698,
+            "header_max": 4.686914,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385
+          },
+          "Yplus": {
+            "actual_min": 0.0,
+            "actual_max": 3.635822,
+            "header_min": 0.019154,
+            "header_max": 1.803903,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385
+          },
+          "WallTemperature_K": {
+            "actual_min": -0.544681,
+            "actual_max": 3.046359,
+            "header_min": 0.0,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385
+          },
+          "SkinFriction": {
+            "actual_min": -0.664417,
+            "actual_max": 3.35591,
+            "header_min": 0.00032,
+            "header_max": 3.635822,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385
+          },
+          "SkinFriction_X": {
+            "actual_min": -0.686992,
+            "actual_max": 0.563421,
+            "header_min": -0.664417,
+            "header_max": 1.572452,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385
+          },
+          "SkinFriction_Y": {
+            "actual_min": -4e-06,
+            "actual_max": 3e-06,
+            "header_min": -0.572355,
+            "header_max": 3.35591,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385
+          },
+          "SkinFriction_Z": {
+            "actual_min": -2e-06,
+            "actual_max": 3e-06,
+            "header_min": -0.686992,
+            "header_max": 0.424879,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385
+          },
+          "Area_X_mm2": {
+            "actual_min": -0.0,
+            "actual_max": 0.0,
+            "header_min": -4e-06,
+            "header_max": 3e-06,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385
+          },
+          "Area_Y_mm2": {
+            "actual_min": 0.0,
+            "actual_max": 0.0,
+            "header_min": -2e-06,
+            "header_max": 3e-06,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385
+          },
+          "Area_Z_mm2": {
+            "actual_min": 0.0,
+            "actual_max": 0.0,
+            "header_min": -0.0,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385
+          },
+          "WallVelocity_X_ms": {
+            "actual_min": 0.0,
+            "actual_max": 0.0,
+            "header_min": 0.0,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385
+          },
+          "WallVelocity_Y_ms": {
+            "actual_min": 0.0,
+            "actual_max": 0.0,
+            "header_min": 0.0,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385
+          },
+          "WallVelocity_Z_ms": {
+            "actual_min": 0.0,
+            "actual_max": 0.0,
+            "header_min": 0.0,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385
+          }
+        }
+      },
+      {
+        "zone_index": 1,
+        "zone_label": "Zone1_Wall_B",
+        "marker_byte": 461572,
+        "data_start_byte": 461996,
+        "n_pts": 5526,
+        "extra_doubles_skipped": 6,
+        "issues": [],
+        "validation": {
+          "X_mm": {
+            "actual_min": -71.800987,
+            "actual_max": 6345.583008,
+            "header_min": 6273.800781,
+            "header_max": 6345.583008,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "Y_mm": {
+            "actual_min": -68.459328,
+            "actual_max": 325.753662,
+            "header_min": -71.800987,
+            "header_max": 35.32798,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "Z_mm": {
+            "actual_min": 301.873108,
+            "actual_max": 1262.256104,
+            "header_min": 298.803162,
+            "header_max": 325.755615,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "StaticPressure_kPa": {
+            "actual_min": 615.341492,
+            "actual_max": 1650.260864,
+            "header_min": 615.341492,
+            "header_max": 1262.513306,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "StaticTemperature_K": {
+            "actual_min": -2245.016602,
+            "actual_max": 1649.296997,
+            "header_min": 1574.208008,
+            "header_max": 1650.260864,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "HeatFlux_KcalM2H": {
+            "actual_min": 0.0,
+            "actual_max": 1.83317,
+            "header_min": -2245.016602,
+            "header_max": 396.06543,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "Yplus": {
+            "actual_min": 0.0,
+            "actual_max": 4.103551,
+            "header_min": 0.027155,
+            "header_max": 1.83317,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "WallTemperature_K": {
+            "actual_min": -0.526039,
+            "actual_max": 4.161447,
+            "header_min": 0.0,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "SkinFriction": {
+            "actual_min": -0.887221,
+            "actual_max": 3.53637,
+            "header_min": 0.000926,
+            "header_max": 4.161447,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "SkinFriction_X": {
+            "actual_min": -0.844916,
+            "actual_max": 4.003981,
+            "header_min": -0.526039,
+            "header_max": 2.140486,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "SkinFriction_Y": {
+            "actual_min": -0.0,
+            "actual_max": 1e-06,
+            "header_min": -0.887221,
+            "header_max": 4.003981,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "SkinFriction_Z": {
+            "actual_min": -4e-06,
+            "actual_max": 0.0,
+            "header_min": -0.432149,
+            "header_max": 0.694538,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "Area_X_mm2": {
+            "actual_min": -3e-06,
+            "actual_max": 0.0,
+            "header_min": -0.0,
+            "header_max": 1e-06,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "Area_Y_mm2": {
+            "actual_min": 0.0,
+            "actual_max": 0.0,
+            "header_min": -0.0,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "Area_Z_mm2": {
+            "actual_min": 0.0,
+            "actual_max": 0.0,
+            "header_min": -4e-06,
+            "header_max": -0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "WallVelocity_X_ms": {
+            "actual_min": 0.0,
+            "actual_max": 0.0,
+            "header_min": 0.0,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "WallVelocity_Y_ms": {
+            "actual_min": 0.0,
+            "actual_max": 0.0,
+            "header_min": 0.0,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "WallVelocity_Z_ms": {
+            "actual_min": 0.0,
+            "actual_max": 0.0,
+            "header_min": 0.0,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          }
+        }
+      },
+      {
+        "zone_index": 2,
+        "zone_label": "Zone2_Airfoil",
+        "marker_byte": 859868,
+        "data_start_byte": 860292,
+        "n_pts": 5526,
+        "extra_doubles_skipped": 6,
+        "issues": [],
+        "validation": {
+          "X_mm": {
+            "actual_min": -84.361656,
+            "actual_max": 6345.128906,
+            "header_min": 6273.80127,
+            "header_max": 6345.128906,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "Y_mm": {
+            "actual_min": -80.206696,
+            "actual_max": 373.139984,
+            "header_min": -84.361656,
+            "header_max": 38.733879,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "Z_mm": {
+            "actual_min": 363.426636,
+            "actual_max": 1265.4646,
+            "header_min": 360.74173,
+            "header_max": 373.139984,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "StaticPressure_kPa": {
+            "actual_min": 722.470947,
+            "actual_max": 1657.479858,
+            "header_min": 722.470947,
+            "header_max": 1265.827271,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "StaticTemperature_K": {
+            "actual_min": -1025.849854,
+            "actual_max": 1656.130737,
+            "header_min": 1575.959595,
+            "header_max": 1657.479858,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "HeatFlux_KcalM2H": {
+            "actual_min": 0.0,
+            "actual_max": 1.899588,
+            "header_min": -1025.849854,
+            "header_max": 154.247055,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "Yplus": {
+            "actual_min": 0.0,
+            "actual_max": 4.148805,
+            "header_min": 0.018514,
+            "header_max": 1.899588,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "WallTemperature_K": {
+            "actual_min": -0.773425,
+            "actual_max": 4.013503,
+            "header_min": 0.0,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "SkinFriction": {
+            "actual_min": -1.560618,
+            "actual_max": 3.73773,
+            "header_min": 0.000212,
+            "header_max": 4.148805,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "SkinFriction_X": {
+            "actual_min": -1.417256,
+            "actual_max": 3.633368,
+            "header_min": -0.773425,
+            "header_max": 1.811151,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "SkinFriction_Y": {
+            "actual_min": -0.0,
+            "actual_max": 1e-06,
+            "header_min": -1.560618,
+            "header_max": 3.73773,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "SkinFriction_Z": {
+            "actual_min": -0.0,
+            "actual_max": 4e-06,
+            "header_min": -0.523168,
+            "header_max": 0.338134,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "Area_X_mm2": {
+            "actual_min": 0.0,
+            "actual_max": 4e-06,
+            "header_min": -0.0,
+            "header_max": 1e-06,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "Area_Y_mm2": {
+            "actual_min": 0.0,
+            "actual_max": 0.0,
+            "header_min": -0.0,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "Area_Z_mm2": {
+            "actual_min": 0.0,
+            "actual_max": 0.0,
+            "header_min": 0.0,
+            "header_max": 4e-06,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "WallVelocity_X_ms": {
+            "actual_min": 0.0,
+            "actual_max": 0.0,
+            "header_min": 0.0,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "WallVelocity_Y_ms": {
+            "actual_min": 0.0,
+            "actual_max": 0.0,
+            "header_min": 0.0,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "WallVelocity_Z_ms": {
+            "actual_min": 0.0,
+            "actual_max": 0.0,
+            "header_min": 0.0,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          }
+        }
       }
-    ]
+    ],
+    "npz_file": "EEE-HPT-0-SURFDATA.npz",
+    "npz_size_kb": 871
   },
   "EEE-HPT-1-SURFDATA.plt": {
     "file": "EEE-HPT-1-SURFDATA.plt",
+    "blade_row": "HPT_Rotor1",
+    "file_size_bytes": 1258164,
+    "eoh_pos": 1416,
+    "n_data_zones": 3,
     "variables": [
-      "X",
-      "Y",
-      "Z",
-      "StaticPressure[kPa]",
-      "StaticTemperature[K]",
-      "HeatFlux[Kcal/M^2/H]",
-      "Y+",
-      "WallTemperature[K]",
+      "X_mm",
+      "Y_mm",
+      "Z_mm",
+      "StaticPressure_kPa",
+      "StaticTemperature_K",
+      "HeatFlux_KcalM2H",
+      "Yplus",
+      "WallTemperature_K",
       "SkinFriction",
-      "SkinFriction-X",
-      "SkinFriction-Y",
-      "SkinFriction-Z",
-      "Area-X[mm^2]",
-      "Area-Y[mm^2]",
-      "Area-Z[mm^2]",
-      "WallVelocity-X[m/s]",
-      "WallVelocity-Y[m/s]",
-      "WallVelocity-Z[m/s]"
+      "SkinFriction_X",
+      "SkinFriction_Y",
+      "SkinFriction_Z",
+      "Area_X_mm2",
+      "Area_Y_mm2",
+      "Area_Z_mm2",
+      "WallVelocity_X_ms",
+      "WallVelocity_Y_ms",
+      "WallVelocity_Z_ms"
     ],
     "zones": [
       {
-        "name": "Airfoil SurfData",
-        "error": "Expected zone marker 299.0, got 356.9764 at byte 57548"
+        "zone_index": 0,
+        "zone_label": "Zone0_Wall_A",
+        "marker_byte": 1420,
+        "data_start_byte": 1852,
+        "n_pts": 6385,
+        "extra_doubles_skipped": 7,
+        "issues": [],
+        "validation": {
+          "X_mm": {
+            "actual_min": -18.057398,
+            "actual_max": 6379.67627,
+            "header_min": 6350.59375,
+            "header_max": 6379.67627,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385
+          },
+          "Y_mm": {
+            "actual_min": -20.330452,
+            "actual_max": 339.44812,
+            "header_min": -20.330452,
+            "header_max": 10.419028,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385
+          },
+          "Z_mm": {
+            "actual_min": 337.739349,
+            "actual_max": 812.609436,
+            "header_min": 322.86554,
+            "header_max": 366.190491,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385
+          },
+          "StaticPressure_kPa": {
+            "actual_min": 384.874573,
+            "actual_max": 1543.907104,
+            "header_min": 359.29837,
+            "header_max": 819.70752,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385
+          },
+          "StaticTemperature_K": {
+            "actual_min": -69.800125,
+            "actual_max": 1568.557495,
+            "header_min": 1413.268188,
+            "header_max": 1568.557495,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385
+          },
+          "HeatFlux_KcalM2H": {
+            "actual_min": 0.0,
+            "actual_max": 1.318037,
+            "header_min": -69.800125,
+            "header_max": 55.750042,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385
+          },
+          "Yplus": {
+            "actual_min": 0.0,
+            "actual_max": 2.194703,
+            "header_min": 0.025529,
+            "header_max": 1.318037,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385
+          },
+          "WallTemperature_K": {
+            "actual_min": -0.546827,
+            "actual_max": 2.061589,
+            "header_min": 0.0,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385
+          },
+          "SkinFriction": {
+            "actual_min": -2.019781,
+            "actual_max": 1.392704,
+            "header_min": 0.001238,
+            "header_max": 2.194703,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385
+          },
+          "SkinFriction_X": {
+            "actual_min": -1.265738,
+            "actual_max": 1.473302,
+            "header_min": -0.546827,
+            "header_max": 1.413729,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385
+          },
+          "SkinFriction_Y": {
+            "actual_min": -3e-06,
+            "actual_max": 2e-06,
+            "header_min": -2.019781,
+            "header_max": 1.392704,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385
+          },
+          "SkinFriction_Z": {
+            "actual_min": -3e-06,
+            "actual_max": 2e-06,
+            "header_min": -1.265738,
+            "header_max": 1.473302,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385
+          },
+          "Area_X_mm2": {
+            "actual_min": -0.0,
+            "actual_max": 0.0,
+            "header_min": -3e-06,
+            "header_max": 2e-06,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385
+          },
+          "Area_Y_mm2": {
+            "actual_min": 0.0,
+            "actual_max": 0.0,
+            "header_min": -3e-06,
+            "header_max": 2e-06,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385
+          },
+          "Area_Z_mm2": {
+            "actual_min": 0.0,
+            "actual_max": 0.0,
+            "header_min": -0.0,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385
+          },
+          "WallVelocity_X_ms": {
+            "actual_min": 0.0,
+            "actual_max": 0.0,
+            "header_min": 0.0,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385
+          },
+          "WallVelocity_Y_ms": {
+            "actual_min": 0.0,
+            "actual_max": 0.0,
+            "header_min": 0.0,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385
+          },
+          "WallVelocity_Z_ms": {
+            "actual_min": 0.0,
+            "actual_max": 0.0,
+            "header_min": 0.0,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385
+          }
+        }
+      },
+      {
+        "zone_index": 1,
+        "zone_label": "Zone1_Wall_B",
+        "marker_byte": 461572,
+        "data_start_byte": 461996,
+        "n_pts": 5526,
+        "extra_doubles_skipped": 6,
+        "issues": [],
+        "validation": {
+          "X_mm": {
+            "actual_min": -56.065434,
+            "actual_max": 6392.949219,
+            "header_min": 6345.583008,
+            "header_max": 6392.949219,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "Y_mm": {
+            "actual_min": -55.231262,
+            "actual_max": 325.472656,
+            "header_min": -56.065434,
+            "header_max": 15.506963,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "Z_mm": {
+            "actual_min": 318.525024,
+            "actual_max": 774.786987,
+            "header_min": 317.035675,
+            "header_max": 325.476959,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "StaticPressure_kPa": {
+            "actual_min": 436.025055,
+            "actual_max": 1691.956055,
+            "header_min": 425.195709,
+            "header_max": 780.148315,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "StaticTemperature_K": {
+            "actual_min": -773.265198,
+            "actual_max": 1667.490845,
+            "header_min": 1298.220703,
+            "header_max": 1691.956055,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "HeatFlux_KcalM2H": {
+            "actual_min": 0.0,
+            "actual_max": 2.222236,
+            "header_min": -773.265198,
+            "header_max": 859.904419,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "Yplus": {
+            "actual_min": 0.0,
+            "actual_max": 4.527871,
+            "header_min": 0.027279,
+            "header_max": 2.222236,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "WallTemperature_K": {
+            "actual_min": -0.563096,
+            "actual_max": 4.716917,
+            "header_min": 0.0,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "SkinFriction": {
+            "actual_min": -2.254381,
+            "actual_max": 4.52616,
+            "header_min": 0.001075,
+            "header_max": 4.716917,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "SkinFriction_X": {
+            "actual_min": -0.993711,
+            "actual_max": 4.692541,
+            "header_min": -1.607734,
+            "header_max": 1.728643,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "SkinFriction_Y": {
+            "actual_min": -0.0,
+            "actual_max": 0.0,
+            "header_min": -2.254381,
+            "header_max": 4.692541,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "SkinFriction_Z": {
+            "actual_min": -1e-06,
+            "actual_max": 0.0,
+            "header_min": -0.160276,
+            "header_max": 0.171314,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "Area_X_mm2": {
+            "actual_min": -1e-06,
+            "actual_max": 0.0,
+            "header_min": -0.0,
+            "header_max": -0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "Area_Y_mm2": {
+            "actual_min": -422.639954,
+            "actual_max": 0.0,
+            "header_min": -0.0,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "Area_Z_mm2": {
+            "actual_min": -419.610321,
+            "actual_max": 0.0,
+            "header_min": -1e-06,
+            "header_max": -0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "WallVelocity_X_ms": {
+            "actual_min": 0.0,
+            "actual_max": 0.0,
+            "header_min": 0.0,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "WallVelocity_Y_ms": {
+            "actual_min": 0.0,
+            "actual_max": 0.0,
+            "header_min": -422.639954,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "WallVelocity_Z_ms": {
+            "actual_min": 0.0,
+            "actual_max": 0.0,
+            "header_min": 0.0,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          }
+        }
+      },
+      {
+        "zone_index": 2,
+        "zone_label": "Zone2_Airfoil",
+        "marker_byte": 859868,
+        "data_start_byte": 860292,
+        "n_pts": 5526,
+        "extra_doubles_skipped": 6,
+        "issues": [],
+        "validation": {
+          "X_mm": {
+            "actual_min": -57.135006,
+            "actual_max": 6390.513184,
+            "header_min": 6345.128906,
+            "header_max": 6390.513184,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "Y_mm": {
+            "actual_min": -56.18058,
+            "actual_max": 366.234589,
+            "header_min": -57.135006,
+            "header_max": 19.406702,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "Z_mm": {
+            "actual_min": 364.256592,
+            "actual_max": 819.6073,
+            "header_min": 362.755432,
+            "header_max": 366.234589,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "StaticPressure_kPa": {
+            "actual_min": 431.694,
+            "actual_max": 1696.722534,
+            "header_min": 422.368103,
+            "header_max": 821.299988,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "StaticTemperature_K": {
+            "actual_min": -748.383057,
+            "actual_max": 1706.27478,
+            "header_min": 1296.227417,
+            "header_max": 1706.27478,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "HeatFlux_KcalM2H": {
+            "actual_min": 0.0,
+            "actual_max": 2.032456,
+            "header_min": -748.383057,
+            "header_max": 418.272461,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "Yplus": {
+            "actual_min": 0.0,
+            "actual_max": 3.526072,
+            "header_min": 0.025529,
+            "header_max": 2.032456,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "WallTemperature_K": {
+            "actual_min": -0.494069,
+            "actual_max": 3.45689,
+            "header_min": 0.0,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "SkinFriction": {
+            "actual_min": -2.096627,
+            "actual_max": 3.449203,
+            "header_min": 0.001238,
+            "header_max": 3.526072,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "SkinFriction_X": {
+            "actual_min": -0.883897,
+            "actual_max": 3.456594,
+            "header_min": -0.927752,
+            "header_max": 1.665188,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "SkinFriction_Y": {
+            "actual_min": -0.0,
+            "actual_max": 0.0,
+            "header_min": -2.096627,
+            "header_max": 3.456594,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "SkinFriction_Z": {
+            "actual_min": -0.0,
+            "actual_max": 1e-06,
+            "header_min": -0.105376,
+            "header_max": 0.264608,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "Area_X_mm2": {
+            "actual_min": 0.0,
+            "actual_max": 1e-06,
+            "header_min": -0.0,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "Area_Y_mm2": {
+            "actual_min": -476.853973,
+            "actual_max": 0.0,
+            "header_min": -0.0,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "Area_Z_mm2": {
+            "actual_min": -476.853973,
+            "actual_max": 0.0,
+            "header_min": 0.0,
+            "header_max": 1e-06,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "WallVelocity_X_ms": {
+            "actual_min": 0.0,
+            "actual_max": 0.0,
+            "header_min": 0.0,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "WallVelocity_Y_ms": {
+            "actual_min": 0.0,
+            "actual_max": 0.0,
+            "header_min": -476.853973,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "WallVelocity_Z_ms": {
+            "actual_min": 0.0,
+            "actual_max": 0.0,
+            "header_min": 0.0,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          }
+        }
       }
-    ]
+    ],
+    "npz_file": "EEE-HPT-1-SURFDATA.npz",
+    "npz_size_kb": 877
   },
   "EEE-HPT-2-SURFDATA.plt": {
     "file": "EEE-HPT-2-SURFDATA.plt",
+    "blade_row": "HPT_Stator2",
+    "file_size_bytes": 1258164,
+    "eoh_pos": 1416,
+    "n_data_zones": 6,
     "variables": [
-      "X",
-      "Y",
-      "Z",
-      "StaticPressure[kPa]",
-      "StaticTemperature[K]",
-      "HeatFlux[Kcal/M^2/H]",
-      "Y+",
-      "WallTemperature[K]",
+      "X_mm",
+      "Y_mm",
+      "Z_mm",
+      "StaticPressure_kPa",
+      "StaticTemperature_K",
+      "HeatFlux_KcalM2H",
+      "Yplus",
+      "WallTemperature_K",
       "SkinFriction",
-      "SkinFriction-X",
-      "SkinFriction-Y",
-      "SkinFriction-Z",
-      "Area-X[mm^2]",
-      "Area-Y[mm^2]",
-      "Area-Z[mm^2]",
-      "WallVelocity-X[m/s]",
-      "WallVelocity-Y[m/s]",
-      "WallVelocity-Z[m/s]"
+      "SkinFriction_X",
+      "SkinFriction_Y",
+      "SkinFriction_Z",
+      "Area_X_mm2",
+      "Area_Y_mm2",
+      "Area_Z_mm2",
+      "WallVelocity_X_ms",
+      "WallVelocity_Y_ms",
+      "WallVelocity_Z_ms"
     ],
     "zones": [
       {
-        "name": "Airfoil SurfData",
-        "error": "Expected zone marker 299.0, got 352.4953 at byte 924076"
+        "zone_index": 0,
+        "zone_label": "Zone0_Wall_A",
+        "marker_byte": 1420,
+        "data_start_byte": 1820,
+        "n_pts": 953,
+        "extra_doubles_skipped": 3,
+        "issues": [],
+        "validation": {
+          "X_mm": {
+            "actual_min": 6406.26709,
+            "actual_max": 6451.32373,
+            "header_min": 6401.645508,
+            "header_max": 6453.943359,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 953
+          },
+          "Y_mm": {
+            "actual_min": 6405.856445,
+            "actual_max": 6451.625488,
+            "header_min": -51.139141,
+            "header_max": 6.713454,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 953
+          },
+          "Z_mm": {
+            "actual_min": 6403.885254,
+            "actual_max": 6452.917969,
+            "header_min": 311.348694,
+            "header_max": 380.429657,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 953
+          },
+          "StaticPressure_kPa": {
+            "actual_min": 6402.032227,
+            "actual_max": 6453.745117,
+            "header_min": 269.020416,
+            "header_max": 547.656372,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 953
+          },
+          "StaticTemperature_K": {
+            "actual_min": 6401.663574,
+            "actual_max": 6453.939453,
+            "header_min": 1296.799072,
+            "header_max": 1327.482178,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 953
+          },
+          "HeatFlux_KcalM2H": {
+            "actual_min": -48.280716,
+            "actual_max": 6453.943359,
+            "header_min": -1.798002,
+            "header_max": 1.238065,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 953
+          },
+          "Yplus": {
+            "actual_min": -48.281975,
+            "actual_max": 0.592564,
+            "header_min": 0.013945,
+            "header_max": 1.047648,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 953
+          },
+          "WallTemperature_K": {
+            "actual_min": -49.220997,
+            "actual_max": 2.620281,
+            "header_min": 0.0,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 953
+          },
+          "SkinFriction": {
+            "actual_min": -50.469887,
+            "actual_max": 5.401799,
+            "header_min": 0.000305,
+            "header_max": 1.609078,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 953
+          },
+          "SkinFriction_X": {
+            "actual_min": -51.088066,
+            "actual_max": 6.533636,
+            "header_min": -0.427416,
+            "header_max": 0.911189,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 953
+          },
+          "SkinFriction_Y": {
+            "actual_min": -51.139141,
+            "actual_max": 6.71334,
+            "header_min": -0.924155,
+            "header_max": 1.418258,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 953
+          },
+          "SkinFriction_Z": {
+            "actual_min": 6.43298,
+            "actual_max": 318.034271,
+            "header_min": -0.581238,
+            "header_max": 0.574558,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 953
+          },
+          "Area_X_mm2": {
+            "actual_min": 313.258789,
+            "actual_max": 327.522339,
+            "header_min": -8e-06,
+            "header_max": 5e-06,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 953
+          },
+          "Area_Y_mm2": {
+            "actual_min": 325.85318,
+            "actual_max": 353.140839,
+            "header_min": -5e-06,
+            "header_max": 6e-06,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 953
+          },
+          "Area_Z_mm2": {
+            "actual_min": 346.884521,
+            "actual_max": 375.179413,
+            "header_min": -1e-06,
+            "header_max": 1e-06,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 953
+          },
+          "WallVelocity_X_ms": {
+            "actual_min": 364.284149,
+            "actual_max": 380.330627,
+            "header_min": 0.0,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 953
+          },
+          "WallVelocity_Y_ms": {
+            "actual_min": 279.496063,
+            "actual_max": 534.510559,
+            "header_min": 0.0,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 953
+          },
+          "WallVelocity_Z_ms": {
+            "actual_min": 269.020416,
+            "actual_max": 534.24646,
+            "header_min": 0.0,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 953
+          }
+        }
+      },
+      {
+        "zone": "Zone1_Wall_B",
+        "error": "Could not determine data_start"
+      },
+      {
+        "zone_index": 2,
+        "zone_label": "Zone2_Airfoil",
+        "marker_byte": 73056,
+        "data_start_byte": 73492,
+        "n_pts": 5390,
+        "extra_doubles_skipped": -1,
+        "issues": [
+          "Non-float32 var_types: [(0, 1133754484), (1, 1133619252), (2, 1133489193), (3, 1133377963), (4, 1133339905), (5, 1133417655), (6, 1133435545), (7, 1133297926), (8, 1133177562), (9, 1133159502), (10, 1133279895), (11, 1133533365), (12, 1133770149), (13, 1133980852), (14, 1134228214), (15, 1134472279), (16, 1134767804), (17, 1135070828)]",
+          "Used brute-force fallback for data_start"
+        ],
+        "validation": {
+          "X_mm": {
+            "actual_min": 277.92804,
+            "actual_max": 1327.482178,
+            "header_min": 2.5516526096214287e+18,
+            "header_max": 3.8334874548539505e+18,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5390
+          },
+          "Y_mm": {
+            "actual_min": -1.798002,
+            "actual_max": 1322.520996,
+            "header_min": 6.481740958025304e+18,
+            "header_max": 9.34906174152008e+18,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5390
+          },
+          "Z_mm": {
+            "actual_min": -1.339198,
+            "actual_max": 1.047648,
+            "header_min": 1.3604787468703009e+19,
+            "header_max": 1.5996225259929315e+19,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5390
+          },
+          "StaticPressure_kPa": {
+            "actual_min": 0.0,
+            "actual_max": 0.937202,
+            "header_min": 1.9916857361295733e+19,
+            "header_max": 2.9429761597201113e+19,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5390
+          },
+          "StaticTemperature_K": {
+            "actual_min": 0.0,
+            "actual_max": 1.609078,
+            "header_min": 4.41606536257968e+19,
+            "header_max": 5.6118097668609016e+19,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5390
+          },
+          "HeatFlux_KcalM2H": {
+            "actual_min": -0.427416,
+            "actual_max": 1.254249,
+            "header_min": 5.419513099757484e+19,
+            "header_max": 4.762304213356016e+19,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5390
+          },
+          "Yplus": {
+            "actual_min": -0.924155,
+            "actual_max": 1.418258,
+            "header_min": 4.3452462587044766e+19,
+            "header_max": 4.1922997931847705e+19,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5390
+          },
+          "WallTemperature_K": {
+            "actual_min": -0.720846,
+            "actual_max": 1.111394,
+            "header_min": 4.446527992114942e+19,
+            "header_max": 4.316461923834043e+19,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5390
+          },
+          "SkinFriction": {
+            "actual_min": -0.581238,
+            "actual_max": 0.339385,
+            "header_min": 4.281805317330429e+19,
+            "header_max": 4.296909968268495e+19,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5390
+          },
+          "SkinFriction_X": {
+            "actual_min": -8e-06,
+            "actual_max": 6e-06,
+            "header_min": 4.2836947180950045e+19,
+            "header_max": 4.1868849182947164e+19,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5390
+          },
+          "SkinFriction_Y": {
+            "actual_min": -3e-06,
+            "actual_max": 5e-06,
+            "header_min": 4.128211459369367e+19,
+            "header_max": 3.86400849089344e+19,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5390
+          },
+          "SkinFriction_Z": {
+            "actual_min": -0.0,
+            "actual_max": 0.0,
+            "header_min": 3.681855010790009e+19,
+            "header_max": 3.239430883103248e+19,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5390
+          },
+          "Area_X_mm2": {
+            "actual_min": 0.0,
+            "actual_max": 0.0,
+            "header_min": 2.671481230314733e+19,
+            "header_max": 2.0230244564791964e+19,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5390
+          },
+          "Area_Y_mm2": {
+            "actual_min": 0.0,
+            "actual_max": 0.0,
+            "header_min": 1.5271488768158603e+19,
+            "header_max": 1.029894303243562e+19,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5390
+          },
+          "Area_Z_mm2": {
+            "actual_min": 0.0,
+            "actual_max": 0.0,
+            "header_min": 7.139921813428277e+18,
+            "header_max": 4.4557120805676227e+18,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5390
+          },
+          "WallVelocity_X_ms": {
+            "actual_min": 0.0,
+            "actual_max": 0.0,
+            "header_min": 3.069870032391536e+18,
+            "header_max": 2.0709667258111913e+18,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5390
+          },
+          "WallVelocity_Y_ms": {
+            "actual_min": 0.0,
+            "actual_max": 0.0,
+            "header_min": 1.5067204480206515e+18,
+            "header_max": 1.141892998601774e+18,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5390
+          },
+          "WallVelocity_Z_ms": {
+            "actual_min": 0.0,
+            "actual_max": 0.0,
+            "header_min": 8.523948854934743e+17,
+            "header_max": 6.752245295216554e+17,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5390
+          }
+        }
+      },
+      {
+        "zone_index": 3,
+        "zone_label": "Zone3",
+        "marker_byte": 461572,
+        "data_start_byte": 461980,
+        "n_pts": 841,
+        "extra_doubles_skipped": 4,
+        "issues": [],
+        "validation": {
+          "X_mm": {
+            "actual_min": 6392.949219,
+            "actual_max": 6457.672852,
+            "header_min": 6392.949219,
+            "header_max": 6457.672852,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 841
+          },
+          "Y_mm": {
+            "actual_min": 6392.949219,
+            "actual_max": 6457.672852,
+            "header_min": -64.379463,
+            "header_max": 32.328415,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 841
+          },
+          "Z_mm": {
+            "actual_min": 6392.949219,
+            "actual_max": 6457.672852,
+            "header_min": 309.048767,
+            "header_max": 321.544373,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 841
+          },
+          "StaticPressure_kPa": {
+            "actual_min": 6406.19873,
+            "actual_max": 6451.407227,
+            "header_min": 277.1073,
+            "header_max": 534.469055,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 841
+          },
+          "StaticTemperature_K": {
+            "actual_min": 6392.949219,
+            "actual_max": 6452.097656,
+            "header_min": 1296.0,
+            "header_max": 1361.881836,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 841
+          },
+          "HeatFlux_KcalM2H": {
+            "actual_min": -35.633652,
+            "actual_max": 6457.672852,
+            "header_min": -724.721741,
+            "header_max": 111.985458,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 841
+          },
+          "Yplus": {
+            "actual_min": -64.379463,
+            "actual_max": 32.328415,
+            "header_min": 0.01815,
+            "header_max": 1.238336,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 841
+          },
+          "WallTemperature_K": {
+            "actual_min": -57.830791,
+            "actual_max": 7.153204,
+            "header_min": 0.0,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 841
+          },
+          "SkinFriction": {
+            "actual_min": -48.313313,
+            "actual_max": 0.503463,
+            "header_min": 0.000416,
+            "header_max": 2.815756,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 841
+          },
+          "SkinFriction_X": {
+            "actual_min": -48.579922,
+            "actual_max": 0.782885,
+            "header_min": -0.676928,
+            "header_max": 1.334994,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 841
+          },
+          "SkinFriction_Y": {
+            "actual_min": -48.85902,
+            "actual_max": 320.933899,
+            "header_min": -1.602761,
+            "header_max": 2.54684,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 841
+          },
+          "SkinFriction_Z": {
+            "actual_min": 309.048767,
+            "actual_max": 321.544373,
+            "header_min": -0.213797,
+            "header_max": 0.110617,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 841
+          },
+          "Area_X_mm2": {
+            "actual_min": 309.452393,
+            "actual_max": 318.815887,
+            "header_min": -0.0,
+            "header_max": -0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 841
+          },
+          "Area_Y_mm2": {
+            "actual_min": 311.024353,
+            "actual_max": 319.176331,
+            "header_min": -0.0,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 841
+          },
+          "Area_Z_mm2": {
+            "actual_min": 311.319153,
+            "actual_max": 317.458374,
+            "header_min": -2e-06,
+            "header_max": -0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 841
+          },
+          "WallVelocity_X_ms": {
+            "actual_min": 311.231049,
+            "actual_max": 320.600494,
+            "header_min": 0.0,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 841
+          },
+          "WallVelocity_Y_ms": {
+            "actual_min": 294.345306,
+            "actual_max": 528.955566,
+            "header_min": 0.0,
+            "header_max": 3.7e-05,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 841
+          },
+          "WallVelocity_Z_ms": {
+            "actual_min": 279.815002,
+            "actual_max": 508.01712,
+            "header_min": 0.0,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 841
+          }
+        }
+      },
+      {
+        "zone_index": 4,
+        "zone_label": "Zone4",
+        "marker_byte": 522532,
+        "data_start_byte": 522908,
+        "n_pts": 4680,
+        "extra_doubles_skipped": 0,
+        "issues": [
+          "Non-float32 var_types: [(0, 1133894096), (1, 1133911645), (2, 1133935319), (3, 1133948685), (4, 1133971801), (5, 1133983702), (6, 1134019324), (7, 1134087226), (8, 1134074136), (9, 1140402894), (10, 1140204548), (11, 1140252212), (12, 1140166420), (13, 1140128476), (14, 1140077173), (15, 1140015824), (16, 1139967764), (17, 1139907740)]"
+        ],
+        "validation": {
+          "X_mm": {
+            "actual_min": 277.1073,
+            "actual_max": 1360.999756,
+            "header_min": 1.7473071686880555e+19,
+            "header_max": 1.6775040132748677e+19,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 4680
+          },
+          "Y_mm": {
+            "actual_min": -137.625717,
+            "actual_max": 1361.881836,
+            "header_min": 1.6165796341599736e+19,
+            "header_max": 1.565756688273984e+19,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 4680
+          },
+          "Z_mm": {
+            "actual_min": -724.721741,
+            "actual_max": 111.985458,
+            "header_min": 1.5264407912821428e+19,
+            "header_max": 1.503982606570341e+19,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 4680
+          },
+          "StaticPressure_kPa": {
+            "actual_min": 0.0,
+            "actual_max": 1.238336,
+            "header_min": 1.5049668893771583e+19,
+            "header_max": 1.5249375389770308e+19,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 4680
+          },
+          "StaticTemperature_K": {
+            "actual_min": 0.0,
+            "actual_max": 2.273656,
+            "header_min": 1.5642173719839064e+19,
+            "header_max": 1.6258656695512566e+19,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 4680
+          },
+          "HeatFlux_KcalM2H": {
+            "actual_min": -0.174784,
+            "actual_max": 2.815756,
+            "header_min": 1.687746183978056e+19,
+            "header_max": 1.6927933821634079e+19,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 4680
+          },
+          "Yplus": {
+            "actual_min": -0.714622,
+            "actual_max": 1.906628,
+            "header_min": 1.6080650161188172e+19,
+            "header_max": 1.3997489042593325e+19,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 4680
+          },
+          "WallTemperature_K": {
+            "actual_min": -1.602761,
+            "actual_max": 2.54684,
+            "header_min": 1.0276636140420532e+19,
+            "header_max": 6.86290205782856e+18,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 4680
+          },
+          "SkinFriction": {
+            "actual_min": -0.213797,
+            "actual_max": 0.110617,
+            "header_min": 3.778716382985957e+18,
+            "header_max": 1.895183403845319e+18,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 4680
+          },
+          "SkinFriction_X": {
+            "actual_min": -0.0,
+            "actual_max": 0.0,
+            "header_min": 9.487335446120045e+17,
+            "header_max": 5.0864981967396416e+17,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 4680
+          },
+          "SkinFriction_Y": {
+            "actual_min": -2e-06,
+            "actual_max": 0.0,
+            "header_min": 3.3198743809661754e+17,
+            "header_max": 2.949520381567382e+17,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 4680
+          },
+          "SkinFriction_Z": {
+            "actual_min": -1e-06,
+            "actual_max": 0.0,
+            "header_min": 2.8269657040264147e+17,
+            "header_max": 2.487529971787074e+17,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 4680
+          },
+          "Area_X_mm2": {
+            "actual_min": 0.0,
+            "actual_max": 3.7e-05,
+            "header_min": 2.4818468710199942e+17,
+            "header_max": 2.5859637502396368e+17,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 4680
+          },
+          "Area_Y_mm2": {
+            "actual_min": 0.0,
+            "actual_max": 3.7e-05,
+            "header_min": 2.7209494184216778e+17,
+            "header_max": 2.84308317006537e+17,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 4680
+          },
+          "Area_Z_mm2": {
+            "actual_min": 0.0,
+            "actual_max": 0.0,
+            "header_min": 3.017209066141162e+17,
+            "header_max": 3.2197940836065766e+17,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 4680
+          },
+          "WallVelocity_X_ms": {
+            "actual_min": 0.0,
+            "actual_max": 0.0,
+            "header_min": 3.423987136827656e+17,
+            "header_max": 3.5977292155149056e+17,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 4680
+          },
+          "WallVelocity_Y_ms": {
+            "actual_min": 0.0,
+            "actual_max": 0.0,
+            "header_min": 3.7362566855343597e+17,
+            "header_max": 3.8398499223536486e+17,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 4680
+          },
+          "WallVelocity_Z_ms": {
+            "actual_min": 0.0,
+            "actual_max": 0.0,
+            "header_min": 3.9234210524227514e+17,
+            "header_max": 4.0278196815035795e+17,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 4680
+          }
+        }
+      },
+      {
+        "zone_index": 5,
+        "zone_label": "Zone5",
+        "marker_byte": 859868,
+        "data_start_byte": 860292,
+        "n_pts": 5526,
+        "extra_doubles_skipped": 6,
+        "issues": [],
+        "validation": {
+          "X_mm": {
+            "actual_min": -70.897446,
+            "actual_max": 6460.536621,
+            "header_min": 6390.513184,
+            "header_max": 6460.536621,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "Y_mm": {
+            "actual_min": -67.692497,
+            "actual_max": 380.949493,
+            "header_min": -70.897446,
+            "header_max": 43.312771,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "Z_mm": {
+            "actual_min": 327.852844,
+            "actual_max": 529.714172,
+            "header_min": 361.600281,
+            "header_max": 380.949493,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "StaticPressure_kPa": {
+            "actual_min": 330.205841,
+            "actual_max": 1362.765381,
+            "header_min": 327.852844,
+            "header_max": 531.034424,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "StaticTemperature_K": {
+            "actual_min": -1640.408569,
+            "actual_max": 1362.765381,
+            "header_min": 1289.531494,
+            "header_max": 1362.765381,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "HeatFlux_KcalM2H": {
+            "actual_min": 0.0,
+            "actual_max": 1.320594,
+            "header_min": -1640.408569,
+            "header_max": 304.107666,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "Yplus": {
+            "actual_min": 0.0,
+            "actual_max": 1.950371,
+            "header_min": 0.013945,
+            "header_max": 1.320594,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "WallTemperature_K": {
+            "actual_min": -0.573826,
+            "actual_max": 2.68966,
+            "header_min": 0.0,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "SkinFriction": {
+            "actual_min": -1.184064,
+            "actual_max": 1.904757,
+            "header_min": 0.000304,
+            "header_max": 2.68966,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "SkinFriction_X": {
+            "actual_min": -0.881232,
+            "actual_max": 2.404651,
+            "header_min": -0.573826,
+            "header_max": 1.28423,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "SkinFriction_Y": {
+            "actual_min": -1e-06,
+            "actual_max": 0.0,
+            "header_min": -1.184064,
+            "header_max": 2.404651,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "SkinFriction_Z": {
+            "actual_min": -0.0,
+            "actual_max": 3e-06,
+            "header_min": -0.136197,
+            "header_max": 0.333004,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "Area_X_mm2": {
+            "actual_min": 0.0,
+            "actual_max": 2e-06,
+            "header_min": -1e-06,
+            "header_max": -0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "Area_Y_mm2": {
+            "actual_min": 0.0,
+            "actual_max": 3.7e-05,
+            "header_min": -0.0,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "Area_Z_mm2": {
+            "actual_min": 0.0,
+            "actual_max": 0.0,
+            "header_min": 0.0,
+            "header_max": 3e-06,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "WallVelocity_X_ms": {
+            "actual_min": 0.0,
+            "actual_max": 0.0,
+            "header_min": 0.0,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "WallVelocity_Y_ms": {
+            "actual_min": 0.0,
+            "actual_max": 0.0,
+            "header_min": 0.0,
+            "header_max": 3.7e-05,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          },
+          "WallVelocity_Z_ms": {
+            "actual_min": 0.0,
+            "actual_max": 0.0,
+            "header_min": 0.0,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526
+          }
+        }
       }
-    ]
+    ],
+    "npz_file": "EEE-HPT-2-SURFDATA.npz",
+    "npz_size_kb": 874
   },
   "EEE-HPT-3-SURFDATA.plt": {
     "file": "EEE-HPT-3-SURFDATA.plt",
+    "blade_row": "HPT_Rotor2",
+    "file_size_bytes": 1350580,
+    "eoh_pos": 1416,
+    "n_data_zones": 3,
     "variables": [
-      "X",
-      "Y",
-      "Z",
-      "StaticPressure[kPa]",
-      "StaticTemperature[K]",
-      "HeatFlux[Kcal/M^2/H]",
-      "Y+",
-      "WallTemperature[K]",
+      "X_mm",
+      "Y_mm",
+      "Z_mm",
+      "StaticPressure_kPa",
+      "StaticTemperature_K",
+      "HeatFlux_KcalM2H",
+      "Yplus",
+      "WallTemperature_K",
       "SkinFriction",
-      "SkinFriction-X",
-      "SkinFriction-Y",
-      "SkinFriction-Z",
-      "Area-X[mm^2]",
-      "Area-Y[mm^2]",
-      "Area-Z[mm^2]",
-      "WallVelocity-X[m/s]",
-      "WallVelocity-Y[m/s]",
-      "WallVelocity-Z[m/s]"
+      "SkinFriction_X",
+      "SkinFriction_Y",
+      "SkinFriction_Z",
+      "Area_X_mm2",
+      "Area_Y_mm2",
+      "Area_Z_mm2",
+      "WallVelocity_X_ms",
+      "WallVelocity_Y_ms",
+      "WallVelocity_Z_ms"
     ],
     "zones": [
       {
-        "name": "Airfoil SurfData",
-        "error": "Expected zone marker 299.0, got 356.6407 at byte 985732"
+        "zone_index": 0,
+        "zone_label": "Zone0_Wall_A",
+        "marker_byte": 1420,
+        "data_start_byte": 1852,
+        "n_pts": 6385,
+        "extra_doubles_skipped": 7,
+        "issues": [],
+        "validation": {
+          "X_mm": {
+            "actual_min": -17.137236,
+            "actual_max": 6497.562988,
+            "header_min": 6464.040527,
+            "header_max": 6497.562988,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385
+          },
+          "Y_mm": {
+            "actual_min": -19.081228,
+            "actual_max": 335.668579,
+            "header_min": -19.081228,
+            "header_max": 12.240727,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385
+          },
+          "Z_mm": {
+            "actual_min": 164.513123,
+            "actual_max": 381.206451,
+            "header_min": 310.671661,
+            "header_max": 381.206451,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385
+          },
+          "StaticPressure_kPa": {
+            "actual_min": 168.893066,
+            "actual_max": 1321.602539,
+            "header_min": 164.513123,
+            "header_max": 368.802185,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385
+          },
+          "StaticTemperature_K": {
+            "actual_min": -46.457855,
+            "actual_max": 1369.5271,
+            "header_min": 1166.024902,
+            "header_max": 1369.5271,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385
+          },
+          "HeatFlux_KcalM2H": {
+            "actual_min": 0.0,
+            "actual_max": 1.087334,
+            "header_min": -46.457855,
+            "header_max": 17.550804,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385
+          },
+          "Yplus": {
+            "actual_min": 0.0,
+            "actual_max": 1.195055,
+            "header_min": 0.0285,
+            "header_max": 1.087334,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385
+          },
+          "WallTemperature_K": {
+            "actual_min": -0.380081,
+            "actual_max": 1.589864,
+            "header_min": 0.0,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385
+          },
+          "SkinFriction": {
+            "actual_min": -0.983835,
+            "actual_max": 1.471143,
+            "header_min": 0.001016,
+            "header_max": 1.589864,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385
+          },
+          "SkinFriction_X": {
+            "actual_min": -0.831642,
+            "actual_max": 0.626395,
+            "header_min": -0.380081,
+            "header_max": 1.039866,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385
+          },
+          "SkinFriction_Y": {
+            "actual_min": -4e-06,
+            "actual_max": 3e-06,
+            "header_min": -0.983835,
+            "header_max": 1.471143,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385
+          },
+          "SkinFriction_Z": {
+            "actual_min": -4e-06,
+            "actual_max": 3e-06,
+            "header_min": -0.831642,
+            "header_max": 0.626395,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385
+          },
+          "Area_X_mm2": {
+            "actual_min": -0.0,
+            "actual_max": 0.0,
+            "header_min": -4e-06,
+            "header_max": 3e-06,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385
+          },
+          "Area_Y_mm2": {
+            "actual_min": 0.0,
+            "actual_max": 0.0,
+            "header_min": -4e-06,
+            "header_max": 3e-06,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385
+          },
+          "Area_Z_mm2": {
+            "actual_min": 0.0,
+            "actual_max": 0.0,
+            "header_min": -0.0,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385
+          },
+          "WallVelocity_X_ms": {
+            "actual_min": 0.0,
+            "actual_max": 0.0,
+            "header_min": 0.0,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385
+          },
+          "WallVelocity_Y_ms": {
+            "actual_min": 0.0,
+            "actual_max": 0.0,
+            "header_min": 0.0,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385
+          },
+          "WallVelocity_Z_ms": {
+            "actual_min": 0.0,
+            "actual_max": 0.0,
+            "header_min": 0.0,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385
+          }
+        }
+      },
+      {
+        "zone_index": 1,
+        "zone_label": "Zone1_Wall_B",
+        "marker_byte": 461572,
+        "data_start_byte": 461980,
+        "n_pts": 6168,
+        "extra_doubles_skipped": 4,
+        "issues": [],
+        "validation": {
+          "X_mm": {
+            "actual_min": -63.324379,
+            "actual_max": 6553.199707,
+            "header_min": 6457.672852,
+            "header_max": 6553.199707,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6168
+          },
+          "Y_mm": {
+            "actual_min": -62.433853,
+            "actual_max": 316.141449,
+            "header_min": -63.324379,
+            "header_max": 16.944859,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6168
+          },
+          "Z_mm": {
+            "actual_min": 191.069092,
+            "actual_max": 335.160675,
+            "header_min": 308.388733,
+            "header_max": 316.141449,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6168
+          },
+          "StaticPressure_kPa": {
+            "actual_min": 194.737152,
+            "actual_max": 1446.010864,
+            "header_min": 191.069092,
+            "header_max": 336.343719,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6168
+          },
+          "StaticTemperature_K": {
+            "actual_min": -288.079193,
+            "actual_max": 1456.19104,
+            "header_min": 1088.038208,
+            "header_max": 1456.19104,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6168
+          },
+          "HeatFlux_KcalM2H": {
+            "actual_min": 0.0,
+            "actual_max": 1.250497,
+            "header_min": -288.079193,
+            "header_max": 230.040436,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6168
+          },
+          "Yplus": {
+            "actual_min": 0.0,
+            "actual_max": 2.271307,
+            "header_min": 0.032716,
+            "header_max": 1.250497,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6168
+          },
+          "WallTemperature_K": {
+            "actual_min": -0.328952,
+            "actual_max": 2.195394,
+            "header_min": 0.0,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6168
+          },
+          "SkinFriction": {
+            "actual_min": -1.235325,
+            "actual_max": 2.194781,
+            "header_min": 0.002427,
+            "header_max": 2.271307,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6168
+          },
+          "SkinFriction_X": {
+            "actual_min": -0.484463,
+            "actual_max": 2.175775,
+            "header_min": -0.781698,
+            "header_max": 1.096582,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6168
+          },
+          "SkinFriction_Y": {
+            "actual_min": -0.0,
+            "actual_max": 1e-06,
+            "header_min": -1.235325,
+            "header_max": 2.194781,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6168
+          },
+          "SkinFriction_Z": {
+            "actual_min": -3e-06,
+            "actual_max": 0.0,
+            "header_min": -0.083597,
+            "header_max": 0.104262,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6168
+          },
+          "Area_X_mm2": {
+            "actual_min": -2e-06,
+            "actual_max": 0.0,
+            "header_min": -0.0,
+            "header_max": 1e-06,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6168
+          },
+          "Area_Y_mm2": {
+            "actual_min": -413.044006,
+            "actual_max": 0.0,
+            "header_min": -0.0,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6168
+          },
+          "Area_Z_mm2": {
+            "actual_min": -413.043945,
+            "actual_max": 0.0,
+            "header_min": -3e-06,
+            "header_max": -0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6168
+          },
+          "WallVelocity_X_ms": {
+            "actual_min": 0.0,
+            "actual_max": 0.0,
+            "header_min": 0.0,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6168
+          },
+          "WallVelocity_Y_ms": {
+            "actual_min": 0.0,
+            "actual_max": 0.0,
+            "header_min": -413.044006,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6168
+          },
+          "WallVelocity_Z_ms": {
+            "actual_min": 0.0,
+            "actual_max": 0.0,
+            "header_min": 0.0,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6168
+          }
+        }
+      },
+      {
+        "zone_index": 2,
+        "zone_label": "Zone2_Airfoil",
+        "marker_byte": 906076,
+        "data_start_byte": 906484,
+        "n_pts": 6168,
+        "extra_doubles_skipped": 4,
+        "issues": [],
+        "validation": {
+          "X_mm": {
+            "actual_min": -74.420601,
+            "actual_max": 6553.199707,
+            "header_min": 6460.536621,
+            "header_max": 6553.199707,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6168
+          },
+          "Y_mm": {
+            "actual_min": -73.300217,
+            "actual_max": 397.278259,
+            "header_min": -74.420601,
+            "header_max": 26.049526,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6168
+          },
+          "Z_mm": {
+            "actual_min": 178.248367,
+            "actual_max": 396.152252,
+            "header_min": 378.752991,
+            "header_max": 397.278259,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6168
+          },
+          "StaticPressure_kPa": {
+            "actual_min": 180.289062,
+            "actual_max": 1422.779907,
+            "header_min": 178.248367,
+            "header_max": 369.93042,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6168
+          },
+          "StaticTemperature_K": {
+            "actual_min": -383.954102,
+            "actual_max": 1412.876343,
+            "header_min": 1083.872437,
+            "header_max": 1422.779907,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6168
+          },
+          "HeatFlux_KcalM2H": {
+            "actual_min": 0.0,
+            "actual_max": 1.248305,
+            "header_min": -383.954102,
+            "header_max": 513.689819,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6168
+          },
+          "Yplus": {
+            "actual_min": 0.0,
+            "actual_max": 2.178989,
+            "header_min": 0.027281,
+            "header_max": 1.248305,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6168
+          },
+          "WallTemperature_K": {
+            "actual_min": -0.349576,
+            "actual_max": 2.248392,
+            "header_min": 0.0,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6168
+          },
+          "SkinFriction": {
+            "actual_min": -1.967978,
+            "actual_max": 2.244704,
+            "header_min": 0.000904,
+            "header_max": 2.248392,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6168
+          },
+          "SkinFriction_X": {
+            "actual_min": -1.494122,
+            "actual_max": 1.921744,
+            "header_min": -0.381662,
+            "header_max": 1.316663,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6168
+          },
+          "SkinFriction_Y": {
+            "actual_min": -2e-06,
+            "actual_max": 0.0,
+            "header_min": -1.967978,
+            "header_max": 2.244704,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6168
+          },
+          "SkinFriction_Z": {
+            "actual_min": -0.0,
+            "actual_max": 4e-06,
+            "header_min": -0.100071,
+            "header_max": 0.053751,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6168
+          },
+          "Area_X_mm2": {
+            "actual_min": 0.0,
+            "actual_max": 3e-06,
+            "header_min": -2e-06,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6168
+          },
+          "Area_Y_mm2": {
+            "actual_min": -518.351318,
+            "actual_max": 0.0,
+            "header_min": -0.0,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6168
+          },
+          "Area_Z_mm2": {
+            "actual_min": -518.351196,
+            "actual_max": 0.0,
+            "header_min": 0.0,
+            "header_max": 4e-06,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6168
+          },
+          "WallVelocity_X_ms": {
+            "actual_min": 0.0,
+            "actual_max": 0.0,
+            "header_min": 0.0,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6168
+          },
+          "WallVelocity_Y_ms": {
+            "actual_min": 0.0,
+            "actual_max": 0.0,
+            "header_min": -518.351318,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6168
+          },
+          "WallVelocity_Z_ms": {
+            "actual_min": 0.0,
+            "actual_max": 0.0,
+            "header_min": 0.0,
+            "header_max": 0.0,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6168
+          }
+        }
       }
-    ]
+    ],
+    "npz_file": "EEE-HPT-3-SURFDATA.npz",
+    "npz_size_kb": 939
   }
 }
