@@ -1,0 +1,28 @@
+{
+  "model": "PINN (pinn_model.pt)",
+  "n_test": 3000,
+  "seed": 7,
+  "noise_free": true,
+  "data_source": "SYNTHETIC analytical 3D heat-equation \u2014 NOT real turbine data",
+  "mae": 0.657328,
+  "rmse": 0.962381,
+  "r2": 0.996076,
+  "pred_min": 278.7157,
+  "pred_max": 375.9223,
+  "exact_min": 277.6255,
+  "exact_max": 376.4911,
+  "checkpoint_training_metrics": {
+    "final_mae": 0.6573284268379211,
+    "final_rmse": 0.9623810648918152,
+    "final_r2": 0.9960756698003307,
+    "residual_mean_abs": 0.0974113792181015,
+    "residual_rms": 0.15563584864139557
+  },
+  "training_config": {
+    "epochs": 4000,
+    "lbfgs_iters": 1200,
+    "lambda_physics": 1.0,
+    "lambda_initial": 2.0,
+    "lambda_boundary": 2.0
+  }
+}

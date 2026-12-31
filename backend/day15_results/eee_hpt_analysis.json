@@ -1,0 +1,1260 @@
+{
+  "hpt_T_range_used": {
+    "min_K": 800.0,
+    "max_K": 1800.0
+  },
+  "grand_total_pts": 70985,
+  "grand_valid_T_pts": 6859,
+  "grand_valid_T_pct": 9.66,
+  "files": {
+    "EEE-HPT-0-SURFDATA.npz": {
+      "blade_row": "HPT_Stator1",
+      "n_zones": 3,
+      "variables": [
+        "X_mm",
+        "Y_mm",
+        "Z_mm",
+        "StaticPressure_kPa",
+        "StaticTemperature_K",
+        "HeatFlux_KcalM2H",
+        "Yplus",
+        "WallTemperature_K",
+        "SkinFriction",
+        "SkinFriction_X",
+        "SkinFriction_Y",
+        "SkinFriction_Z",
+        "Area_X_mm2",
+        "Area_Y_mm2",
+        "Area_Z_mm2",
+        "WallVelocity_X_ms",
+        "WallVelocity_Y_ms",
+        "WallVelocity_Z_ms"
+      ],
+      "zones": {
+        "zone0": {
+          "n_pts": 6385,
+          "T_valid_hpt_range": 686,
+          "T_valid_pct": 10.74,
+          "T_negative": 1270,
+          "T_near_zero_lt10K": 5699,
+          "T_extreme_gt1800K": 0,
+          "P_valid": 6385,
+          "status": "PARTIAL",
+          "StaticTemperature_K": {
+            "n": 6385,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385,
+            "min": -6.4237,
+            "max": 1588.2981,
+            "mean": 170.6175,
+            "std": 490.6361
+          },
+          "WallTemperature_K": {
+            "n": 6385,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385,
+            "min": -0.5447,
+            "max": 3.0464,
+            "mean": 0.5188,
+            "std": 0.5559
+          },
+          "StaticPressure_kPa": {
+            "n": 6385,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385,
+            "min": 682.5129,
+            "max": 1587.7755,
+            "mean": 1409.9169,
+            "std": 297.7088
+          },
+          "HeatFlux_KcalM2H": {
+            "n": 6385,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385,
+            "min": 0.0,
+            "max": 1.8039,
+            "mean": 0.6359,
+            "std": 0.511
+          },
+          "X_mm": {
+            "n": 6385,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385,
+            "min": -52.938,
+            "max": 6340.2104,
+            "mean": 5181.1617,
+            "std": 2440.9597
+          },
+          "Y_mm": {
+            "n": 6385,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385,
+            "min": -61.0169,
+            "max": 339.7409,
+            "mean": 99.5495,
+            "std": 170.173
+          },
+          "Z_mm": {
+            "n": 6385,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385,
+            "min": 336.1385,
+            "max": 1257.9045,
+            "mean": 669.0551,
+            "std": 338.5708
+          }
+        },
+        "zone1": {
+          "n_pts": 5526,
+          "T_valid_hpt_range": 664,
+          "T_valid_pct": 12.02,
+          "T_negative": 1635,
+          "T_near_zero_lt10K": 4695,
+          "T_extreme_gt1800K": 0,
+          "P_valid": 5526,
+          "status": "PARTIAL",
+          "StaticTemperature_K": {
+            "n": 5526,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526,
+            "min": -2245.0166,
+            "max": 1649.297,
+            "mean": 186.6892,
+            "std": 525.5213
+          },
+          "WallTemperature_K": {
+            "n": 5526,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526,
+            "min": -0.526,
+            "max": 4.1614,
+            "mean": 0.4604,
+            "std": 0.5764
+          },
+          "StaticPressure_kPa": {
+            "n": 5526,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526,
+            "min": 615.3415,
+            "max": 1650.2609,
+            "mean": 1398.3126,
+            "std": 319.5997
+          },
+          "HeatFlux_KcalM2H": {
+            "n": 5526,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526,
+            "min": 0.0,
+            "max": 1.8332,
+            "mean": 0.6561,
+            "std": 0.5269
+          },
+          "X_mm": {
+            "n": 5526,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526,
+            "min": -71.801,
+            "max": 6345.583,
+            "mean": 5195.7685,
+            "std": 2424.2738
+          },
+          "Y_mm": {
+            "n": 5526,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526,
+            "min": -68.4593,
+            "max": 325.7537,
+            "mean": 94.8252,
+            "std": 166.9293
+          },
+          "Z_mm": {
+            "n": 5526,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526,
+            "min": 301.8731,
+            "max": 1262.2561,
+            "mean": 653.8834,
+            "std": 366.4469
+          }
+        },
+        "zone2": {
+          "n_pts": 5526,
+          "T_valid_hpt_range": 664,
+          "T_valid_pct": 12.02,
+          "T_negative": 1855,
+          "T_near_zero_lt10K": 4679,
+          "T_extreme_gt1800K": 0,
+          "P_valid": 5526,
+          "status": "PARTIAL",
+          "StaticTemperature_K": {
+            "n": 5526,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526,
+            "min": -1025.8499,
+            "max": 1656.1307,
+            "mean": 189.9422,
+            "std": 517.5681
+          },
+          "WallTemperature_K": {
+            "n": 5526,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526,
+            "min": -0.7734,
+            "max": 4.0135,
+            "mean": 0.3847,
+            "std": 0.5204
+          },
+          "StaticPressure_kPa": {
+            "n": 5526,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526,
+            "min": 722.4709,
+            "max": 1657.4799,
+            "mean": 1413.6732,
+            "std": 292.2999
+          },
+          "HeatFlux_KcalM2H": {
+            "n": 5526,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526,
+            "min": 0.0,
+            "max": 1.8996,
+            "mean": 0.6328,
+            "std": 0.522
+          },
+          "X_mm": {
+            "n": 5526,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526,
+            "min": -84.3617,
+            "max": 6345.1289,
+            "mean": 5194.4356,
+            "std": 2425.9073
+          },
+          "Y_mm": {
+            "n": 5526,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526,
+            "min": -80.2067,
+            "max": 373.14,
+            "mean": 107.7353,
+            "std": 192.056
+          },
+          "Z_mm": {
+            "n": 5526,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526,
+            "min": 363.4266,
+            "max": 1265.4646,
+            "mean": 702.8153,
+            "std": 357.4682
+          }
+        }
+      }
+    },
+    "EEE-HPT-1-SURFDATA.npz": {
+      "blade_row": "HPT_Rotor1",
+      "n_zones": 3,
+      "variables": [
+        "X_mm",
+        "Y_mm",
+        "Z_mm",
+        "StaticPressure_kPa",
+        "StaticTemperature_K",
+        "HeatFlux_KcalM2H",
+        "Yplus",
+        "WallTemperature_K",
+        "SkinFriction",
+        "SkinFriction_X",
+        "SkinFriction_Y",
+        "SkinFriction_Z",
+        "Area_X_mm2",
+        "Area_Y_mm2",
+        "Area_Z_mm2",
+        "WallVelocity_X_ms",
+        "WallVelocity_Y_ms",
+        "WallVelocity_Z_ms"
+      ],
+      "zones": {
+        "zone0": {
+          "n_pts": 6385,
+          "T_valid_hpt_range": 686,
+          "T_valid_pct": 10.74,
+          "T_negative": 1570,
+          "T_near_zero_lt10K": 5599,
+          "T_extreme_gt1800K": 0,
+          "P_valid": 6385,
+          "status": "PARTIAL",
+          "StaticTemperature_K": {
+            "n": 6385,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385,
+            "min": -69.8001,
+            "max": 1568.5575,
+            "mean": 156.7219,
+            "std": 451.4354
+          },
+          "WallTemperature_K": {
+            "n": 6385,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385,
+            "min": -0.5468,
+            "max": 2.0616,
+            "mean": 0.5068,
+            "std": 0.4722
+          },
+          "StaticPressure_kPa": {
+            "n": 6385,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385,
+            "min": 384.8746,
+            "max": 1543.9071,
+            "mean": 1198.2712,
+            "std": 380.0596
+          },
+          "HeatFlux_KcalM2H": {
+            "n": 6385,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385,
+            "min": 0.0,
+            "max": 1.318,
+            "mean": 0.5678,
+            "std": 0.4124
+          },
+          "X_mm": {
+            "n": 6385,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385,
+            "min": -18.0574,
+            "max": 6379.6763,
+            "mean": 5218.3186,
+            "std": 2449.8439
+          },
+          "Y_mm": {
+            "n": 6385,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385,
+            "min": -20.3305,
+            "max": 339.4481,
+            "mean": 113.7837,
+            "std": 160.1302
+          },
+          "Z_mm": {
+            "n": 6385,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385,
+            "min": 337.7393,
+            "max": 812.6094,
+            "mean": 484.349,
+            "std": 148.2982
+          }
+        },
+        "zone1": {
+          "n_pts": 5526,
+          "T_valid_hpt_range": 665,
+          "T_valid_pct": 12.03,
+          "T_negative": 1603,
+          "T_near_zero_lt10K": 3377,
+          "T_extreme_gt1800K": 0,
+          "P_valid": 5526,
+          "status": "PARTIAL",
+          "StaticTemperature_K": {
+            "n": 5526,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526,
+            "min": -773.2652,
+            "max": 1667.4908,
+            "mean": 160.0372,
+            "std": 483.3377
+          },
+          "WallTemperature_K": {
+            "n": 5526,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526,
+            "min": -0.5631,
+            "max": 4.7169,
+            "mean": 0.491,
+            "std": 0.5681
+          },
+          "StaticPressure_kPa": {
+            "n": 5526,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526,
+            "min": 436.0251,
+            "max": 1691.9561,
+            "mean": 1200.3429,
+            "std": 391.1326
+          },
+          "HeatFlux_KcalM2H": {
+            "n": 5526,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526,
+            "min": 0.0,
+            "max": 2.2222,
+            "mean": 0.6287,
+            "std": 0.4722
+          },
+          "X_mm": {
+            "n": 5526,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526,
+            "min": -56.0654,
+            "max": 6392.9492,
+            "mean": 5234.3956,
+            "std": 2435.0332
+          },
+          "Y_mm": {
+            "n": 5526,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526,
+            "min": -55.2313,
+            "max": 325.4727,
+            "mean": 107.9693,
+            "std": 159.7611
+          },
+          "Z_mm": {
+            "n": 5526,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526,
+            "min": 318.525,
+            "max": 774.787,
+            "mean": 464.9963,
+            "std": 151.4761
+          }
+        },
+        "zone2": {
+          "n_pts": 5526,
+          "T_valid_hpt_range": 664,
+          "T_valid_pct": 12.02,
+          "T_negative": 1892,
+          "T_near_zero_lt10K": 3380,
+          "T_extreme_gt1800K": 0,
+          "P_valid": 5526,
+          "status": "PARTIAL",
+          "StaticTemperature_K": {
+            "n": 5526,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526,
+            "min": -748.3831,
+            "max": 1706.2748,
+            "mean": 154.7195,
+            "std": 499.8812
+          },
+          "WallTemperature_K": {
+            "n": 5526,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526,
+            "min": -0.4941,
+            "max": 3.4569,
+            "mean": 0.45,
+            "std": 0.5386
+          },
+          "StaticPressure_kPa": {
+            "n": 5526,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526,
+            "min": 431.694,
+            "max": 1696.7225,
+            "mean": 1218.1745,
+            "std": 390.2757
+          },
+          "HeatFlux_KcalM2H": {
+            "n": 5526,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526,
+            "min": 0.0,
+            "max": 2.0325,
+            "mean": 0.6079,
+            "std": 0.4722
+          },
+          "X_mm": {
+            "n": 5526,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526,
+            "min": -57.135,
+            "max": 6390.5132,
+            "mean": 5234.1292,
+            "std": 2434.2908
+          },
+          "Y_mm": {
+            "n": 5526,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526,
+            "min": -56.1806,
+            "max": 366.2346,
+            "mean": 123.0464,
+            "std": 179.5901
+          },
+          "Z_mm": {
+            "n": 5526,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526,
+            "min": 364.2566,
+            "max": 819.6073,
+            "mean": 501.6427,
+            "std": 163.1853
+          }
+        }
+      }
+    },
+    "EEE-HPT-2-SURFDATA.npz": {
+      "blade_row": "HPT_Stator2",
+      "n_zones": 5,
+      "variables": [
+        "X_mm",
+        "Y_mm",
+        "Z_mm",
+        "StaticPressure_kPa",
+        "StaticTemperature_K",
+        "HeatFlux_KcalM2H",
+        "Yplus",
+        "WallTemperature_K",
+        "SkinFriction",
+        "SkinFriction_X",
+        "SkinFriction_Y",
+        "SkinFriction_Z",
+        "Area_X_mm2",
+        "Area_Y_mm2",
+        "Area_Z_mm2",
+        "WallVelocity_X_ms",
+        "WallVelocity_Y_ms",
+        "WallVelocity_Z_ms"
+      ],
+      "zones": {
+        "zone0": {
+          "n_pts": 953,
+          "T_valid_hpt_range": 0,
+          "T_valid_pct": 0.0,
+          "T_negative": 0,
+          "T_near_zero_lt10K": 0,
+          "T_extreme_gt1800K": 953,
+          "P_valid": 0,
+          "status": "INVALID",
+          "StaticTemperature_K": {
+            "n": 953,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 953,
+            "min": 6401.6636,
+            "max": 6453.9395,
+            "mean": 6433.0646,
+            "std": 19.3028
+          },
+          "WallTemperature_K": {
+            "n": 953,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 953,
+            "min": -49.221,
+            "max": 2.6203,
+            "mean": -23.551,
+            "std": 17.6
+          },
+          "StaticPressure_kPa": {
+            "n": 953,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 953,
+            "min": 6402.0322,
+            "max": 6453.7451,
+            "mean": 6431.2612,
+            "std": 18.8811
+          },
+          "HeatFlux_KcalM2H": {
+            "n": 953,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 953,
+            "min": -48.2807,
+            "max": 6453.9434,
+            "mean": 3206.6596,
+            "std": 3227.463
+          },
+          "X_mm": {
+            "n": 953,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 953,
+            "min": 6406.2671,
+            "max": 6451.3237,
+            "mean": 6432.4574,
+            "std": 16.6224
+          },
+          "Y_mm": {
+            "n": 953,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 953,
+            "min": 6405.8564,
+            "max": 6451.6255,
+            "mean": 6432.4456,
+            "std": 16.613
+          },
+          "Z_mm": {
+            "n": 953,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 953,
+            "min": 6403.8853,
+            "max": 6452.918,
+            "mean": 6433.0901,
+            "std": 17.3888
+          }
+        },
+        "zone2": {
+          "n_pts": 5390,
+          "T_valid_hpt_range": 0,
+          "T_valid_pct": 0.0,
+          "T_negative": 0,
+          "T_near_zero_lt10K": 5390,
+          "T_extreme_gt1800K": 0,
+          "P_valid": 0,
+          "status": "INVALID",
+          "StaticTemperature_K": {
+            "n": 5390,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5390,
+            "min": 0.0,
+            "max": 1.6091,
+            "mean": 0.257,
+            "std": 0.3412
+          },
+          "WallTemperature_K": {
+            "n": 5390,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5390,
+            "min": -0.7208,
+            "max": 1.1114,
+            "mean": 0.0669,
+            "std": 0.2533
+          },
+          "StaticPressure_kPa": {
+            "n": 5390,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5390,
+            "min": 0.0,
+            "max": 0.9372,
+            "mean": 0.2575,
+            "std": 0.3005
+          },
+          "HeatFlux_KcalM2H": {
+            "n": 5390,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5390,
+            "min": -0.4274,
+            "max": 1.2542,
+            "mean": 0.3248,
+            "std": 0.2747
+          },
+          "X_mm": {
+            "n": 5390,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5390,
+            "min": 277.928,
+            "max": 1327.4822,
+            "mean": 797.381,
+            "std": 449.3893
+          },
+          "Y_mm": {
+            "n": 5390,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5390,
+            "min": -1.798,
+            "max": 1322.521,
+            "mean": 710.9168,
+            "std": 652.3451
+          },
+          "Z_mm": {
+            "n": 5390,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5390,
+            "min": -1.3392,
+            "max": 1.0476,
+            "mean": 0.2851,
+            "std": 0.3408
+          }
+        },
+        "zone3": {
+          "n_pts": 841,
+          "T_valid_hpt_range": 0,
+          "T_valid_pct": 0.0,
+          "T_negative": 0,
+          "T_near_zero_lt10K": 0,
+          "T_extreme_gt1800K": 841,
+          "P_valid": 0,
+          "status": "INVALID",
+          "StaticTemperature_K": {
+            "n": 841,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 841,
+            "min": 6392.9492,
+            "max": 6452.0977,
+            "mean": 6428.7334,
+            "std": 19.0177
+          },
+          "WallTemperature_K": {
+            "n": 841,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 841,
+            "min": -57.8308,
+            "max": 7.1532,
+            "mean": -29.3572,
+            "std": 19.8642
+          },
+          "StaticPressure_kPa": {
+            "n": 841,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 841,
+            "min": 6406.1987,
+            "max": 6451.4072,
+            "mean": 6433.0468,
+            "std": 16.6011
+          },
+          "HeatFlux_KcalM2H": {
+            "n": 841,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 841,
+            "min": -35.6337,
+            "max": 6457.6729,
+            "mean": 2612.9721,
+            "std": 3166.5043
+          },
+          "X_mm": {
+            "n": 841,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 841,
+            "min": 6392.9492,
+            "max": 6457.6729,
+            "mean": 6428.2422,
+            "std": 20.8878
+          },
+          "Y_mm": {
+            "n": 841,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 841,
+            "min": 6392.9492,
+            "max": 6457.6729,
+            "mean": 6428.5445,
+            "std": 21.4642
+          },
+          "Z_mm": {
+            "n": 841,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 841,
+            "min": 6392.9492,
+            "max": 6457.6729,
+            "mean": 6431.0354,
+            "std": 18.7883
+          }
+        },
+        "zone4": {
+          "n_pts": 4680,
+          "T_valid_hpt_range": 0,
+          "T_valid_pct": 0.0,
+          "T_negative": 0,
+          "T_near_zero_lt10K": 4680,
+          "T_extreme_gt1800K": 0,
+          "P_valid": 0,
+          "status": "INVALID",
+          "StaticTemperature_K": {
+            "n": 4680,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 4680,
+            "min": 0.0,
+            "max": 2.2737,
+            "mean": 0.2759,
+            "std": 0.383
+          },
+          "WallTemperature_K": {
+            "n": 4680,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 4680,
+            "min": -1.6028,
+            "max": 2.5468,
+            "mean": 0.0417,
+            "std": 0.3293
+          },
+          "StaticPressure_kPa": {
+            "n": 4680,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 4680,
+            "min": 0.0,
+            "max": 1.2383,
+            "mean": 0.2637,
+            "std": 0.2998
+          },
+          "HeatFlux_KcalM2H": {
+            "n": 4680,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 4680,
+            "min": -0.1748,
+            "max": 2.8158,
+            "mean": 0.3007,
+            "std": 0.3019
+          },
+          "X_mm": {
+            "n": 4680,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 4680,
+            "min": 277.1073,
+            "max": 1360.9998,
+            "mean": 729.4878,
+            "std": 442.6529
+          },
+          "Y_mm": {
+            "n": 4680,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 4680,
+            "min": -137.6257,
+            "max": 1361.8818,
+            "mean": 799.798,
+            "std": 636.4856
+          },
+          "Z_mm": {
+            "n": 4680,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 4680,
+            "min": -724.7217,
+            "max": 111.9855,
+            "mean": 0.1219,
+            "std": 20.2367
+          }
+        },
+        "zone5": {
+          "n_pts": 5526,
+          "T_valid_hpt_range": 664,
+          "T_valid_pct": 12.02,
+          "T_negative": 871,
+          "T_near_zero_lt10K": 4642,
+          "T_extreme_gt1800K": 0,
+          "P_valid": 5526,
+          "status": "PARTIAL",
+          "StaticTemperature_K": {
+            "n": 5526,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526,
+            "min": -1640.4086,
+            "max": 1362.7654,
+            "mean": 154.0434,
+            "std": 433.1823
+          },
+          "WallTemperature_K": {
+            "n": 5526,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526,
+            "min": -0.5738,
+            "max": 2.6897,
+            "mean": 0.2293,
+            "std": 0.2612
+          },
+          "StaticPressure_kPa": {
+            "n": 5526,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526,
+            "min": 330.2058,
+            "max": 1362.7654,
+            "mean": 1047.4912,
+            "std": 404.8622
+          },
+          "HeatFlux_KcalM2H": {
+            "n": 5526,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526,
+            "min": 0.0,
+            "max": 1.3206,
+            "mean": 0.4082,
+            "std": 0.303
+          },
+          "X_mm": {
+            "n": 5526,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526,
+            "min": -70.8974,
+            "max": 6460.5366,
+            "mean": 5283.9731,
+            "std": 2463.3053
+          },
+          "Y_mm": {
+            "n": 5526,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526,
+            "min": -67.6925,
+            "max": 380.9495,
+            "mean": 115.7582,
+            "std": 191.5001
+          },
+          "Z_mm": {
+            "n": 5526,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 5526,
+            "min": 327.8528,
+            "max": 529.7142,
+            "mean": 398.4213,
+            "std": 53.8524
+          }
+        }
+      }
+    },
+    "EEE-HPT-3-SURFDATA.npz": {
+      "blade_row": "HPT_Rotor2",
+      "n_zones": 3,
+      "variables": [
+        "X_mm",
+        "Y_mm",
+        "Z_mm",
+        "StaticPressure_kPa",
+        "StaticTemperature_K",
+        "HeatFlux_KcalM2H",
+        "Yplus",
+        "WallTemperature_K",
+        "SkinFriction",
+        "SkinFriction_X",
+        "SkinFriction_Y",
+        "SkinFriction_Z",
+        "Area_X_mm2",
+        "Area_Y_mm2",
+        "Area_Z_mm2",
+        "WallVelocity_X_ms",
+        "WallVelocity_Y_ms",
+        "WallVelocity_Z_ms"
+      ],
+      "zones": {
+        "zone0": {
+          "n_pts": 6385,
+          "T_valid_hpt_range": 686,
+          "T_valid_pct": 10.74,
+          "T_negative": 2187,
+          "T_near_zero_lt10K": 5658,
+          "T_extreme_gt1800K": 0,
+          "P_valid": 6385,
+          "status": "PARTIAL",
+          "StaticTemperature_K": {
+            "n": 6385,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385,
+            "min": -46.4579,
+            "max": 1369.5271,
+            "mean": 132.4387,
+            "std": 382.0387
+          },
+          "WallTemperature_K": {
+            "n": 6385,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385,
+            "min": -0.3801,
+            "max": 1.5899,
+            "mean": 0.3077,
+            "std": 0.2923
+          },
+          "StaticPressure_kPa": {
+            "n": 6385,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385,
+            "min": 168.8931,
+            "max": 1321.6025,
+            "mean": 927.0201,
+            "std": 423.2481
+          },
+          "HeatFlux_KcalM2H": {
+            "n": 6385,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385,
+            "min": 0.0,
+            "max": 1.0873,
+            "mean": 0.3442,
+            "std": 0.2489
+          },
+          "X_mm": {
+            "n": 6385,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385,
+            "min": -17.1372,
+            "max": 6497.563,
+            "mean": 5312.7779,
+            "std": 2493.4021
+          },
+          "Y_mm": {
+            "n": 6385,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385,
+            "min": -19.0812,
+            "max": 335.6686,
+            "mean": 111.1999,
+            "std": 154.0875
+          },
+          "Z_mm": {
+            "n": 6385,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6385,
+            "min": 164.5131,
+            "max": 381.2065,
+            "mean": 310.6953,
+            "std": 67.0247
+          }
+        },
+        "zone1": {
+          "n_pts": 6168,
+          "T_valid_hpt_range": 740,
+          "T_valid_pct": 12.0,
+          "T_negative": 2080,
+          "T_near_zero_lt10K": 4364,
+          "T_extreme_gt1800K": 0,
+          "P_valid": 6168,
+          "status": "PARTIAL",
+          "StaticTemperature_K": {
+            "n": 6168,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6168,
+            "min": -288.0792,
+            "max": 1456.191,
+            "mean": 134.7783,
+            "std": 397.8734
+          },
+          "WallTemperature_K": {
+            "n": 6168,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6168,
+            "min": -0.329,
+            "max": 2.1954,
+            "mean": 0.2385,
+            "std": 0.2797
+          },
+          "StaticPressure_kPa": {
+            "n": 6168,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6168,
+            "min": 194.7372,
+            "max": 1446.0109,
+            "mean": 919.1498,
+            "std": 427.7208
+          },
+          "HeatFlux_KcalM2H": {
+            "n": 6168,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6168,
+            "min": 0.0,
+            "max": 1.2505,
+            "mean": 0.3418,
+            "std": 0.265
+          },
+          "X_mm": {
+            "n": 6168,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6168,
+            "min": -63.3244,
+            "max": 6553.1997,
+            "mean": 5337.1675,
+            "std": 2477.9088
+          },
+          "Y_mm": {
+            "n": 6168,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6168,
+            "min": -62.4339,
+            "max": 316.1414,
+            "mean": 102.581,
+            "std": 154.1755
+          },
+          "Z_mm": {
+            "n": 6168,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6168,
+            "min": 191.0691,
+            "max": 335.1607,
+            "mean": 284.5621,
+            "std": 38.639
+          }
+        },
+        "zone2": {
+          "n_pts": 6168,
+          "T_valid_hpt_range": 740,
+          "T_valid_pct": 12.0,
+          "T_negative": 2155,
+          "T_near_zero_lt10K": 4190,
+          "T_extreme_gt1800K": 0,
+          "P_valid": 6168,
+          "status": "PARTIAL",
+          "StaticTemperature_K": {
+            "n": 6168,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6168,
+            "min": -383.9541,
+            "max": 1412.8763,
+            "mean": 133.7836,
+            "std": 408.7747
+          },
+          "WallTemperature_K": {
+            "n": 6168,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6168,
+            "min": -0.3496,
+            "max": 2.2484,
+            "mean": 0.2611,
+            "std": 0.3158
+          },
+          "StaticPressure_kPa": {
+            "n": 6168,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6168,
+            "min": 180.2891,
+            "max": 1422.7799,
+            "mean": 941.9171,
+            "std": 441.396
+          },
+          "HeatFlux_KcalM2H": {
+            "n": 6168,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6168,
+            "min": 0.0,
+            "max": 1.2483,
+            "mean": 0.348,
+            "std": 0.2782
+          },
+          "X_mm": {
+            "n": 6168,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6168,
+            "min": -74.4206,
+            "max": 6553.1997,
+            "mean": 5337.9748,
+            "std": 2477.3237
+          },
+          "Y_mm": {
+            "n": 6168,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6168,
+            "min": -73.3002,
+            "max": 397.2783,
+            "mean": 128.0394,
+            "std": 187.8188
+          },
+          "Z_mm": {
+            "n": 6168,
+            "nan": 0,
+            "inf": 0,
+            "n_finite": 6168,
+            "min": 178.2484,
+            "max": 396.1523,
+            "mean": 321.4746,
+            "std": 73.3588
+          }
+        }
+      }
+    }
+  },
+  "suitability": {
+    "direct_supervised_pinn_training": {
+      "verdict": "NOT SUITABLE \u2014 YET",
+      "reason": "Only 10-12% of extracted points have T > 800 K. Remaining ~88% are endwall/hub/shroud with T near 0 or negative. Filtering to T>900K gives ~686-740 pts per zone (too sparse). Temperature domain (1079-1588K) does not overlap with existing PINN synthetic training range (277-376K). Would require retraining."
+    },
+    "boundary_condition_evaluation": {
+      "verdict": "PARTIAL",
+      "reason": "StaticTemperature_K max values (1363-1706K) are physically correct for HPT surfaces. Can provide T_wall BC for a future HPT-scale PINN. WallTemperature_K stores a delta/normalised value (range -2 to +8K), NOT absolute wall temperature \u2014 unsuitable as direct BC."
+    },
+    "qualitative_cfd_comparison": {
+      "verdict": "SUITABLE",
+      "reason": "StaticTemperature_K max values (1363-1706K) match published GE EEE HPT operating conditions (inlet T0=1588K). Coordinate ranges and pressure values are physically consistent. Suitable for qualitative comparison with published CFD results."
+    },
+    "future_real_data_validation": {
+      "verdict": "SUITABLE after filtering",
+      "reason": "After filtering to T > 900K and normalising X,Y,Z to [0,1] using blade bounding box, extracted StaticTemperature_K can serve as validation labels for a future HPT-scale PINN. File 2 (Stator2) zones 0-4 are INVALID and must be excluded. File 2 zone 5 and all zones of files 0, 1, 3 have valid T_max."
+    }
+  },
+  "notes": [
+    "WallTemperature_K range [-2,+8]K across all files \u2014 not absolute wall T.",
+    "StaticTemperature_K is the physically meaningful temperature field.",
+    "Negative StaticT values are endwall/circumferential geometry artefacts.",
+    "File 2 (Stator2) has 6 zones due to pseudo-markers in connectivity data; zones 0-4 invalid.",
+    "Day 14 NPZ files were opened read-only. Not modified."
+  ]
+}

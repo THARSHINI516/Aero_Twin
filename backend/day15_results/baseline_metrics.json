@@ -1,0 +1,14 @@
+{
+  "model": "Baseline MLP (temperature_model.pt)",
+  "n_test": 3000,
+  "seed": 7,
+  "noise_free": true,
+  "data_source": "SYNTHETIC analytical 3D heat-equation \u2014 NOT real turbine data",
+  "mae": 0.483541,
+  "rmse": 0.648508,
+  "r2": 0.998218,
+  "pred_min": 277.1668,
+  "pred_max": 376.3572,
+  "exact_min": 277.6255,
+  "exact_max": 376.4911
+}

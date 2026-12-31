@@ -1,0 +1,141 @@
+{
+  "baseline": {
+    "name": "Baseline MLP (temperature_model.pt)",
+    "architecture": "TemperatureNet (4\u219264\u219264\u219264\u21921, tanh)",
+    "n_params": 8705,
+    "input_dim": 4,
+    "output_dim": 1,
+    "forward_pass_finite": true,
+    "output_shape": [
+      5,
+      1
+    ],
+    "layers": [
+      {
+        "layer": "network.0",
+        "type": "Linear",
+        "in_features": 4,
+        "out_features": 64
+      },
+      {
+        "layer": "network.1",
+        "type": "Tanh"
+      },
+      {
+        "layer": "network.2",
+        "type": "Linear",
+        "in_features": 64,
+        "out_features": 64
+      },
+      {
+        "layer": "network.3",
+        "type": "Tanh"
+      },
+      {
+        "layer": "network.4",
+        "type": "Linear",
+        "in_features": 64,
+        "out_features": 64
+      },
+      {
+        "layer": "network.5",
+        "type": "Tanh"
+      },
+      {
+        "layer": "network.6",
+        "type": "Linear",
+        "in_features": 64,
+        "out_features": 1
+      }
+    ],
+    "out_min": 277.0184326171875,
+    "out_span": 103.24664306640625,
+    "in_min": [
+      1.3168556506570894e-05,
+      2.7464833692647517e-05,
+      5.733306534239091e-05,
+      1.3282305189932231e-05
+    ],
+    "in_span": [
+      0.9999638199806213,
+      0.9999549984931946,
+      0.9999364018440247,
+      0.9999387264251709
+    ]
+  },
+  "pinn": {
+    "name": "PINN (pinn_model.pt)",
+    "architecture": "TemperatureNet (4\u219264\u219264\u219264\u21921, tanh)",
+    "n_params": 8705,
+    "input_dim": 4,
+    "output_dim": 1,
+    "forward_pass_finite": true,
+    "output_shape": [
+      5,
+      1
+    ],
+    "layers": [
+      {
+        "layer": "network.0",
+        "type": "Linear",
+        "in_features": 4,
+        "out_features": 64
+      },
+      {
+        "layer": "network.1",
+        "type": "Tanh"
+      },
+      {
+        "layer": "network.2",
+        "type": "Linear",
+        "in_features": 64,
+        "out_features": 64
+      },
+      {
+        "layer": "network.3",
+        "type": "Tanh"
+      },
+      {
+        "layer": "network.4",
+        "type": "Linear",
+        "in_features": 64,
+        "out_features": 64
+      },
+      {
+        "layer": "network.5",
+        "type": "Tanh"
+      },
+      {
+        "layer": "network.6",
+        "type": "Linear",
+        "in_features": 64,
+        "out_features": 1
+      }
+    ],
+    "out_min": 277.0184326171875,
+    "out_span": 103.24664306640625,
+    "config": {
+      "epochs": 4000,
+      "lbfgs_iters": 1200,
+      "learning_rate": 0.001,
+      "n_data": 4000,
+      "n_collocation": 4000,
+      "n_initial": 2000,
+      "n_boundary": 2400,
+      "lambda_physics": 1.0,
+      "lambda_initial": 2.0,
+      "lambda_boundary": 2.0,
+      "seed": 42,
+      "data_noise_std": 0.5,
+      "final_mae": 0.6573284268379211,
+      "final_rmse": 0.9623810648918152,
+      "final_r2": 0.9960756698003307,
+      "residual_mean_abs": 0.0974113792181015,
+      "residual_rms": 0.15563584864139557,
+      "residual_scale": 5.0,
+      "data_source": "SYNTHETIC analytical 3D heat-equation solution - NOT real turbine measurements"
+    }
+  },
+  "normalisation_compatible": true,
+  "note": "Architectures identical (TemperatureNet). Training objective differs."
+}

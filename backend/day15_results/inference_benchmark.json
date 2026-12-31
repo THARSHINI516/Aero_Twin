@@ -1,0 +1,71 @@
+{
+  "methodology": {
+    "timer": "time.perf_counter() wall-clock",
+    "n_warmup": 5,
+    "n_timed": 50,
+    "device": "CPU",
+    "units": "milliseconds per batch"
+  },
+  "batch_sizes": {
+    "1": {
+      "baseline": {
+        "mean_ms": 0.2057,
+        "std_ms": 0.0853,
+        "min_ms": 0.128,
+        "max_ms": 0.496,
+        "n_warmup": 5,
+        "n_timed": 50
+      },
+      "pinn": {
+        "mean_ms": 0.1586,
+        "std_ms": 0.1135,
+        "min_ms": 0.128,
+        "max_ms": 0.9225,
+        "n_warmup": 5,
+        "n_timed": 50
+      },
+      "baseline_us_per_sample": 205.7,
+      "pinn_us_per_sample": 158.6
+    },
+    "100": {
+      "baseline": {
+        "mean_ms": 0.5319,
+        "std_ms": 0.3972,
+        "min_ms": 0.3149,
+        "max_ms": 2.7484,
+        "n_warmup": 5,
+        "n_timed": 50
+      },
+      "pinn": {
+        "mean_ms": 0.359,
+        "std_ms": 0.0765,
+        "min_ms": 0.3137,
+        "max_ms": 0.6482,
+        "n_warmup": 5,
+        "n_timed": 50
+      },
+      "baseline_us_per_sample": 5.319,
+      "pinn_us_per_sample": 3.59
+    },
+    "1000": {
+      "baseline": {
+        "mean_ms": 1.0558,
+        "std_ms": 0.3319,
+        "min_ms": 0.7737,
+        "max_ms": 2.6146,
+        "n_warmup": 5,
+        "n_timed": 50
+      },
+      "pinn": {
+        "mean_ms": 0.981,
+        "std_ms": 0.2155,
+        "min_ms": 0.8302,
+        "max_ms": 1.8552,
+        "n_warmup": 5,
+        "n_timed": 50
+      },
+      "baseline_us_per_sample": 1.0558,
+      "pinn_us_per_sample": 0.981
+    }
+  }
+}

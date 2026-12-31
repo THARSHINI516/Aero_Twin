@@ -1,0 +1,31 @@
+{
+  "pde": "T_t - alpha*(T_xx + T_yy + T_zz) = 0",
+  "alpha": 0.05,
+  "n_collocation": 1000,
+  "seed": 999,
+  "data_source": "SYNTHETIC analytical domain \u2014 NOT real turbine data",
+  "differentiation_method": "PyTorch Autograd (torch.autograd.grad, create_graph=True)",
+  "baseline": {
+    "mean_abs": 4.421267,
+    "rms": 6.467377,
+    "max_abs": 36.024567,
+    "std": 6.39565,
+    "pct_below_1": 17.7
+  },
+  "pinn": {
+    "mean_abs": 0.097411,
+    "rms": 0.155636,
+    "max_abs": 2.242476,
+    "std": 0.155578,
+    "pct_below_1": 99.8
+  },
+  "pinn_improvement": {
+    "mean_abs_ratio": 45.39,
+    "rms_ratio": 41.55
+  },
+  "limitations": [
+    "Residuals computed on synthetic domain, not real HPT conditions.",
+    "Lower residual on synthetic domain does not guarantee real-world accuracy.",
+    "alpha=0.05 is a demo value, not a physical turbine material property."
+  ]
+}

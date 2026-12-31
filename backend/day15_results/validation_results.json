@@ -1,0 +1,297 @@
+{
+  "n_pass": 58,
+  "n_fail": 0,
+  "overall": "PASS",
+  "checks": [
+    {
+      "label": "exists: baseline_metrics.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "exists: pinn_metrics.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "exists: physics_comparison.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "exists: inference_benchmark.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "exists: eee_hpt_analysis.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "exists: model_comparison.csv",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "exists: validation_results.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "baseline_metrics has mae",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "baseline_metrics has rmse",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "baseline_metrics has r2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "baseline mae is finite",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "baseline r2 > 0.99",
+      "status": "PASS",
+      "detail": "r2=0.998218"
+    },
+    {
+      "label": "baseline mae < 2.0",
+      "status": "PASS",
+      "detail": "mae=0.4835"
+    },
+    {
+      "label": "pinn_metrics has mae",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "pinn_metrics has rmse",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "pinn_metrics has r2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "pinn mae is finite",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "pinn r2 > 0.99",
+      "status": "PASS",
+      "detail": "r2=0.996076"
+    },
+    {
+      "label": "same n_test",
+      "status": "PASS",
+      "detail": "3000 vs 3000"
+    },
+    {
+      "label": "same seed",
+      "status": "PASS",
+      "detail": "7 vs 7"
+    },
+    {
+      "label": "same noise_free",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "physics_comparison has baseline",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "physics_comparison has pinn",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "PINN residual mean < baseline",
+      "status": "PASS",
+      "detail": "PINN=0.0974 vs Baseline=4.4213"
+    },
+    {
+      "label": "PINN residual rms < baseline",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "improvement ratio > 1",
+      "status": "PASS",
+      "detail": "ratio=45.4\u00d7"
+    },
+    {
+      "label": "benchmark has batch_sizes",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "benchmark has methodology",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "benchmark batch 1 exists",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "batch 1 baseline mean_ms > 0",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "batch 1 pinn mean_ms > 0",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "benchmark batch 100 exists",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "batch 100 baseline mean_ms > 0",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "batch 100 pinn mean_ms > 0",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "benchmark batch 1000 exists",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "batch 1000 baseline mean_ms > 0",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "batch 1000 pinn mean_ms > 0",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "eee_hpt has grand_total_pts",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "eee_hpt total pts > 50000",
+      "status": "PASS",
+      "detail": "70985"
+    },
+    {
+      "label": "eee_hpt has 4 files",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "eee_hpt has suitability",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "model_comparison.csv has 2 rows",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "csv has metric columns",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "same n_test both models",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "same seed both models",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "same noise_free flag",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "same exact_min both models",
+      "status": "PASS",
+      "detail": "base=277.6255 pinn=277.6255"
+    },
+    {
+      "label": "same exact_max both models",
+      "status": "PASS",
+      "detail": "base=376.4911 pinn=376.4911"
+    },
+    {
+      "label": "physics residual baseline reproducible",
+      "status": "PASS",
+      "detail": "rerun=4.4213 stored=4.4213"
+    },
+    {
+      "label": "physics residual pinn reproducible",
+      "status": "PASS",
+      "detail": "rerun=0.0974 stored=0.0974"
+    },
+    {
+      "label": "EEE-HPT-0-SURFDATA.npz exists",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "EEE-HPT-0-SURFDATA.npz has zone arrays",
+      "status": "PASS",
+      "detail": "54 arrays"
+    },
+    {
+      "label": "EEE-HPT-1-SURFDATA.npz exists",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "EEE-HPT-1-SURFDATA.npz has zone arrays",
+      "status": "PASS",
+      "detail": "54 arrays"
+    },
+    {
+      "label": "EEE-HPT-2-SURFDATA.npz exists",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "EEE-HPT-2-SURFDATA.npz has zone arrays",
+      "status": "PASS",
+      "detail": "90 arrays"
+    },
+    {
+      "label": "EEE-HPT-3-SURFDATA.npz exists",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "EEE-HPT-3-SURFDATA.npz has zone arrays",
+      "status": "PASS",
+      "detail": "54 arrays"
+    }
+  ]
+}
