@@ -1,0 +1,2386 @@
+{
+  "grand_total_pts": 70985,
+  "n_files": 4,
+  "files": {
+    "EEE-HPT-0-SURFDATA.npz": {
+      "blade_row": "HPT_Stator1",
+      "n_zones": 3,
+      "file_size_kb": 871.7,
+      "zones": {
+        "zone0": {
+          "n_vars": 18,
+          "variables": {
+            "Area_X_mm2": {
+              "min": -0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6385
+            },
+            "Area_Y_mm2": {
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6385
+            },
+            "Area_Z_mm2": {
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6385
+            },
+            "HeatFlux_KcalM2H": {
+              "min": 0.0,
+              "max": 1.803903,
+              "mean": 0.635869,
+              "std": 0.510954,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6385
+            },
+            "SkinFriction": {
+              "min": -0.664417,
+              "max": 3.35591,
+              "mean": 0.507901,
+              "std": 0.68335,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6385
+            },
+            "SkinFriction_X": {
+              "min": -0.686992,
+              "max": 0.563421,
+              "mean": -0.022051,
+              "std": 0.097637,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6385
+            },
+            "SkinFriction_Y": {
+              "min": -4e-06,
+              "max": 3e-06,
+              "mean": 0.0,
+              "std": 1e-06,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6385
+            },
+            "SkinFriction_Z": {
+              "min": -2e-06,
+              "max": 3e-06,
+              "mean": -0.0,
+              "std": 1e-06,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6385
+            },
+            "StaticPressure_kPa": {
+              "min": 682.512878,
+              "max": 1587.775513,
+              "mean": 1409.916874,
+              "std": 297.708814,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6385
+            },
+            "StaticTemperature_K": {
+              "min": -6.423698,
+              "max": 1588.298096,
+              "mean": 170.617532,
+              "std": 490.636142,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6385
+            },
+            "WallTemperature_K": {
+              "min": -0.544681,
+              "max": 3.046359,
+              "mean": 0.518774,
+              "std": 0.555854,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6385
+            },
+            "WallVelocity_X_ms": {
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6385
+            },
+            "WallVelocity_Y_ms": {
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6385
+            },
+            "WallVelocity_Z_ms": {
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6385
+            },
+            "X_mm": {
+              "min": -52.938034,
+              "max": 6340.210449,
+              "mean": 5181.161718,
+              "std": 2440.959704,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6385
+            },
+            "Y_mm": {
+              "min": -61.016937,
+              "max": 339.740906,
+              "mean": 99.549535,
+              "std": 170.173024,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6385
+            },
+            "Yplus": {
+              "min": 0.0,
+              "max": 3.635822,
+              "mean": 0.358034,
+              "std": 0.626741,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6385
+            },
+            "Z_mm": {
+              "min": 336.138519,
+              "max": 1257.904541,
+              "mean": 669.055071,
+              "std": 338.570819,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6385
+            }
+          },
+          "n_pts": 6385
+        },
+        "zone1": {
+          "n_vars": 18,
+          "variables": {
+            "Area_X_mm2": {
+              "min": -3e-06,
+              "max": 0.0,
+              "mean": -0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "Area_Y_mm2": {
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "Area_Z_mm2": {
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "HeatFlux_KcalM2H": {
+              "min": 0.0,
+              "max": 1.83317,
+              "mean": 0.656142,
+              "std": 0.52689,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "SkinFriction": {
+              "min": -0.887221,
+              "max": 3.53637,
+              "mean": 0.655032,
+              "std": 0.82549,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "SkinFriction_X": {
+              "min": -0.844916,
+              "max": 4.003981,
+              "mean": 0.077904,
+              "std": 0.316098,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "SkinFriction_Y": {
+              "min": -0.0,
+              "max": 1e-06,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "SkinFriction_Z": {
+              "min": -4e-06,
+              "max": 0.0,
+              "mean": -0.0,
+              "std": 1e-06,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "StaticPressure_kPa": {
+              "min": 615.341492,
+              "max": 1650.260864,
+              "mean": 1398.312602,
+              "std": 319.599743,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "StaticTemperature_K": {
+              "min": -2245.016602,
+              "max": 1649.296997,
+              "mean": 186.689207,
+              "std": 525.521308,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "WallTemperature_K": {
+              "min": -0.526039,
+              "max": 4.161447,
+              "mean": 0.46043,
+              "std": 0.576447,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "WallVelocity_X_ms": {
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "WallVelocity_Y_ms": {
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "WallVelocity_Z_ms": {
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "X_mm": {
+              "min": -71.800987,
+              "max": 6345.583008,
+              "mean": 5195.768545,
+              "std": 2424.273836,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "Y_mm": {
+              "min": -68.459328,
+              "max": 325.753662,
+              "mean": 94.825191,
+              "std": 166.929317,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "Yplus": {
+              "min": 0.0,
+              "max": 4.103551,
+              "mean": 0.450437,
+              "std": 0.8004,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "Z_mm": {
+              "min": 301.873108,
+              "max": 1262.256104,
+              "mean": 653.883439,
+              "std": 366.446851,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            }
+          },
+          "n_pts": 5526
+        },
+        "zone2": {
+          "n_vars": 18,
+          "variables": {
+            "Area_X_mm2": {
+              "min": 0.0,
+              "max": 4e-06,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "Area_Y_mm2": {
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "Area_Z_mm2": {
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "HeatFlux_KcalM2H": {
+              "min": 0.0,
+              "max": 1.899588,
+              "mean": 0.632816,
+              "std": 0.521973,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "SkinFriction": {
+              "min": -1.560618,
+              "max": 3.73773,
+              "mean": 0.576351,
+              "std": 0.760375,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "SkinFriction_X": {
+              "min": -1.417256,
+              "max": 3.633368,
+              "mean": 0.017534,
+              "std": 0.286509,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "SkinFriction_Y": {
+              "min": -0.0,
+              "max": 1e-06,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "SkinFriction_Z": {
+              "min": -0.0,
+              "max": 4e-06,
+              "mean": 0.0,
+              "std": 1e-06,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "StaticPressure_kPa": {
+              "min": 722.470947,
+              "max": 1657.479858,
+              "mean": 1413.67323,
+              "std": 292.299891,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "StaticTemperature_K": {
+              "min": -1025.849854,
+              "max": 1656.130737,
+              "mean": 189.942181,
+              "std": 517.568109,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "WallTemperature_K": {
+              "min": -0.773425,
+              "max": 4.013503,
+              "mean": 0.384726,
+              "std": 0.520357,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "WallVelocity_X_ms": {
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "WallVelocity_Y_ms": {
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "WallVelocity_Z_ms": {
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "X_mm": {
+              "min": -84.361656,
+              "max": 6345.128906,
+              "mean": 5194.43557,
+              "std": 2425.907297,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "Y_mm": {
+              "min": -80.206696,
+              "max": 373.139984,
+              "mean": 107.735314,
+              "std": 192.05599,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "Yplus": {
+              "min": 0.0,
+              "max": 4.148805,
+              "mean": 0.396844,
+              "std": 0.726283,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "Z_mm": {
+              "min": 363.426636,
+              "max": 1265.4646,
+              "mean": 702.815255,
+              "std": 357.468171,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            }
+          },
+          "n_pts": 5526
+        }
+      }
+    },
+    "EEE-HPT-1-SURFDATA.npz": {
+      "blade_row": "HPT_Rotor1",
+      "n_zones": 3,
+      "file_size_kb": 877.6,
+      "zones": {
+        "zone0": {
+          "n_vars": 18,
+          "variables": {
+            "Area_X_mm2": {
+              "min": -0.0,
+              "max": 0.0,
+              "mean": -0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6385
+            },
+            "Area_Y_mm2": {
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6385
+            },
+            "Area_Z_mm2": {
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6385
+            },
+            "HeatFlux_KcalM2H": {
+              "min": 0.0,
+              "max": 1.318037,
+              "mean": 0.56777,
+              "std": 0.412351,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6385
+            },
+            "SkinFriction": {
+              "min": -2.019781,
+              "max": 1.392704,
+              "mean": -0.14132,
+              "std": 0.638881,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6385
+            },
+            "SkinFriction_X": {
+              "min": -1.265738,
+              "max": 1.473302,
+              "mean": 0.004169,
+              "std": 0.223647,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6385
+            },
+            "SkinFriction_Y": {
+              "min": -3e-06,
+              "max": 2e-06,
+              "mean": -0.0,
+              "std": 1e-06,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6385
+            },
+            "SkinFriction_Z": {
+              "min": -3e-06,
+              "max": 2e-06,
+              "mean": -0.0,
+              "std": 1e-06,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6385
+            },
+            "StaticPressure_kPa": {
+              "min": 384.874573,
+              "max": 1543.907104,
+              "mean": 1198.271249,
+              "std": 380.059571,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6385
+            },
+            "StaticTemperature_K": {
+              "min": -69.800125,
+              "max": 1568.557495,
+              "mean": 156.721915,
+              "std": 451.435439,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6385
+            },
+            "WallTemperature_K": {
+              "min": -0.546827,
+              "max": 2.061589,
+              "mean": 0.506812,
+              "std": 0.472213,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6385
+            },
+            "WallVelocity_X_ms": {
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6385
+            },
+            "WallVelocity_Y_ms": {
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6385
+            },
+            "WallVelocity_Z_ms": {
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6385
+            },
+            "X_mm": {
+              "min": -18.057398,
+              "max": 6379.67627,
+              "mean": 5218.318575,
+              "std": 2449.84388,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6385
+            },
+            "Y_mm": {
+              "min": -20.330452,
+              "max": 339.44812,
+              "mean": 113.783721,
+              "std": 160.130233,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6385
+            },
+            "Yplus": {
+              "min": 0.0,
+              "max": 2.194703,
+              "mean": 0.315482,
+              "std": 0.497806,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6385
+            },
+            "Z_mm": {
+              "min": 337.739349,
+              "max": 812.609436,
+              "mean": 484.349022,
+              "std": 148.298238,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6385
+            }
+          },
+          "n_pts": 6385
+        },
+        "zone1": {
+          "n_vars": 18,
+          "variables": {
+            "Area_X_mm2": {
+              "min": -1e-06,
+              "max": 0.0,
+              "mean": -0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "Area_Y_mm2": {
+              "min": -422.639954,
+              "max": 0.0,
+              "mean": -75.212401,
+              "std": 159.356675,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "Area_Z_mm2": {
+              "min": -419.610321,
+              "max": 0.0,
+              "mean": -5.446556,
+              "std": 47.169139,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "HeatFlux_KcalM2H": {
+              "min": 0.0,
+              "max": 2.222236,
+              "mean": 0.628656,
+              "std": 0.472234,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "SkinFriction": {
+              "min": -2.254381,
+              "max": 4.52616,
+              "mean": -0.097531,
+              "std": 0.889653,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "SkinFriction_X": {
+              "min": -0.993711,
+              "max": 4.692541,
+              "mean": 0.056543,
+              "std": 0.415778,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "SkinFriction_Y": {
+              "min": -0.0,
+              "max": 0.0,
+              "mean": -0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "SkinFriction_Z": {
+              "min": -1e-06,
+              "max": 0.0,
+              "mean": -0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "StaticPressure_kPa": {
+              "min": 436.025055,
+              "max": 1691.956055,
+              "mean": 1200.342863,
+              "std": 391.132649,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "StaticTemperature_K": {
+              "min": -773.265198,
+              "max": 1667.490845,
+              "mean": 160.037232,
+              "std": 483.337742,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "WallTemperature_K": {
+              "min": -0.563096,
+              "max": 4.716917,
+              "mean": 0.491014,
+              "std": 0.568143,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "WallVelocity_X_ms": {
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "WallVelocity_Y_ms": {
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "WallVelocity_Z_ms": {
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "X_mm": {
+              "min": -56.065434,
+              "max": 6392.949219,
+              "mean": 5234.395617,
+              "std": 2435.033246,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "Y_mm": {
+              "min": -55.231262,
+              "max": 325.472656,
+              "mean": 107.969292,
+              "std": 159.761089,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "Yplus": {
+              "min": 0.0,
+              "max": 4.527871,
+              "mean": 0.424295,
+              "std": 0.661345,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "Z_mm": {
+              "min": 318.525024,
+              "max": 774.786987,
+              "mean": 464.996308,
+              "std": 151.476057,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            }
+          },
+          "n_pts": 5526
+        },
+        "zone2": {
+          "n_vars": 18,
+          "variables": {
+            "Area_X_mm2": {
+              "min": 0.0,
+              "max": 1e-06,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "Area_Y_mm2": {
+              "min": -476.853973,
+              "max": 0.0,
+              "mean": -87.495985,
+              "std": 182.417928,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "Area_Z_mm2": {
+              "min": -476.853973,
+              "max": 0.0,
+              "mean": -6.292212,
+              "std": 54.042368,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "HeatFlux_KcalM2H": {
+              "min": 0.0,
+              "max": 2.032456,
+              "mean": 0.60791,
+              "std": 0.472241,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "SkinFriction": {
+              "min": -2.096627,
+              "max": 3.449203,
+              "mean": -0.114128,
+              "std": 0.88184,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "SkinFriction_X": {
+              "min": -0.883897,
+              "max": 3.456594,
+              "mean": 0.078304,
+              "std": 0.407345,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "SkinFriction_Y": {
+              "min": -0.0,
+              "max": 0.0,
+              "mean": -0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "SkinFriction_Z": {
+              "min": -0.0,
+              "max": 1e-06,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "StaticPressure_kPa": {
+              "min": 431.694,
+              "max": 1696.722534,
+              "mean": 1218.17454,
+              "std": 390.275664,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "StaticTemperature_K": {
+              "min": -748.383057,
+              "max": 1706.27478,
+              "mean": 154.719502,
+              "std": 499.881241,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "WallTemperature_K": {
+              "min": -0.494069,
+              "max": 3.45689,
+              "mean": 0.450009,
+              "std": 0.538639,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "WallVelocity_X_ms": {
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "WallVelocity_Y_ms": {
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "WallVelocity_Z_ms": {
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "X_mm": {
+              "min": -57.135006,
+              "max": 6390.513184,
+              "mean": 5234.129247,
+              "std": 2434.290761,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "Y_mm": {
+              "min": -56.18058,
+              "max": 366.234589,
+              "mean": 123.046389,
+              "std": 179.590107,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "Yplus": {
+              "min": 0.0,
+              "max": 3.526072,
+              "mean": 0.434657,
+              "std": 0.692891,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "Z_mm": {
+              "min": 364.256592,
+              "max": 819.6073,
+              "mean": 501.642714,
+              "std": 163.185275,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            }
+          },
+          "n_pts": 5526
+        }
+      }
+    },
+    "EEE-HPT-2-SURFDATA.npz": {
+      "blade_row": "HPT_Stator2",
+      "n_zones": 5,
+      "file_size_kb": 874.8,
+      "zones": {
+        "zone0": {
+          "n_vars": 18,
+          "variables": {
+            "Area_X_mm2": {
+              "min": 313.258789,
+              "max": 327.522339,
+              "mean": 318.904179,
+              "std": 3.74972,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 953
+            },
+            "Area_Y_mm2": {
+              "min": 325.85318,
+              "max": 353.140839,
+              "mean": 338.627677,
+              "std": 6.982092,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 953
+            },
+            "Area_Z_mm2": {
+              "min": 346.884521,
+              "max": 375.179413,
+              "mean": 361.231501,
+              "std": 7.382309,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 953
+            },
+            "HeatFlux_KcalM2H": {
+              "min": -48.280716,
+              "max": 6453.943359,
+              "mean": 3206.659606,
+              "std": 3227.462982,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 953
+            },
+            "SkinFriction": {
+              "min": -50.469887,
+              "max": 5.401799,
+              "mean": -21.356139,
+              "std": 19.095621,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 953
+            },
+            "SkinFriction_X": {
+              "min": -51.088066,
+              "max": 6.533636,
+              "mean": -22.094144,
+              "std": 20.342012,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 953
+            },
+            "SkinFriction_Y": {
+              "min": -51.139141,
+              "max": 6.71334,
+              "mean": -21.483339,
+              "std": 20.367169,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 953
+            },
+            "SkinFriction_Z": {
+              "min": 6.43298,
+              "max": 318.034271,
+              "mean": 311.48148,
+              "std": 26.291632,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 953
+            },
+            "StaticPressure_kPa": {
+              "min": 6402.032227,
+              "max": 6453.745117,
+              "mean": 6431.261178,
+              "std": 18.881058,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 953
+            },
+            "StaticTemperature_K": {
+              "min": 6401.663574,
+              "max": 6453.939453,
+              "mean": 6433.064638,
+              "std": 19.302828,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 953
+            },
+            "WallTemperature_K": {
+              "min": -49.220997,
+              "max": 2.620281,
+              "mean": -23.550974,
+              "std": 17.600042,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 953
+            },
+            "WallVelocity_X_ms": {
+              "min": 364.284149,
+              "max": 380.330627,
+              "mean": 374.18104,
+              "std": 5.01343,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 953
+            },
+            "WallVelocity_Y_ms": {
+              "min": 279.496063,
+              "max": 534.510559,
+              "mean": 385.348158,
+              "std": 63.32291,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 953
+            },
+            "WallVelocity_Z_ms": {
+              "min": 269.020416,
+              "max": 534.24646,
+              "mean": 395.491159,
+              "std": 90.483628,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 953
+            },
+            "X_mm": {
+              "min": 6406.26709,
+              "max": 6451.32373,
+              "mean": 6432.457421,
+              "std": 16.622435,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 953
+            },
+            "Y_mm": {
+              "min": 6405.856445,
+              "max": 6451.625488,
+              "mean": 6432.445579,
+              "std": 16.61296,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 953
+            },
+            "Yplus": {
+              "min": -48.281975,
+              "max": 0.592564,
+              "mean": -21.956886,
+              "std": 17.196129,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 953
+            },
+            "Z_mm": {
+              "min": 6403.885254,
+              "max": 6452.917969,
+              "mean": 6433.090137,
+              "std": 17.388773,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 953
+            }
+          },
+          "n_pts": 953
+        },
+        "zone2": {
+          "n_vars": 18,
+          "variables": {
+            "Area_X_mm2": {
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5390
+            },
+            "Area_Y_mm2": {
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5390
+            },
+            "Area_Z_mm2": {
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5390
+            },
+            "HeatFlux_KcalM2H": {
+              "min": -0.427416,
+              "max": 1.254249,
+              "mean": 0.324793,
+              "std": 0.274683,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5390
+            },
+            "SkinFriction": {
+              "min": -0.581238,
+              "max": 0.339385,
+              "mean": -0.003572,
+              "std": 0.08787,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5390
+            },
+            "SkinFriction_X": {
+              "min": -8e-06,
+              "max": 6e-06,
+              "mean": -0.0,
+              "std": 2e-06,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5390
+            },
+            "SkinFriction_Y": {
+              "min": -3e-06,
+              "max": 5e-06,
+              "mean": 0.0,
+              "std": 1e-06,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5390
+            },
+            "SkinFriction_Z": {
+              "min": -0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5390
+            },
+            "StaticPressure_kPa": {
+              "min": 0.0,
+              "max": 0.937202,
+              "mean": 0.257495,
+              "std": 0.300468,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5390
+            },
+            "StaticTemperature_K": {
+              "min": 0.0,
+              "max": 1.609078,
+              "mean": 0.256994,
+              "std": 0.341159,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5390
+            },
+            "WallTemperature_K": {
+              "min": -0.720846,
+              "max": 1.111394,
+              "mean": 0.066897,
+              "std": 0.25327,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5390
+            },
+            "WallVelocity_X_ms": {
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5390
+            },
+            "WallVelocity_Y_ms": {
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5390
+            },
+            "WallVelocity_Z_ms": {
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5390
+            },
+            "X_mm": {
+              "min": 277.92804,
+              "max": 1327.482178,
+              "mean": 797.381002,
+              "std": 449.389318,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5390
+            },
+            "Y_mm": {
+              "min": -1.798002,
+              "max": 1322.520996,
+              "mean": 710.916766,
+              "std": 652.345143,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5390
+            },
+            "Yplus": {
+              "min": -0.924155,
+              "max": 1.418258,
+              "mean": 0.214679,
+              "std": 0.343794,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5390
+            },
+            "Z_mm": {
+              "min": -1.339198,
+              "max": 1.047648,
+              "mean": 0.285146,
+              "std": 0.340782,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5390
+            }
+          },
+          "n_pts": 5390
+        },
+        "zone3": {
+          "n_vars": 18,
+          "variables": {
+            "Area_X_mm2": {
+              "min": 309.452393,
+              "max": 318.815887,
+              "mean": 313.024169,
+              "std": 2.428815,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 841
+            },
+            "Area_Y_mm2": {
+              "min": 311.024353,
+              "max": 319.176331,
+              "mean": 313.587573,
+              "std": 2.132959,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 841
+            },
+            "Area_Z_mm2": {
+              "min": 311.319153,
+              "max": 317.458374,
+              "mean": 313.523275,
+              "std": 1.953677,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 841
+            },
+            "HeatFlux_KcalM2H": {
+              "min": -35.633652,
+              "max": 6457.672852,
+              "mean": 2612.97212,
+              "std": 3166.504308,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 841
+            },
+            "SkinFriction": {
+              "min": -48.313313,
+              "max": 0.503463,
+              "mean": -24.087983,
+              "std": 16.967676,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 841
+            },
+            "SkinFriction_X": {
+              "min": -48.579922,
+              "max": 0.782885,
+              "mean": -21.943173,
+              "std": 17.090466,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 841
+            },
+            "SkinFriction_Y": {
+              "min": -48.85902,
+              "max": 320.933899,
+              "mean": 37.926181,
+              "std": 129.100027,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 841
+            },
+            "SkinFriction_Z": {
+              "min": 309.048767,
+              "max": 321.544373,
+              "mean": 314.401667,
+              "std": 3.330216,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 841
+            },
+            "StaticPressure_kPa": {
+              "min": 6406.19873,
+              "max": 6451.407227,
+              "mean": 6433.046816,
+              "std": 16.601056,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 841
+            },
+            "StaticTemperature_K": {
+              "min": 6392.949219,
+              "max": 6452.097656,
+              "mean": 6428.733419,
+              "std": 19.017714,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 841
+            },
+            "WallTemperature_K": {
+              "min": -57.830791,
+              "max": 7.153204,
+              "mean": -29.357175,
+              "std": 19.864181,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 841
+            },
+            "WallVelocity_X_ms": {
+              "min": 311.231049,
+              "max": 320.600494,
+              "mean": 314.992488,
+              "std": 2.866284,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 841
+            },
+            "WallVelocity_Y_ms": {
+              "min": 294.345306,
+              "max": 528.955566,
+              "mean": 404.01087,
+              "std": 94.358287,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 841
+            },
+            "WallVelocity_Z_ms": {
+              "min": 279.815002,
+              "max": 508.01712,
+              "mean": 400.045884,
+              "std": 93.277669,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 841
+            },
+            "X_mm": {
+              "min": 6392.949219,
+              "max": 6457.672852,
+              "mean": 6428.242228,
+              "std": 20.887806,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 841
+            },
+            "Y_mm": {
+              "min": 6392.949219,
+              "max": 6457.672852,
+              "mean": 6428.544538,
+              "std": 21.464181,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 841
+            },
+            "Yplus": {
+              "min": -64.379463,
+              "max": 32.328415,
+              "mean": -27.98955,
+              "std": 26.256555,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 841
+            },
+            "Z_mm": {
+              "min": 6392.949219,
+              "max": 6457.672852,
+              "mean": 6431.035413,
+              "std": 18.788291,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 841
+            }
+          },
+          "n_pts": 841
+        },
+        "zone4": {
+          "n_vars": 18,
+          "variables": {
+            "Area_X_mm2": {
+              "min": 0.0,
+              "max": 3.7e-05,
+              "mean": 0.0,
+              "std": 3e-06,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 4680
+            },
+            "Area_Y_mm2": {
+              "min": 0.0,
+              "max": 3.7e-05,
+              "mean": 0.0,
+              "std": 2e-06,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 4680
+            },
+            "Area_Z_mm2": {
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 4680
+            },
+            "HeatFlux_KcalM2H": {
+              "min": -0.174784,
+              "max": 2.815756,
+              "mean": 0.300749,
+              "std": 0.301888,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 4680
+            },
+            "SkinFriction": {
+              "min": -0.213797,
+              "max": 0.110617,
+              "mean": -0.011382,
+              "std": 0.030556,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 4680
+            },
+            "SkinFriction_X": {
+              "min": -0.0,
+              "max": 0.0,
+              "mean": -0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 4680
+            },
+            "SkinFriction_Y": {
+              "min": -2e-06,
+              "max": 0.0,
+              "mean": -0.0,
+              "std": 1e-06,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 4680
+            },
+            "SkinFriction_Z": {
+              "min": -1e-06,
+              "max": 0.0,
+              "mean": -0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 4680
+            },
+            "StaticPressure_kPa": {
+              "min": 0.0,
+              "max": 1.238336,
+              "mean": 0.263736,
+              "std": 0.299789,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 4680
+            },
+            "StaticTemperature_K": {
+              "min": 0.0,
+              "max": 2.273656,
+              "mean": 0.275919,
+              "std": 0.382983,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 4680
+            },
+            "WallTemperature_K": {
+              "min": -1.602761,
+              "max": 2.54684,
+              "mean": 0.041739,
+              "std": 0.329267,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 4680
+            },
+            "WallVelocity_X_ms": {
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 4680
+            },
+            "WallVelocity_Y_ms": {
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 4680
+            },
+            "WallVelocity_Z_ms": {
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 4680
+            },
+            "X_mm": {
+              "min": 277.1073,
+              "max": 1360.999756,
+              "mean": 729.487785,
+              "std": 442.652922,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 4680
+            },
+            "Y_mm": {
+              "min": -137.625717,
+              "max": 1361.881836,
+              "mean": 799.79798,
+              "std": 636.485581,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 4680
+            },
+            "Yplus": {
+              "min": -0.714622,
+              "max": 1.906628,
+              "mean": 0.295051,
+              "std": 0.386046,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 4680
+            },
+            "Z_mm": {
+              "min": -724.721741,
+              "max": 111.985458,
+              "mean": 0.121887,
+              "std": 20.236672,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 4680
+            }
+          },
+          "n_pts": 4680
+        },
+        "zone5": {
+          "n_vars": 18,
+          "variables": {
+            "Area_X_mm2": {
+              "min": 0.0,
+              "max": 2e-06,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "Area_Y_mm2": {
+              "min": 0.0,
+              "max": 3.7e-05,
+              "mean": 0.0,
+              "std": 3e-06,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "Area_Z_mm2": {
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "HeatFlux_KcalM2H": {
+              "min": 0.0,
+              "max": 1.320594,
+              "mean": 0.408154,
+              "std": 0.303037,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "SkinFriction": {
+              "min": -1.184064,
+              "max": 1.904757,
+              "mean": 0.235209,
+              "std": 0.401876,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "SkinFriction_X": {
+              "min": -0.881232,
+              "max": 2.404651,
+              "mean": 0.039508,
+              "std": 0.150835,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "SkinFriction_Y": {
+              "min": -1e-06,
+              "max": 0.0,
+              "mean": -0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "SkinFriction_Z": {
+              "min": -0.0,
+              "max": 3e-06,
+              "mean": 0.0,
+              "std": 1e-06,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "StaticPressure_kPa": {
+              "min": 330.205841,
+              "max": 1362.765381,
+              "mean": 1047.491247,
+              "std": 404.862161,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "StaticTemperature_K": {
+              "min": -1640.408569,
+              "max": 1362.765381,
+              "mean": 154.043419,
+              "std": 433.182326,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "WallTemperature_K": {
+              "min": -0.573826,
+              "max": 2.68966,
+              "mean": 0.229323,
+              "std": 0.261249,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "WallVelocity_X_ms": {
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "WallVelocity_Y_ms": {
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "WallVelocity_Z_ms": {
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "X_mm": {
+              "min": -70.897446,
+              "max": 6460.536621,
+              "mean": 5283.9731,
+              "std": 2463.305288,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "Y_mm": {
+              "min": -67.692497,
+              "max": 380.949493,
+              "mean": 115.758203,
+              "std": 191.50011,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "Yplus": {
+              "min": 0.0,
+              "max": 1.950371,
+              "mean": 0.219587,
+              "std": 0.340672,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            },
+            "Z_mm": {
+              "min": 327.852844,
+              "max": 529.714172,
+              "mean": 398.421319,
+              "std": 53.852442,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 5526
+            }
+          },
+          "n_pts": 5526
+        }
+      }
+    },
+    "EEE-HPT-3-SURFDATA.npz": {
+      "blade_row": "HPT_Rotor2",
+      "n_zones": 3,
+      "file_size_kb": 939.8,
+      "zones": {
+        "zone0": {
+          "n_vars": 18,
+          "variables": {
+            "Area_X_mm2": {
+              "min": -0.0,
+              "max": 0.0,
+              "mean": -0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6385
+            },
+            "Area_Y_mm2": {
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6385
+            },
+            "Area_Z_mm2": {
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6385
+            },
+            "HeatFlux_KcalM2H": {
+              "min": 0.0,
+              "max": 1.087334,
+              "mean": 0.344215,
+              "std": 0.24888,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6385
+            },
+            "SkinFriction": {
+              "min": -0.983835,
+              "max": 1.471143,
+              "mean": -0.032475,
+              "std": 0.351728,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6385
+            },
+            "SkinFriction_X": {
+              "min": -0.831642,
+              "max": 0.626395,
+              "mean": 0.007585,
+              "std": 0.114993,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6385
+            },
+            "SkinFriction_Y": {
+              "min": -4e-06,
+              "max": 3e-06,
+              "mean": 0.0,
+              "std": 1e-06,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6385
+            },
+            "SkinFriction_Z": {
+              "min": -4e-06,
+              "max": 3e-06,
+              "mean": -0.0,
+              "std": 1e-06,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6385
+            },
+            "StaticPressure_kPa": {
+              "min": 168.893066,
+              "max": 1321.602539,
+              "mean": 927.020058,
+              "std": 423.248076,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6385
+            },
+            "StaticTemperature_K": {
+              "min": -46.457855,
+              "max": 1369.5271,
+              "mean": 132.438745,
+              "std": 382.038725,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6385
+            },
+            "WallTemperature_K": {
+              "min": -0.380081,
+              "max": 1.589864,
+              "mean": 0.307659,
+              "std": 0.292293,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6385
+            },
+            "WallVelocity_X_ms": {
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6385
+            },
+            "WallVelocity_Y_ms": {
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6385
+            },
+            "WallVelocity_Z_ms": {
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6385
+            },
+            "X_mm": {
+              "min": -17.137236,
+              "max": 6497.562988,
+              "mean": 5312.777888,
+              "std": 2493.402131,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6385
+            },
+            "Y_mm": {
+              "min": -19.081228,
+              "max": 335.668579,
+              "mean": 111.199942,
+              "std": 154.087529,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6385
+            },
+            "Yplus": {
+              "min": 0.0,
+              "max": 1.195055,
+              "mean": 0.157927,
+              "std": 0.24862,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6385
+            },
+            "Z_mm": {
+              "min": 164.513123,
+              "max": 381.206451,
+              "mean": 310.69526,
+              "std": 67.024738,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6385
+            }
+          },
+          "n_pts": 6385
+        },
+        "zone1": {
+          "n_vars": 18,
+          "variables": {
+            "Area_X_mm2": {
+              "min": -2e-06,
+              "max": 0.0,
+              "mean": -0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6168
+            },
+            "Area_Y_mm2": {
+              "min": -413.044006,
+              "max": 0.0,
+              "mean": -104.389187,
+              "std": 176.474871,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6168
+            },
+            "Area_Z_mm2": {
+              "min": -413.043945,
+              "max": 0.0,
+              "mean": -4.470927,
+              "std": 42.351649,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6168
+            },
+            "HeatFlux_KcalM2H": {
+              "min": 0.0,
+              "max": 1.250497,
+              "mean": 0.341779,
+              "std": 0.26502,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6168
+            },
+            "SkinFriction": {
+              "min": -1.235325,
+              "max": 2.194781,
+              "mean": 0.014979,
+              "std": 0.454819,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6168
+            },
+            "SkinFriction_X": {
+              "min": -0.484463,
+              "max": 2.175775,
+              "mean": 0.010008,
+              "std": 0.10584,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6168
+            },
+            "SkinFriction_Y": {
+              "min": -0.0,
+              "max": 1e-06,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6168
+            },
+            "SkinFriction_Z": {
+              "min": -3e-06,
+              "max": 0.0,
+              "mean": -0.0,
+              "std": 1e-06,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6168
+            },
+            "StaticPressure_kPa": {
+              "min": 194.737152,
+              "max": 1446.010864,
+              "mean": 919.149792,
+              "std": 427.720811,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6168
+            },
+            "StaticTemperature_K": {
+              "min": -288.079193,
+              "max": 1456.19104,
+              "mean": 134.778273,
+              "std": 397.873381,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6168
+            },
+            "WallTemperature_K": {
+              "min": -0.328952,
+              "max": 2.195394,
+              "mean": 0.238543,
+              "std": 0.279668,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6168
+            },
+            "WallVelocity_X_ms": {
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6168
+            },
+            "WallVelocity_Y_ms": {
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6168
+            },
+            "WallVelocity_Z_ms": {
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6168
+            },
+            "X_mm": {
+              "min": -63.324379,
+              "max": 6553.199707,
+              "mean": 5337.167483,
+              "std": 2477.90885,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6168
+            },
+            "Y_mm": {
+              "min": -62.433853,
+              "max": 316.141449,
+              "mean": 102.58102,
+              "std": 154.175541,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6168
+            },
+            "Yplus": {
+              "min": 0.0,
+              "max": 2.271307,
+              "mean": 0.200824,
+              "std": 0.331538,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6168
+            },
+            "Z_mm": {
+              "min": 191.069092,
+              "max": 335.160675,
+              "mean": 284.56214,
+              "std": 38.639045,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6168
+            }
+          },
+          "n_pts": 6168
+        },
+        "zone2": {
+          "n_vars": 18,
+          "variables": {
+            "Area_X_mm2": {
+              "min": 0.0,
+              "max": 3e-06,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6168
+            },
+            "Area_Y_mm2": {
+              "min": -518.351318,
+              "max": 0.0,
+              "mean": -132.095805,
+              "std": 218.940368,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6168
+            },
+            "Area_Z_mm2": {
+              "min": -518.351196,
+              "max": 0.0,
+              "mean": -5.472468,
+              "std": 51.956205,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6168
+            },
+            "HeatFlux_KcalM2H": {
+              "min": 0.0,
+              "max": 1.248305,
+              "mean": 0.348013,
+              "std": 0.278238,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6168
+            },
+            "SkinFriction": {
+              "min": -1.967978,
+              "max": 2.244704,
+              "mean": 0.012734,
+              "std": 0.498739,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6168
+            },
+            "SkinFriction_X": {
+              "min": -1.494122,
+              "max": 1.921744,
+              "mean": 0.010548,
+              "std": 0.10046,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6168
+            },
+            "SkinFriction_Y": {
+              "min": -2e-06,
+              "max": 0.0,
+              "mean": -0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6168
+            },
+            "SkinFriction_Z": {
+              "min": -0.0,
+              "max": 4e-06,
+              "mean": 0.0,
+              "std": 1e-06,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6168
+            },
+            "StaticPressure_kPa": {
+              "min": 180.289062,
+              "max": 1422.779907,
+              "mean": 941.917144,
+              "std": 441.396028,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6168
+            },
+            "StaticTemperature_K": {
+              "min": -383.954102,
+              "max": 1412.876343,
+              "mean": 133.783624,
+              "std": 408.774678,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6168
+            },
+            "WallTemperature_K": {
+              "min": -0.349576,
+              "max": 2.248392,
+              "mean": 0.261103,
+              "std": 0.315768,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6168
+            },
+            "WallVelocity_X_ms": {
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6168
+            },
+            "WallVelocity_Y_ms": {
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6168
+            },
+            "WallVelocity_Z_ms": {
+              "min": 0.0,
+              "max": 0.0,
+              "mean": 0.0,
+              "std": 0.0,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6168
+            },
+            "X_mm": {
+              "min": -74.420601,
+              "max": 6553.199707,
+              "mean": 5337.974807,
+              "std": 2477.323671,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6168
+            },
+            "Y_mm": {
+              "min": -73.300217,
+              "max": 397.278259,
+              "mean": 128.03944,
+              "std": 187.818802,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6168
+            },
+            "Yplus": {
+              "min": 0.0,
+              "max": 2.178989,
+              "mean": 0.215344,
+              "std": 0.352664,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6168
+            },
+            "Z_mm": {
+              "min": 178.248367,
+              "max": 396.152252,
+              "mean": 321.474617,
+              "std": 73.358775,
+              "nan": 0,
+              "inf": 0,
+              "n_finite": 6168
+            }
+          },
+          "n_pts": 6168
+        }
+      }
+    }
+  }
+}

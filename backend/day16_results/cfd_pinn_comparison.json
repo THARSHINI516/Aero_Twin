@@ -1,0 +1,121 @@
+{
+  "comparison_performed": false,
+  "reason": "Incompatible domains \u2014 see blockers",
+  "blockers": [
+    {
+      "label": "Coordinate domain meaning",
+      "detail": "PINN synthetic unit cube has NO embedded turbine geometry. CFD coordinates describe real 3D HPT blade surfaces. A normalised CFD point maps to a DIFFERENT region of the PINN domain."
+    },
+    {
+      "label": "Time dimension",
+      "detail": "CFD is steady-state (no time). PINN requires t \u2208 [0,1]. Any chosen t is arbitrary and changes PINN output significantly."
+    },
+    {
+      "label": "Temperature domain",
+      "detail": "PINN trained on T=[277.0,380.3]K (synthetic, ~room temperature). CFD StaticT=[1079,1706]K (real HPT). Domains do not overlap."
+    },
+    {
+      "label": "Temperature quantity",
+      "detail": "PINN predicts T(x,y,z,t) from synthetic heat equation. CFD provides StaticTemperature from a Navier-Stokes simulation. Different governing equations, different physical meaning."
+    },
+    {
+      "label": "No-time steady CFD workaround",
+      "detail": "Setting t=0 or t=1 to approximate steady-state is not justified: the PINN's t=0 is an initial condition, not a physical steady state."
+    }
+  ],
+  "pinn_output_range_K": {
+    "min": 277.0184,
+    "max": 380.2651
+  },
+  "cfd_valid_T_range_K": {
+    "min": 1079.0,
+    "max": 1706.0
+  },
+  "domain_overlap": "NONE",
+  "valid_cfd_points_after_T_filter": [
+    {
+      "file": "EEE-HPT-0-SURFDATA.npz",
+      "zone": "zone0",
+      "n_valid_T": 686,
+      "T_min_K": 1575.63,
+      "T_max_K": 1588.3,
+      "T_mean_K": 1584.77
+    },
+    {
+      "file": "EEE-HPT-0-SURFDATA.npz",
+      "zone": "zone1",
+      "n_valid_T": 664,
+      "T_min_K": 1574.21,
+      "T_max_K": 1649.3,
+      "T_mean_K": 1586.18
+    },
+    {
+      "file": "EEE-HPT-0-SURFDATA.npz",
+      "zone": "zone2",
+      "n_valid_T": 664,
+      "T_min_K": 1575.96,
+      "T_max_K": 1656.13,
+      "T_mean_K": 1587.22
+    },
+    {
+      "file": "EEE-HPT-1-SURFDATA.npz",
+      "zone": "zone0",
+      "n_valid_T": 686,
+      "T_min_K": 1432.51,
+      "T_max_K": 1568.56,
+      "T_mean_K": 1457.56
+    },
+    {
+      "file": "EEE-HPT-1-SURFDATA.npz",
+      "zone": "zone1",
+      "n_valid_T": 664,
+      "T_min_K": 1298.22,
+      "T_max_K": 1667.49,
+      "T_mean_K": 1452.11
+    },
+    {
+      "file": "EEE-HPT-1-SURFDATA.npz",
+      "zone": "zone2",
+      "n_valid_T": 664,
+      "T_min_K": 1296.23,
+      "T_max_K": 1706.27,
+      "T_mean_K": 1485.81
+    },
+    {
+      "file": "EEE-HPT-3-SURFDATA.npz",
+      "zone": "zone0",
+      "n_valid_T": 686,
+      "T_min_K": 1194.9,
+      "T_max_K": 1369.53,
+      "T_mean_K": 1232.69
+    },
+    {
+      "file": "EEE-HPT-3-SURFDATA.npz",
+      "zone": "zone1",
+      "n_valid_T": 740,
+      "T_min_K": 1088.04,
+      "T_max_K": 1456.19,
+      "T_mean_K": 1203.23
+    },
+    {
+      "file": "EEE-HPT-3-SURFDATA.npz",
+      "zone": "zone2",
+      "n_valid_T": 740,
+      "T_min_K": 1083.87,
+      "T_max_K": 1412.88,
+      "T_mean_K": 1228.6
+    }
+  ],
+  "total_valid_cfd_pts": 6194,
+  "what_is_required_for_comparison": [
+    "A PINN retrained on the HPT temperature scale (1079\u20131706K) with HPT geometry.",
+    "CFD coordinate normalisation using the true HPT blade bounding box.",
+    "A steady-state formulation (remove t input, or fix t to a justified value).",
+    "Verification that CFD StaticTemperature is the same quantity as PINN T output.",
+    "Knowledge of the CFD reference temperature to interpret near-zero zone values."
+  ],
+  "mae": null,
+  "rmse": null,
+  "r2": null,
+  "note": "No MAE/RMSE/R\u00b2 is reported because no valid comparison was performed. Reporting fabricated or forced metrics would be scientifically dishonest."
+}

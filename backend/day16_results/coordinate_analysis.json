@@ -1,0 +1,541 @@
+{
+  "pinn_domain": {
+    "x": [
+      0.0,
+      1.0
+    ],
+    "y": [
+      0.0,
+      1.0
+    ],
+    "z": [
+      0.0,
+      1.0
+    ],
+    "t": [
+      0.0,
+      1.0
+    ]
+  },
+  "files": {
+    "EEE-HPT-0-SURFDATA.npz": {
+      "blade_row": "HPT_Stator1",
+      "zones": {
+        "zone0": {
+          "coordinate_stats": {
+            "X_mm": {
+              "min": -52.938,
+              "max": 6340.2104,
+              "span": 6393.1485,
+              "mean": 5181.1617,
+              "std": 2440.9597,
+              "n_negative": 955
+            },
+            "Y_mm": {
+              "min": -61.0169,
+              "max": 339.7409,
+              "span": 400.7578,
+              "mean": 99.5495,
+              "std": 170.173,
+              "n_negative": 3585
+            },
+            "Z_mm": {
+              "min": 336.1385,
+              "max": 1257.9045,
+              "span": 921.766,
+              "mean": 669.0551,
+              "std": 338.5708,
+              "n_negative": 0
+            }
+          },
+          "normalisation": {
+            "method": "min-max per-axis: x_norm = (X - X_min) / (X_max - X_min)",
+            "feasible": true,
+            "degenerate_axes": [],
+            "note": "Min-max normalisation maps each axis independently to [0,1]. This destroys the physical aspect ratio of the blade geometry but makes coordinates compatible with the PINN input domain."
+          }
+        },
+        "zone1": {
+          "coordinate_stats": {
+            "X_mm": {
+              "min": -71.801,
+              "max": 6345.583,
+              "span": 6417.384,
+              "mean": 5195.7685,
+              "std": 2424.2738,
+              "n_negative": 694
+            },
+            "Y_mm": {
+              "min": -68.4593,
+              "max": 325.7537,
+              "span": 394.213,
+              "mean": 94.8252,
+              "std": 166.9293,
+              "n_negative": 2984
+            },
+            "Z_mm": {
+              "min": 301.8731,
+              "max": 1262.2561,
+              "span": 960.383,
+              "mean": 653.8834,
+              "std": 366.4469,
+              "n_negative": 0
+            }
+          },
+          "normalisation": {
+            "method": "min-max per-axis: x_norm = (X - X_min) / (X_max - X_min)",
+            "feasible": true,
+            "degenerate_axes": [],
+            "note": "Min-max normalisation maps each axis independently to [0,1]. This destroys the physical aspect ratio of the blade geometry but makes coordinates compatible with the PINN input domain."
+          }
+        },
+        "zone2": {
+          "coordinate_stats": {
+            "X_mm": {
+              "min": -84.3617,
+              "max": 6345.1289,
+              "span": 6429.4906,
+              "mean": 5194.4356,
+              "std": 2425.9073,
+              "n_negative": 706
+            },
+            "Y_mm": {
+              "min": -80.2067,
+              "max": 373.14,
+              "span": 453.3467,
+              "mean": 107.7353,
+              "std": 192.056,
+              "n_negative": 3086
+            },
+            "Z_mm": {
+              "min": 363.4266,
+              "max": 1265.4646,
+              "span": 902.038,
+              "mean": 702.8153,
+              "std": 357.4682,
+              "n_negative": 0
+            }
+          },
+          "normalisation": {
+            "method": "min-max per-axis: x_norm = (X - X_min) / (X_max - X_min)",
+            "feasible": true,
+            "degenerate_axes": [],
+            "note": "Min-max normalisation maps each axis independently to [0,1]. This destroys the physical aspect ratio of the blade geometry but makes coordinates compatible with the PINN input domain."
+          }
+        }
+      }
+    },
+    "EEE-HPT-1-SURFDATA.npz": {
+      "blade_row": "HPT_Rotor1",
+      "zones": {
+        "zone0": {
+          "coordinate_stats": {
+            "X_mm": {
+              "min": -18.0574,
+              "max": 6379.6763,
+              "span": 6397.7337,
+              "mean": 5218.3186,
+              "std": 2449.8439,
+              "n_negative": 854
+            },
+            "Y_mm": {
+              "min": -20.3305,
+              "max": 339.4481,
+              "span": 359.7786,
+              "mean": 113.7837,
+              "std": 160.1302,
+              "n_negative": 2516
+            },
+            "Z_mm": {
+              "min": 337.7393,
+              "max": 812.6094,
+              "span": 474.8701,
+              "mean": 484.349,
+              "std": 148.2982,
+              "n_negative": 0
+            }
+          },
+          "normalisation": {
+            "method": "min-max per-axis: x_norm = (X - X_min) / (X_max - X_min)",
+            "feasible": true,
+            "degenerate_axes": [],
+            "note": "Min-max normalisation maps each axis independently to [0,1]. This destroys the physical aspect ratio of the blade geometry but makes coordinates compatible with the PINN input domain."
+          }
+        },
+        "zone1": {
+          "coordinate_stats": {
+            "X_mm": {
+              "min": -56.0654,
+              "max": 6392.9492,
+              "span": 6449.0147,
+              "mean": 5234.3956,
+              "std": 2435.0332,
+              "n_negative": 475
+            },
+            "Y_mm": {
+              "min": -55.2313,
+              "max": 325.4727,
+              "span": 380.7039,
+              "mean": 107.9693,
+              "std": 159.7611,
+              "n_negative": 2971
+            },
+            "Z_mm": {
+              "min": 318.525,
+              "max": 774.787,
+              "span": 456.262,
+              "mean": 464.9963,
+              "std": 151.4761,
+              "n_negative": 0
+            }
+          },
+          "normalisation": {
+            "method": "min-max per-axis: x_norm = (X - X_min) / (X_max - X_min)",
+            "feasible": true,
+            "degenerate_axes": [],
+            "note": "Min-max normalisation maps each axis independently to [0,1]. This destroys the physical aspect ratio of the blade geometry but makes coordinates compatible with the PINN input domain."
+          }
+        },
+        "zone2": {
+          "coordinate_stats": {
+            "X_mm": {
+              "min": -57.135,
+              "max": 6390.5132,
+              "span": 6447.6482,
+              "mean": 5234.1292,
+              "std": 2434.2908,
+              "n_negative": 484
+            },
+            "Y_mm": {
+              "min": -56.1806,
+              "max": 366.2346,
+              "span": 422.4152,
+              "mean": 123.0464,
+              "std": 179.5901,
+              "n_negative": 2396
+            },
+            "Z_mm": {
+              "min": 364.2566,
+              "max": 819.6073,
+              "span": 455.3507,
+              "mean": 501.6427,
+              "std": 163.1853,
+              "n_negative": 0
+            }
+          },
+          "normalisation": {
+            "method": "min-max per-axis: x_norm = (X - X_min) / (X_max - X_min)",
+            "feasible": true,
+            "degenerate_axes": [],
+            "note": "Min-max normalisation maps each axis independently to [0,1]. This destroys the physical aspect ratio of the blade geometry but makes coordinates compatible with the PINN input domain."
+          }
+        }
+      }
+    },
+    "EEE-HPT-2-SURFDATA.npz": {
+      "blade_row": "HPT_Stator2",
+      "zones": {
+        "zone0": {
+          "coordinate_stats": {
+            "X_mm": {
+              "min": 6406.2671,
+              "max": 6451.3237,
+              "span": 45.0566,
+              "mean": 6432.4574,
+              "std": 16.6224,
+              "n_negative": 0
+            },
+            "Y_mm": {
+              "min": 6405.8564,
+              "max": 6451.6255,
+              "span": 45.769,
+              "mean": 6432.4456,
+              "std": 16.613,
+              "n_negative": 0
+            },
+            "Z_mm": {
+              "min": 6403.8853,
+              "max": 6452.918,
+              "span": 49.0327,
+              "mean": 6433.0901,
+              "std": 17.3888,
+              "n_negative": 0
+            }
+          },
+          "normalisation": {
+            "method": "min-max per-axis: x_norm = (X - X_min) / (X_max - X_min)",
+            "feasible": true,
+            "degenerate_axes": [],
+            "note": "Min-max normalisation maps each axis independently to [0,1]. This destroys the physical aspect ratio of the blade geometry but makes coordinates compatible with the PINN input domain."
+          }
+        },
+        "zone2": {
+          "coordinate_stats": {
+            "X_mm": {
+              "min": 277.928,
+              "max": 1327.4822,
+              "span": 1049.5541,
+              "mean": 797.381,
+              "std": 449.3893,
+              "n_negative": 0
+            },
+            "Y_mm": {
+              "min": -1.798,
+              "max": 1322.521,
+              "span": 1324.319,
+              "mean": 710.9168,
+              "std": 652.3451,
+              "n_negative": 978
+            },
+            "Z_mm": {
+              "min": -1.3392,
+              "max": 1.0476,
+              "span": 2.3868,
+              "mean": 0.2851,
+              "std": 0.3408,
+              "n_negative": 1020
+            }
+          },
+          "normalisation": {
+            "method": "min-max per-axis: x_norm = (X - X_min) / (X_max - X_min)",
+            "feasible": true,
+            "degenerate_axes": [],
+            "note": "Min-max normalisation maps each axis independently to [0,1]. This destroys the physical aspect ratio of the blade geometry but makes coordinates compatible with the PINN input domain."
+          }
+        },
+        "zone3": {
+          "coordinate_stats": {
+            "X_mm": {
+              "min": 6392.9492,
+              "max": 6457.6729,
+              "span": 64.7236,
+              "mean": 6428.2422,
+              "std": 20.8878,
+              "n_negative": 0
+            },
+            "Y_mm": {
+              "min": 6392.9492,
+              "max": 6457.6729,
+              "span": 64.7236,
+              "mean": 6428.5445,
+              "std": 21.4642,
+              "n_negative": 0
+            },
+            "Z_mm": {
+              "min": 6392.9492,
+              "max": 6457.6729,
+              "span": 64.7236,
+              "mean": 6431.0354,
+              "std": 18.7883,
+              "n_negative": 0
+            }
+          },
+          "normalisation": {
+            "method": "min-max per-axis: x_norm = (X - X_min) / (X_max - X_min)",
+            "feasible": true,
+            "degenerate_axes": [],
+            "note": "Min-max normalisation maps each axis independently to [0,1]. This destroys the physical aspect ratio of the blade geometry but makes coordinates compatible with the PINN input domain."
+          }
+        },
+        "zone4": {
+          "coordinate_stats": {
+            "X_mm": {
+              "min": 277.1073,
+              "max": 1360.9998,
+              "span": 1083.8925,
+              "mean": 729.4878,
+              "std": 442.6529,
+              "n_negative": 0
+            },
+            "Y_mm": {
+              "min": -137.6257,
+              "max": 1361.8818,
+              "span": 1499.5076,
+              "mean": 799.798,
+              "std": 636.4856,
+              "n_negative": 72
+            },
+            "Z_mm": {
+              "min": -724.7217,
+              "max": 111.9855,
+              "span": 836.7072,
+              "mean": 0.1219,
+              "std": 20.2367,
+              "n_negative": 636
+            }
+          },
+          "normalisation": {
+            "method": "min-max per-axis: x_norm = (X - X_min) / (X_max - X_min)",
+            "feasible": true,
+            "degenerate_axes": [],
+            "note": "Min-max normalisation maps each axis independently to [0,1]. This destroys the physical aspect ratio of the blade geometry but makes coordinates compatible with the PINN input domain."
+          }
+        },
+        "zone5": {
+          "coordinate_stats": {
+            "X_mm": {
+              "min": -70.8974,
+              "max": 6460.5366,
+              "span": 6531.4341,
+              "mean": 5283.9731,
+              "std": 2463.3053,
+              "n_negative": 671
+            },
+            "Y_mm": {
+              "min": -67.6925,
+              "max": 380.9495,
+              "span": 448.642,
+              "mean": 115.7582,
+              "std": 191.5001,
+              "n_negative": 2720
+            },
+            "Z_mm": {
+              "min": 327.8528,
+              "max": 529.7142,
+              "span": 201.8613,
+              "mean": 398.4213,
+              "std": 53.8524,
+              "n_negative": 0
+            }
+          },
+          "normalisation": {
+            "method": "min-max per-axis: x_norm = (X - X_min) / (X_max - X_min)",
+            "feasible": true,
+            "degenerate_axes": [],
+            "note": "Min-max normalisation maps each axis independently to [0,1]. This destroys the physical aspect ratio of the blade geometry but makes coordinates compatible with the PINN input domain."
+          }
+        }
+      }
+    },
+    "EEE-HPT-3-SURFDATA.npz": {
+      "blade_row": "HPT_Rotor2",
+      "zones": {
+        "zone0": {
+          "coordinate_stats": {
+            "X_mm": {
+              "min": -17.1372,
+              "max": 6497.563,
+              "span": 6514.7002,
+              "mean": 5312.7779,
+              "std": 2493.4021,
+              "n_negative": 620
+            },
+            "Y_mm": {
+              "min": -19.0812,
+              "max": 335.6686,
+              "span": 354.7498,
+              "mean": 111.1999,
+              "std": 154.0875,
+              "n_negative": 2254
+            },
+            "Z_mm": {
+              "min": 164.5131,
+              "max": 381.2065,
+              "span": 216.6933,
+              "mean": 310.6953,
+              "std": 67.0247,
+              "n_negative": 0
+            }
+          },
+          "normalisation": {
+            "method": "min-max per-axis: x_norm = (X - X_min) / (X_max - X_min)",
+            "feasible": true,
+            "degenerate_axes": [],
+            "note": "Min-max normalisation maps each axis independently to [0,1]. This destroys the physical aspect ratio of the blade geometry but makes coordinates compatible with the PINN input domain."
+          }
+        },
+        "zone1": {
+          "coordinate_stats": {
+            "X_mm": {
+              "min": -63.3244,
+              "max": 6553.1997,
+              "span": 6616.5241,
+              "mean": 5337.1675,
+              "std": 2477.9088,
+              "n_negative": 559
+            },
+            "Y_mm": {
+              "min": -62.4339,
+              "max": 316.1414,
+              "span": 378.5753,
+              "mean": 102.581,
+              "std": 154.1755,
+              "n_negative": 2851
+            },
+            "Z_mm": {
+              "min": 191.0691,
+              "max": 335.1607,
+              "span": 144.0916,
+              "mean": 284.5621,
+              "std": 38.639,
+              "n_negative": 0
+            }
+          },
+          "normalisation": {
+            "method": "min-max per-axis: x_norm = (X - X_min) / (X_max - X_min)",
+            "feasible": true,
+            "degenerate_axes": [],
+            "note": "Min-max normalisation maps each axis independently to [0,1]. This destroys the physical aspect ratio of the blade geometry but makes coordinates compatible with the PINN input domain."
+          }
+        },
+        "zone2": {
+          "coordinate_stats": {
+            "X_mm": {
+              "min": -74.4206,
+              "max": 6553.1997,
+              "span": 6627.6203,
+              "mean": 5337.9748,
+              "std": 2477.3237,
+              "n_negative": 581
+            },
+            "Y_mm": {
+              "min": -73.3002,
+              "max": 397.2783,
+              "span": 470.5785,
+              "mean": 128.0394,
+              "std": 187.8188,
+              "n_negative": 2575
+            },
+            "Z_mm": {
+              "min": 178.2484,
+              "max": 396.1523,
+              "span": 217.9039,
+              "mean": 321.4746,
+              "std": 73.3588,
+              "n_negative": 0
+            }
+          },
+          "normalisation": {
+            "method": "min-max per-axis: x_norm = (X - X_min) / (X_max - X_min)",
+            "feasible": true,
+            "degenerate_axes": [],
+            "note": "Min-max normalisation maps each axis independently to [0,1]. This destroys the physical aspect ratio of the blade geometry but makes coordinates compatible with the PINN input domain."
+          }
+        }
+      }
+    }
+  },
+  "compatibility_assessment": {
+    "coordinate_units": {
+      "cfd": "millimetres (mm)",
+      "pinn": "dimensionless [0, 1] unit cube",
+      "action_required": "min-max normalisation per axis using zone bounding box"
+    },
+    "coordinate_system": {
+      "cfd": "3D Cartesian (X=axial, Y=tangential/radial, Z=radial/axial) in physical turbine geometry scale (~300-6500 mm range). Negative X and Y values present \u2014 circumferential wrap-around geometry.",
+      "pinn": "Synthetic unit cube [0,1]^3. No physical geometry embedded. The PINN has NO knowledge of the turbine blade shape.",
+      "compatibility": "INCOMPATIBLE for direct mapping without retraining",
+      "reason": "The PINN was trained on a uniform synthetic domain with no turbine geometry. Normalising CFD coordinates to [0,1] and feeding them to the PINN will produce predictions from a DIFFERENT physical regime (synthetic heat equation vs real HPT CFD). The comparison would be meaningless as a validation exercise."
+    },
+    "time_dimension": {
+      "cfd": "No time dimension \u2014 steady-state CFD snapshot",
+      "pinn": "Time input t \u2208 [0,1] is required",
+      "compatibility": "INCOMPATIBLE",
+      "reason": "The PINN is time-dependent (T(x,y,z,t) with transient heat equation). The CFD data is a single steady-state snapshot. Any chosen t value for the CFD points would be arbitrary \u2014 the PINN output changes significantly with t."
+    },
+    "aspect_ratio_distortion": {
+      "note": "Min-max normalisation per axis independently distorts the blade geometry. The blade chord (~6000mm in X) and span (~1000mm in Z) would be mapped to identical [0,1] ranges, eliminating aspect-ratio information."
+    },
+    "overall_verdict": "CFD coordinates CAN be normalised to [0,1] using min-max per axis. However, feeding these normalised coordinates to the existing PINN does NOT constitute scientific validation because: (1) the PINN has no knowledge of turbine geometry, (2) there is no shared time dimension, (3) the physical domains are entirely different."
+  }
+}

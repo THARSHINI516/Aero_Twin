@@ -1,0 +1,83 @@
+{
+  "pinn_summary": {
+    "checkpoint": "pinn_model.pt",
+    "architecture": "TemperatureNet (4\u219264\u219264\u219264\u21921, tanh)",
+    "n_params": 8705,
+    "input_domain": "dimensionless [0,1]^3 \u00d7 [0,1]",
+    "output_T_min_K": 277.0184,
+    "output_T_max_K": 380.2651,
+    "training_data": "SYNTHETIC analytical heat-equation",
+    "alpha": 0.05
+  },
+  "cfd_summary": {
+    "coordinate_units": "mm",
+    "x_range_mm": [
+      -84.36165618896484,
+      6553.19970703125
+    ],
+    "y_range_mm": [
+      -80.20669555664062,
+      397.27825927734375
+    ],
+    "z_range_mm": [
+      164.51312255859375,
+      1265.464599609375
+    ],
+    "time_dimension": "NONE \u2014 steady-state CFD",
+    "temperature_range_K": "1079\u20131706 (valid points)"
+  },
+  "compatibility_checks": [
+    {
+      "label": "Input dimensionality",
+      "compatible": true,
+      "detail": "Both PINN and CFD use 3D spatial + 1 temporal coordinate.",
+      "is_blocker": false
+    },
+    {
+      "label": "Coordinate units",
+      "compatible": false,
+      "detail": "PINN: dimensionless [0,1]. CFD: mm (~-85 to 6600mm). Min-max normalisation required but destroys physical aspect ratio.",
+      "is_blocker": false
+    },
+    {
+      "label": "Coordinate domain meaning",
+      "compatible": false,
+      "detail": "PINN synthetic unit cube has NO embedded turbine geometry. CFD coordinates describe real 3D HPT blade surfaces. A normalised CFD point maps to a DIFFERENT region of the PINN domain.",
+      "is_blocker": true
+    },
+    {
+      "label": "Time dimension",
+      "compatible": false,
+      "detail": "CFD is steady-state (no time). PINN requires t \u2208 [0,1]. Any chosen t is arbitrary and changes PINN output significantly.",
+      "is_blocker": true
+    },
+    {
+      "label": "Temperature domain",
+      "compatible": false,
+      "detail": "PINN trained on T=[277.0,380.3]K (synthetic, ~room temperature). CFD StaticT=[1079,1706]K (real HPT). Domains do not overlap.",
+      "is_blocker": true
+    },
+    {
+      "label": "Temperature quantity",
+      "compatible": false,
+      "detail": "PINN predicts T(x,y,z,t) from synthetic heat equation. CFD provides StaticTemperature from a Navier-Stokes simulation. Different governing equations, different physical meaning.",
+      "is_blocker": true
+    },
+    {
+      "label": "No-time steady CFD workaround",
+      "compatible": false,
+      "detail": "Setting t=0 or t=1 to approximate steady-state is not justified: the PINN's t=0 is an initial condition, not a physical steady state.",
+      "is_blocker": true
+    }
+  ],
+  "n_blockers": 5,
+  "overall_compatibility": "INCOMPATIBLE",
+  "requirements_for_future_compatibility": [
+    "A PINN retrained on the HPT temperature scale (1079\u20131706K) with HPT geometry.",
+    "CFD coordinate normalisation using the true HPT blade bounding box.",
+    "A steady-state formulation (remove t input, or fix t to a justified value).",
+    "Verification that CFD StaticTemperature is the same quantity as PINN T output.",
+    "Knowledge of the CFD reference temperature to interpret near-zero zone values."
+  ],
+  "conclusion": "Direct CFD\u2013PINN comparison is NOT scientifically valid. The existing PINN cannot be validated against EEE-HPT CFD data without retraining on the HPT temperature scale and domain."
+}

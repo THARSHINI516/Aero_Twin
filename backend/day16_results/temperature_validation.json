@@ -1,0 +1,575 @@
+{
+  "zone_classification_counts": {
+    "POTENTIALLY_VALID": 0,
+    "SUSPICIOUS": 10,
+    "INVALID": 4,
+    "NOT_ABSOLUTE_KELVIN": 0
+  },
+  "interpretation": {
+    "StaticTemperature_K": {
+      "finding": "MIXED \u2014 bimodal distribution in all zones",
+      "blade_surface_pts": "~10-12% of points per zone have T in [800,1800]K \u2014 these are genuine CFD blade/endwall surface temperatures in absolute Kelvin.",
+      "endwall_pts": "~88% of points have |T| < 100K or T < 0. These are most likely endwall and hub/shroud cells where the CFD stores T-T_ref (differential temperature relative to an unknown reference), or they represent a normalised quantity. Without CFD post-processing documentation the exact interpretation cannot be confirmed.",
+      "file2_invalid_zones": "File 2 zones 0,2,3,4: T\u22486400K or T\u22480-2K \u2014 confirmed garbled (connectivity tables misread as temperature data)."
+    },
+    "WallTemperature_K": {
+      "finding": "NOT absolute Kelvin in any zone",
+      "evidence": "Range is -2 to +8K across all 4 files and all zones. An HPT blade wall temperature of -2K is physically impossible. This variable likely stores a non-dimensional wall temperature ratio (e.g. (T_wall - T_cold)/(T_hot - T_cold)) or a normalised cooling effectiveness. It is NOT usable as an absolute wall temperature."
+    },
+    "reference_temperature_required": "To convert near-zero StaticTemperature_K values to absolute Kelvin, the CFD reference temperature T_ref is needed. This is not available in the extracted NPZ files or the EEE-HPT.json. No conversion should be attempted without this value."
+  },
+  "files": {
+    "EEE-HPT-0-SURFDATA.npz": {
+      "blade_row": "HPT_Stator1",
+      "zones": {
+        "zone0": {
+          "StaticTemperature_K": {
+            "classification": "SUSPICIOUS",
+            "reason": "10.74% of points in HPT range (800.0-1800.0K). But 1270 negative values present \u2014 endwall/hub points likely store differential or normalised temperature.",
+            "n": 6385,
+            "n_finite": 6385,
+            "min": -6.4237,
+            "max": 1588.2981,
+            "mean": 170.6175,
+            "std": 490.6361,
+            "n_negative": 1270,
+            "n_near_zero_lt10K": 5699,
+            "n_extreme_gt2000K": 0,
+            "n_valid_hpt_range": 686,
+            "valid_hpt_pct": 10.74,
+            "percentiles": {
+              "0": -6.42,
+              "1": -1.46,
+              "5": -0.52,
+              "25": 0.02,
+              "50": 0.41,
+              "75": 1.04,
+              "95": 1585.59,
+              "99": 1587.81,
+              "100": 1588.3
+            }
+          },
+          "WallTemperature_K": {
+            "classification": "NOT_ABSOLUTE_KELVIN",
+            "reason": "Range [-0.5447, 3.0464]K (span=3.5910K). Physical HPT wall temperature should be 800-1600K. This variable stores a dimensionless, normalised or differential wall temperature (likely T_wall/T_ref - 1 or similar). NOT suitable as an absolute temperature boundary condition.",
+            "min": -0.544681,
+            "max": 3.046359,
+            "mean": 0.518774,
+            "std": 0.555854,
+            "span": 3.59104,
+            "n_finite": 6385
+          }
+        },
+        "zone1": {
+          "StaticTemperature_K": {
+            "classification": "SUSPICIOUS",
+            "reason": "12.02% of points in HPT range (800.0-1800.0K). But 1635 negative values present \u2014 endwall/hub points likely store differential or normalised temperature.",
+            "n": 5526,
+            "n_finite": 5526,
+            "min": -2245.0166,
+            "max": 1649.297,
+            "mean": 186.6892,
+            "std": 525.5213,
+            "n_negative": 1635,
+            "n_near_zero_lt10K": 4695,
+            "n_extreme_gt2000K": 0,
+            "n_valid_hpt_range": 664,
+            "valid_hpt_pct": 12.02,
+            "percentiles": {
+              "0": -2245.02,
+              "1": -66.28,
+              "5": -0.95,
+              "25": -0.14,
+              "50": 1.37,
+              "75": 6.02,
+              "95": 1587.72,
+              "99": 1588.52,
+              "100": 1649.3
+            }
+          },
+          "WallTemperature_K": {
+            "classification": "NOT_ABSOLUTE_KELVIN",
+            "reason": "Range [-0.5260, 4.1614]K (span=4.6875K). Physical HPT wall temperature should be 800-1600K. This variable stores a dimensionless, normalised or differential wall temperature (likely T_wall/T_ref - 1 or similar). NOT suitable as an absolute temperature boundary condition.",
+            "min": -0.526039,
+            "max": 4.161447,
+            "mean": 0.46043,
+            "std": 0.576447,
+            "span": 4.687486,
+            "n_finite": 5526
+          }
+        },
+        "zone2": {
+          "StaticTemperature_K": {
+            "classification": "SUSPICIOUS",
+            "reason": "12.02% of points in HPT range (800.0-1800.0K). But 1855 negative values present \u2014 endwall/hub points likely store differential or normalised temperature.",
+            "n": 5526,
+            "n_finite": 5526,
+            "min": -1025.8499,
+            "max": 1656.1307,
+            "mean": 189.9422,
+            "std": 517.5681,
+            "n_negative": 1855,
+            "n_near_zero_lt10K": 4679,
+            "n_extreme_gt2000K": 0,
+            "n_valid_hpt_range": 664,
+            "valid_hpt_pct": 12.02,
+            "percentiles": {
+              "0": -1025.85,
+              "1": -62.74,
+              "5": -1.14,
+              "25": -0.24,
+              "50": 1.01,
+              "75": 5.01,
+              "95": 1587.87,
+              "99": 1588.8,
+              "100": 1656.13
+            }
+          },
+          "WallTemperature_K": {
+            "classification": "NOT_ABSOLUTE_KELVIN",
+            "reason": "Range [-0.7734, 4.0135]K (span=4.7869K). Physical HPT wall temperature should be 800-1600K. This variable stores a dimensionless, normalised or differential wall temperature (likely T_wall/T_ref - 1 or similar). NOT suitable as an absolute temperature boundary condition.",
+            "min": -0.773425,
+            "max": 4.013503,
+            "mean": 0.384726,
+            "std": 0.520357,
+            "span": 4.786927,
+            "n_finite": 5526
+          }
+        }
+      }
+    },
+    "EEE-HPT-1-SURFDATA.npz": {
+      "blade_row": "HPT_Rotor1",
+      "zones": {
+        "zone0": {
+          "StaticTemperature_K": {
+            "classification": "SUSPICIOUS",
+            "reason": "10.74% of points in HPT range (800.0-1800.0K). But 1570 negative values present \u2014 endwall/hub points likely store differential or normalised temperature.",
+            "n": 6385,
+            "n_finite": 6385,
+            "min": -69.8001,
+            "max": 1568.5575,
+            "mean": 156.7219,
+            "std": 451.4354,
+            "n_negative": 1570,
+            "n_near_zero_lt10K": 5599,
+            "n_extreme_gt2000K": 0,
+            "n_valid_hpt_range": 686,
+            "valid_hpt_pct": 10.74,
+            "percentiles": {
+              "0": -69.8,
+              "1": -9.53,
+              "5": -2.92,
+              "25": 0.0,
+              "50": 0.28,
+              "75": 0.97,
+              "95": 1446.97,
+              "99": 1499.66,
+              "100": 1568.56
+            }
+          },
+          "WallTemperature_K": {
+            "classification": "NOT_ABSOLUTE_KELVIN",
+            "reason": "Range [-0.5468, 2.0616]K (span=2.6084K). Physical HPT wall temperature should be 800-1600K. This variable stores a dimensionless, normalised or differential wall temperature (likely T_wall/T_ref - 1 or similar). NOT suitable as an absolute temperature boundary condition.",
+            "min": -0.546827,
+            "max": 2.061589,
+            "mean": 0.506812,
+            "std": 0.472213,
+            "span": 2.608416,
+            "n_finite": 6385
+          }
+        },
+        "zone1": {
+          "StaticTemperature_K": {
+            "classification": "SUSPICIOUS",
+            "reason": "12.03% of points in HPT range (800.0-1800.0K). But 1603 negative values present \u2014 endwall/hub points likely store differential or normalised temperature.",
+            "n": 5526,
+            "n_finite": 5526,
+            "min": -773.2652,
+            "max": 1667.4908,
+            "mean": 160.0372,
+            "std": 483.3377,
+            "n_negative": 1603,
+            "n_near_zero_lt10K": 3377,
+            "n_extreme_gt2000K": 0,
+            "n_valid_hpt_range": 665,
+            "valid_hpt_pct": 12.03,
+            "percentiles": {
+              "0": -773.27,
+              "1": -264.21,
+              "5": -159.71,
+              "25": -0.28,
+              "50": 1.67,
+              "75": 8.23,
+              "95": 1438.6,
+              "99": 1617.47,
+              "100": 1667.49
+            }
+          },
+          "WallTemperature_K": {
+            "classification": "NOT_ABSOLUTE_KELVIN",
+            "reason": "Range [-0.5631, 4.7169]K (span=5.2800K). Physical HPT wall temperature should be 800-1600K. This variable stores a dimensionless, normalised or differential wall temperature (likely T_wall/T_ref - 1 or similar). NOT suitable as an absolute temperature boundary condition.",
+            "min": -0.563096,
+            "max": 4.716917,
+            "mean": 0.491014,
+            "std": 0.568143,
+            "span": 5.280014,
+            "n_finite": 5526
+          }
+        },
+        "zone2": {
+          "StaticTemperature_K": {
+            "classification": "SUSPICIOUS",
+            "reason": "12.02% of points in HPT range (800.0-1800.0K). But 1892 negative values present \u2014 endwall/hub points likely store differential or normalised temperature.",
+            "n": 5526,
+            "n_finite": 5526,
+            "min": -748.3831,
+            "max": 1706.2748,
+            "mean": 154.7195,
+            "std": 499.8812,
+            "n_negative": 1892,
+            "n_near_zero_lt10K": 3380,
+            "n_extreme_gt2000K": 0,
+            "n_valid_hpt_range": 664,
+            "valid_hpt_pct": 12.02,
+            "percentiles": {
+              "0": -748.38,
+              "1": -308.71,
+              "5": -229.75,
+              "25": -1.08,
+              "50": 1.25,
+              "75": 6.88,
+              "95": 1462.53,
+              "99": 1666.12,
+              "100": 1706.27
+            }
+          },
+          "WallTemperature_K": {
+            "classification": "NOT_ABSOLUTE_KELVIN",
+            "reason": "Range [-0.4941, 3.4569]K (span=3.9510K). Physical HPT wall temperature should be 800-1600K. This variable stores a dimensionless, normalised or differential wall temperature (likely T_wall/T_ref - 1 or similar). NOT suitable as an absolute temperature boundary condition.",
+            "min": -0.494069,
+            "max": 3.45689,
+            "mean": 0.450009,
+            "std": 0.538639,
+            "span": 3.95096,
+            "n_finite": 5526
+          }
+        }
+      }
+    },
+    "EEE-HPT-2-SURFDATA.npz": {
+      "blade_row": "HPT_Stator2",
+      "zones": {
+        "zone0": {
+          "StaticTemperature_K": {
+            "classification": "INVALID",
+            "reason": "T_max=6453.9K exceeds physical maximum (>2000K). Values ~6454K are likely mesh indices or connectivity table data misread as temperatures.",
+            "n": 953,
+            "n_finite": 953,
+            "min": 6401.6636,
+            "max": 6453.9395,
+            "mean": 6433.0646,
+            "std": 19.3028,
+            "n_negative": 0,
+            "n_near_zero_lt10K": 0,
+            "n_extreme_gt2000K": 953,
+            "n_valid_hpt_range": 0,
+            "valid_hpt_pct": 0.0,
+            "percentiles": {
+              "0": 6401.66,
+              "1": 6401.78,
+              "5": 6402.31,
+              "25": 6413.41,
+              "50": 6439.37,
+              "75": 6451.89,
+              "95": 6453.81,
+              "99": 6453.91,
+              "100": 6453.94
+            }
+          },
+          "WallTemperature_K": {
+            "classification": "SUSPICIOUS",
+            "reason": "Range [-49.2210, 2.6203]K \u2014 below expected HPT wall range.",
+            "min": -49.220997,
+            "max": 2.620281,
+            "mean": -23.550974,
+            "std": 17.600042,
+            "span": 51.841277,
+            "n_finite": 953
+          }
+        },
+        "zone2": {
+          "StaticTemperature_K": {
+            "classification": "INVALID",
+            "reason": "All values in [0, 1.61]K \u2014 near-absolute-zero temperatures are physically impossible for any gas-turbine surface. These are likely normalised values (dimensionless) or garbled data.",
+            "n": 5390,
+            "n_finite": 5390,
+            "min": 0.0,
+            "max": 1.6091,
+            "mean": 0.257,
+            "std": 0.3412,
+            "n_negative": 0,
+            "n_near_zero_lt10K": 5390,
+            "n_extreme_gt2000K": 0,
+            "n_valid_hpt_range": 0,
+            "valid_hpt_pct": 0.0,
+            "percentiles": {
+              "0": 0.0,
+              "1": 0.0,
+              "5": 0.0,
+              "25": 0.0,
+              "50": 0.05,
+              "75": 0.53,
+              "95": 0.92,
+              "99": 1.14,
+              "100": 1.61
+            }
+          },
+          "WallTemperature_K": {
+            "classification": "NOT_ABSOLUTE_KELVIN",
+            "reason": "Range [-0.7208, 1.1114]K (span=1.8322K). Physical HPT wall temperature should be 800-1600K. This variable stores a dimensionless, normalised or differential wall temperature (likely T_wall/T_ref - 1 or similar). NOT suitable as an absolute temperature boundary condition.",
+            "min": -0.720846,
+            "max": 1.111394,
+            "mean": 0.066897,
+            "std": 0.25327,
+            "span": 1.832241,
+            "n_finite": 5390
+          }
+        },
+        "zone3": {
+          "StaticTemperature_K": {
+            "classification": "INVALID",
+            "reason": "T_max=6452.1K exceeds physical maximum (>2000K). Values ~6452K are likely mesh indices or connectivity table data misread as temperatures.",
+            "n": 841,
+            "n_finite": 841,
+            "min": 6392.9492,
+            "max": 6452.0977,
+            "mean": 6428.7334,
+            "std": 19.0177,
+            "n_negative": 0,
+            "n_near_zero_lt10K": 0,
+            "n_extreme_gt2000K": 841,
+            "n_valid_hpt_range": 0,
+            "valid_hpt_pct": 0.0,
+            "percentiles": {
+              "0": 6392.95,
+              "1": 6393.95,
+              "5": 6400.23,
+              "25": 6408.84,
+              "50": 6432.34,
+              "75": 6448.29,
+              "95": 6451.44,
+              "99": 6451.84,
+              "100": 6452.1
+            }
+          },
+          "WallTemperature_K": {
+            "classification": "SUSPICIOUS",
+            "reason": "Range [-57.8308, 7.1532]K \u2014 below expected HPT wall range.",
+            "min": -57.830791,
+            "max": 7.153204,
+            "mean": -29.357175,
+            "std": 19.864181,
+            "span": 64.983995,
+            "n_finite": 841
+          }
+        },
+        "zone4": {
+          "StaticTemperature_K": {
+            "classification": "INVALID",
+            "reason": "All values in [0, 2.27]K \u2014 near-absolute-zero temperatures are physically impossible for any gas-turbine surface. These are likely normalised values (dimensionless) or garbled data.",
+            "n": 4680,
+            "n_finite": 4680,
+            "min": 0.0,
+            "max": 2.2737,
+            "mean": 0.2759,
+            "std": 0.383,
+            "n_negative": 0,
+            "n_near_zero_lt10K": 4680,
+            "n_extreme_gt2000K": 0,
+            "n_valid_hpt_range": 0,
+            "valid_hpt_pct": 0.0,
+            "percentiles": {
+              "0": 0.0,
+              "1": 0.0,
+              "5": 0.0,
+              "25": 0.0,
+              "50": 0.0,
+              "75": 0.5,
+              "95": 1.03,
+              "99": 1.17,
+              "100": 2.27
+            }
+          },
+          "WallTemperature_K": {
+            "classification": "NOT_ABSOLUTE_KELVIN",
+            "reason": "Range [-1.6028, 2.5468]K (span=4.1496K). Physical HPT wall temperature should be 800-1600K. This variable stores a dimensionless, normalised or differential wall temperature (likely T_wall/T_ref - 1 or similar). NOT suitable as an absolute temperature boundary condition.",
+            "min": -1.602761,
+            "max": 2.54684,
+            "mean": 0.041739,
+            "std": 0.329267,
+            "span": 4.149601,
+            "n_finite": 4680
+          }
+        },
+        "zone5": {
+          "StaticTemperature_K": {
+            "classification": "SUSPICIOUS",
+            "reason": "12.02% of points in HPT range (800.0-1800.0K). But 871 negative values present \u2014 endwall/hub points likely store differential or normalised temperature.",
+            "n": 5526,
+            "n_finite": 5526,
+            "min": -1640.4086,
+            "max": 1362.7654,
+            "mean": 154.0434,
+            "std": 433.1823,
+            "n_negative": 871,
+            "n_near_zero_lt10K": 4642,
+            "n_extreme_gt2000K": 0,
+            "n_valid_hpt_range": 664,
+            "valid_hpt_pct": 12.02,
+            "percentiles": {
+              "0": -1640.41,
+              "1": -58.48,
+              "5": -0.44,
+              "25": 0.16,
+              "50": 0.8,
+              "75": 2.89,
+              "95": 1308.55,
+              "99": 1314.4,
+              "100": 1362.77
+            }
+          },
+          "WallTemperature_K": {
+            "classification": "NOT_ABSOLUTE_KELVIN",
+            "reason": "Range [-0.5738, 2.6897]K (span=3.2635K). Physical HPT wall temperature should be 800-1600K. This variable stores a dimensionless, normalised or differential wall temperature (likely T_wall/T_ref - 1 or similar). NOT suitable as an absolute temperature boundary condition.",
+            "min": -0.573826,
+            "max": 2.68966,
+            "mean": 0.229323,
+            "std": 0.261249,
+            "span": 3.263487,
+            "n_finite": 5526
+          }
+        }
+      }
+    },
+    "EEE-HPT-3-SURFDATA.npz": {
+      "blade_row": "HPT_Rotor2",
+      "zones": {
+        "zone0": {
+          "StaticTemperature_K": {
+            "classification": "SUSPICIOUS",
+            "reason": "10.74% of points in HPT range (800.0-1800.0K). But 2187 negative values present \u2014 endwall/hub points likely store differential or normalised temperature.",
+            "n": 6385,
+            "n_finite": 6385,
+            "min": -46.4579,
+            "max": 1369.5271,
+            "mean": 132.4387,
+            "std": 382.0387,
+            "n_negative": 2187,
+            "n_near_zero_lt10K": 5658,
+            "n_extreme_gt2000K": 0,
+            "n_valid_hpt_range": 686,
+            "valid_hpt_pct": 10.74,
+            "percentiles": {
+              "0": -46.46,
+              "1": -5.15,
+              "5": -1.21,
+              "25": -0.08,
+              "50": 0.1,
+              "75": 0.45,
+              "95": 1208.55,
+              "99": 1327.19,
+              "100": 1369.53
+            }
+          },
+          "WallTemperature_K": {
+            "classification": "NOT_ABSOLUTE_KELVIN",
+            "reason": "Range [-0.3801, 1.5899]K (span=1.9699K). Physical HPT wall temperature should be 800-1600K. This variable stores a dimensionless, normalised or differential wall temperature (likely T_wall/T_ref - 1 or similar). NOT suitable as an absolute temperature boundary condition.",
+            "min": -0.380081,
+            "max": 1.589864,
+            "mean": 0.307659,
+            "std": 0.292293,
+            "span": 1.969945,
+            "n_finite": 6385
+          }
+        },
+        "zone1": {
+          "StaticTemperature_K": {
+            "classification": "SUSPICIOUS",
+            "reason": "12.0% of points in HPT range (800.0-1800.0K). But 2080 negative values present \u2014 endwall/hub points likely store differential or normalised temperature.",
+            "n": 6168,
+            "n_finite": 6168,
+            "min": -288.0792,
+            "max": 1456.191,
+            "mean": 134.7783,
+            "std": 397.8734,
+            "n_negative": 2080,
+            "n_near_zero_lt10K": 4364,
+            "n_extreme_gt2000K": 0,
+            "n_valid_hpt_range": 740,
+            "valid_hpt_pct": 12.0,
+            "percentiles": {
+              "0": -288.08,
+              "1": -122.96,
+              "5": -99.09,
+              "25": -0.33,
+              "50": 0.76,
+              "75": 4.36,
+              "95": 1182.66,
+              "99": 1392.94,
+              "100": 1456.19
+            }
+          },
+          "WallTemperature_K": {
+            "classification": "NOT_ABSOLUTE_KELVIN",
+            "reason": "Range [-0.3290, 2.1954]K (span=2.5243K). Physical HPT wall temperature should be 800-1600K. This variable stores a dimensionless, normalised or differential wall temperature (likely T_wall/T_ref - 1 or similar). NOT suitable as an absolute temperature boundary condition.",
+            "min": -0.328952,
+            "max": 2.195394,
+            "mean": 0.238543,
+            "std": 0.279668,
+            "span": 2.524346,
+            "n_finite": 6168
+          }
+        },
+        "zone2": {
+          "StaticTemperature_K": {
+            "classification": "SUSPICIOUS",
+            "reason": "12.0% of points in HPT range (800.0-1800.0K). But 2155 negative values present \u2014 endwall/hub points likely store differential or normalised temperature.",
+            "n": 6168,
+            "n_finite": 6168,
+            "min": -383.9541,
+            "max": 1412.8763,
+            "mean": 133.7836,
+            "std": 408.7747,
+            "n_negative": 2155,
+            "n_near_zero_lt10K": 4190,
+            "n_extreme_gt2000K": 0,
+            "n_valid_hpt_range": 740,
+            "valid_hpt_pct": 12.0,
+            "percentiles": {
+              "0": -383.95,
+              "1": -168.07,
+              "5": -126.93,
+              "25": -1.16,
+              "50": 0.65,
+              "75": 4.21,
+              "95": 1256.59,
+              "99": 1382.41,
+              "100": 1412.88
+            }
+          },
+          "WallTemperature_K": {
+            "classification": "NOT_ABSOLUTE_KELVIN",
+            "reason": "Range [-0.3496, 2.2484]K (span=2.5980K). Physical HPT wall temperature should be 800-1600K. This variable stores a dimensionless, normalised or differential wall temperature (likely T_wall/T_ref - 1 or similar). NOT suitable as an absolute temperature boundary condition.",
+            "min": -0.349576,
+            "max": 2.248392,
+            "mean": 0.261103,
+            "std": 0.315768,
+            "span": 2.597969,
+            "n_finite": 6168
+          }
+        }
+      }
+    }
+  }
+}

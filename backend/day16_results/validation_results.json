@@ -1,0 +1,242 @@
+{
+  "n_pass": 47,
+  "n_fail": 0,
+  "overall": "PASS",
+  "checks": [
+    {
+      "label": "exists: cfd_inventory.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "exists: temperature_validation.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "exists: coordinate_analysis.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "exists: pinn_compatibility.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "exists: cfd_pinn_comparison.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "cfd_inventory has grand_total_pts",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "grand_total_pts > 50000",
+      "status": "PASS",
+      "detail": "70985"
+    },
+    {
+      "label": "cfd_inventory has 4 files",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "file in inventory: EEE-HPT-0-SURFDATA.npz",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "file in inventory: EEE-HPT-1-SURFDATA.npz",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "file in inventory: EEE-HPT-2-SURFDATA.npz",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "file in inventory: EEE-HPT-3-SURFDATA.npz",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "has zone_classification_counts",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "has interpretation",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "has files",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "INVALID zones documented",
+      "status": "PASS",
+      "detail": "INVALID=4"
+    },
+    {
+      "label": "SUSPICIOUS zones documented",
+      "status": "PASS",
+      "detail": "SUSPICIOUS=10"
+    },
+    {
+      "label": "WallTemp interpretation present",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "StaticTemp interpretation present",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "has compatibility_assessment",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "has pinn_domain",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "coordinate incompatibility documented",
+      "status": "PASS",
+      "detail": "INCOMPATIBLE for direct mapping without retraining"
+    },
+    {
+      "label": "time incompatibility documented",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "has compatibility_checks",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "has n_blockers",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "has overall_compatibility",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "blockers > 0",
+      "status": "PASS",
+      "detail": "n_blockers=5"
+    },
+    {
+      "label": "verdict is INCOMPATIBLE",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "pinn output_T_max < CFD_T_min",
+      "status": "PASS",
+      "detail": "pinn_max=380.3K"
+    },
+    {
+      "label": "has comparison_performed",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "comparison_performed is False (incompatible domains)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "mae is None (no forced metrics)",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "rmse is None",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "domain_overlap is NONE",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "valid_cfd_pts recorded",
+      "status": "PASS",
+      "detail": "n=6194"
+    },
+    {
+      "label": "Day 15 baseline_metrics.json still exists",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "Day 15 pinn_metrics.json still exists",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "Day 15 physics_comparison.json still exists",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "Day 15 model_comparison.csv still exists",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "Day 15 eee_hpt_analysis.json still exists",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "pinn_model.pt loads OK",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "pinn checkpoint has out_min",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "temperature_model.pt loads OK",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "EEE-HPT-0-SURFDATA.npz readable",
+      "status": "PASS",
+      "detail": "871KB"
+    },
+    {
+      "label": "EEE-HPT-1-SURFDATA.npz readable",
+      "status": "PASS",
+      "detail": "877KB"
+    },
+    {
+      "label": "EEE-HPT-2-SURFDATA.npz readable",
+      "status": "PASS",
+      "detail": "874KB"
+    },
+    {
+      "label": "EEE-HPT-3-SURFDATA.npz readable",
+      "status": "PASS",
+      "detail": "939KB"
+    }
+  ]
+}
