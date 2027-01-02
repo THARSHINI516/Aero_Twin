@@ -1,0 +1,206 @@
+{
+  "classification_summary": {
+    "VERIFIED": {
+      "zones": 0,
+      "total_pts": 0
+    },
+    "POTENTIALLY_USABLE": {
+      "zones": 0,
+      "total_pts": 0
+    },
+    "SUSPICIOUS": {
+      "zones": 10,
+      "total_pts": 59121
+    },
+    "INVALID": {
+      "zones": 4,
+      "total_pts": 11864
+    }
+  },
+  "classification_criteria": {
+    "VERIFIED": "Not assigned \u2014 no zone has been verified by independent measurement",
+    "POTENTIALLY_USABLE": ">80% of points in HPT temperature range AND pressure plausible AND no major anomalies",
+    "SUSPICIOUS": "Some HPT-range points present but bimodal distribution with anomalies",
+    "INVALID": "T>2500K, T\u22480-10K, or X=Y=Z=T (connectivity misread)"
+  },
+  "files": {
+    "EEE-HPT-0-SURFDATA.npz": {
+      "blade_row": "HPT_Stator1",
+      "inlet_T0_K": 1588.0,
+      "zones": {
+        "zone0": {
+          "n_pts": 6385,
+          "classification": "SUSPICIOUS",
+          "reason": "T_max=1588K consistent with 1588K inlet. Bimodal distribution: 686 pts in HPT range (10.7%), 5699 pts near 0K, 1270 negative. Near-zero and negative values from endwall/endplate cells. StaticTemperature is in absolute Kelvin for blade-passage cells. ",
+          "T_min": -6.42,
+          "T_max": 1588.3,
+          "n_T_valid_900_2000K": 686,
+          "n_T_negative": 1270,
+          "n_T_near_zero_lt10K": 5699,
+          "P_max_kPa": 1587.78
+        },
+        "zone1": {
+          "n_pts": 5526,
+          "classification": "SUSPICIOUS",
+          "reason": "T_max=1649K consistent with 1588K inlet. Bimodal distribution: 664 pts in HPT range (12.0%), 4793 pts near 0K, 1635 negative. Near-zero and negative values from endwall/endplate cells. StaticTemperature is in absolute Kelvin for blade-passage cells. ",
+          "T_min": -2245.02,
+          "T_max": 1649.3,
+          "n_T_valid_900_2000K": 664,
+          "n_T_negative": 1635,
+          "n_T_near_zero_lt10K": 4695,
+          "P_max_kPa": 1650.26
+        },
+        "zone2": {
+          "n_pts": 5526,
+          "classification": "SUSPICIOUS",
+          "reason": "T_max=1656K consistent with 1588K inlet. Bimodal distribution: 664 pts in HPT range (12.0%), 4822 pts near 0K, 1855 negative. Near-zero and negative values from endwall/endplate cells. StaticTemperature is in absolute Kelvin for blade-passage cells. ",
+          "T_min": -1025.85,
+          "T_max": 1656.13,
+          "n_T_valid_900_2000K": 664,
+          "n_T_negative": 1855,
+          "n_T_near_zero_lt10K": 4679,
+          "P_max_kPa": 1657.48
+        }
+      }
+    },
+    "EEE-HPT-1-SURFDATA.npz": {
+      "blade_row": "HPT_Rotor1",
+      "inlet_T0_K": 1416.0,
+      "zones": {
+        "zone0": {
+          "n_pts": 6385,
+          "classification": "SUSPICIOUS",
+          "reason": "T_max=1569K consistent with 1416K inlet. Bimodal distribution: 686 pts in HPT range (10.7%), 5699 pts near 0K, 1570 negative. Near-zero and negative values from endwall/endplate cells. StaticTemperature is in absolute Kelvin for blade-passage cells. ",
+          "T_min": -69.8,
+          "T_max": 1568.56,
+          "n_T_valid_900_2000K": 686,
+          "n_T_negative": 1570,
+          "n_T_near_zero_lt10K": 5599,
+          "P_max_kPa": 1543.91
+        },
+        "zone1": {
+          "n_pts": 5526,
+          "classification": "SUSPICIOUS",
+          "reason": "T_max=1667K consistent with 1416K inlet. Bimodal distribution: 664 pts in HPT range (12.0%), 4314 pts near 0K, 1603 negative. Near-zero and negative values from endwall/endplate cells. StaticTemperature is in absolute Kelvin for blade-passage cells. Additional concerns: T_max=1667K exceeds 115% of inlet T0=1416K",
+          "T_min": -773.27,
+          "T_max": 1667.49,
+          "n_T_valid_900_2000K": 664,
+          "n_T_negative": 1603,
+          "n_T_near_zero_lt10K": 3377,
+          "P_max_kPa": 1691.96
+        },
+        "zone2": {
+          "n_pts": 5526,
+          "classification": "SUSPICIOUS",
+          "reason": "T_max=1706K consistent with 1416K inlet. Bimodal distribution: 664 pts in HPT range (12.0%), 4137 pts near 0K, 1892 negative. Near-zero and negative values from endwall/endplate cells. StaticTemperature is in absolute Kelvin for blade-passage cells. Additional concerns: T_max=1706K exceeds 115% of inlet T0=1416K",
+          "T_min": -748.38,
+          "T_max": 1706.27,
+          "n_T_valid_900_2000K": 664,
+          "n_T_negative": 1892,
+          "n_T_near_zero_lt10K": 3380,
+          "P_max_kPa": 1696.72
+        }
+      }
+    },
+    "EEE-HPT-2-SURFDATA.npz": {
+      "blade_row": "HPT_Stator2",
+      "inlet_T0_K": 1318.0,
+      "zones": {
+        "zone0": {
+          "n_pts": 953,
+          "classification": "INVALID",
+          "reason": "StaticTemperature_K max=6454K exceeds any physical turbine limit. Coordinates and temperatures have same values (~6400), confirming connectivity table data misread as temperatures.",
+          "T_min": 6401.66,
+          "T_max": 6453.94,
+          "n_T_valid_900_2000K": 0,
+          "n_T_negative": 0,
+          "n_T_near_zero_lt10K": 0,
+          "P_max_kPa": 6453.75
+        },
+        "zone2": {
+          "n_pts": 5390,
+          "classification": "INVALID",
+          "reason": "All StaticTemperature_K values are near 0K (max=1.61K). These are dimensionless indices or garbled connectivity data, not temperatures.",
+          "T_min": 0.0,
+          "T_max": 1.61,
+          "n_T_valid_900_2000K": 0,
+          "n_T_negative": 0,
+          "n_T_near_zero_lt10K": 5390,
+          "P_max_kPa": 0.94
+        },
+        "zone3": {
+          "n_pts": 841,
+          "classification": "INVALID",
+          "reason": "StaticTemperature_K max=6452K exceeds any physical turbine limit. Coordinates and temperatures have same values (~6400), confirming connectivity table data misread as temperatures.",
+          "T_min": 6392.95,
+          "T_max": 6452.1,
+          "n_T_valid_900_2000K": 0,
+          "n_T_negative": 0,
+          "n_T_near_zero_lt10K": 0,
+          "P_max_kPa": 6451.41
+        },
+        "zone4": {
+          "n_pts": 4680,
+          "classification": "INVALID",
+          "reason": "All StaticTemperature_K values are near 0K (max=2.27K). These are dimensionless indices or garbled connectivity data, not temperatures.",
+          "T_min": 0.0,
+          "T_max": 2.27,
+          "n_T_valid_900_2000K": 0,
+          "n_T_negative": 0,
+          "n_T_near_zero_lt10K": 4680,
+          "P_max_kPa": 1.24
+        },
+        "zone5": {
+          "n_pts": 5526,
+          "classification": "SUSPICIOUS",
+          "reason": "T_max=1363K consistent with 1318K inlet. Bimodal distribution: 664 pts in HPT range (12.0%), 4802 pts near 0K, 871 negative. Near-zero and negative values from endwall/endplate cells. StaticTemperature is in absolute Kelvin for blade-passage cells. ",
+          "T_min": -1640.41,
+          "T_max": 1362.77,
+          "n_T_valid_900_2000K": 664,
+          "n_T_negative": 871,
+          "n_T_near_zero_lt10K": 4642,
+          "P_max_kPa": 1362.77
+        }
+      }
+    },
+    "EEE-HPT-3-SURFDATA.npz": {
+      "blade_row": "HPT_Rotor2",
+      "inlet_T0_K": 1108.0,
+      "zones": {
+        "zone0": {
+          "n_pts": 6385,
+          "classification": "SUSPICIOUS",
+          "reason": "T_max=1370K consistent with 1108K inlet. Bimodal distribution: 686 pts in HPT range (10.7%), 5699 pts near 0K, 2187 negative. Near-zero and negative values from endwall/endplate cells. StaticTemperature is in absolute Kelvin for blade-passage cells. Additional concerns: T_max=1370K exceeds 115% of inlet T0=1108K",
+          "T_min": -46.46,
+          "T_max": 1369.53,
+          "n_T_valid_900_2000K": 686,
+          "n_T_negative": 2187,
+          "n_T_near_zero_lt10K": 5658,
+          "P_max_kPa": 1321.6
+        },
+        "zone1": {
+          "n_pts": 6168,
+          "classification": "SUSPICIOUS",
+          "reason": "T_max=1456K consistent with 1108K inlet. Bimodal distribution: 740 pts in HPT range (12.0%), 5112 pts near 0K, 2080 negative. Near-zero and negative values from endwall/endplate cells. StaticTemperature is in absolute Kelvin for blade-passage cells. Additional concerns: T_max=1456K exceeds 115% of inlet T0=1108K",
+          "T_min": -288.08,
+          "T_max": 1456.19,
+          "n_T_valid_900_2000K": 740,
+          "n_T_negative": 2080,
+          "n_T_near_zero_lt10K": 4364,
+          "P_max_kPa": 1446.01
+        },
+        "zone2": {
+          "n_pts": 6168,
+          "classification": "SUSPICIOUS",
+          "reason": "T_max=1413K consistent with 1108K inlet. Bimodal distribution: 740 pts in HPT range (12.0%), 4855 pts near 0K, 2155 negative. Near-zero and negative values from endwall/endplate cells. StaticTemperature is in absolute Kelvin for blade-passage cells. Additional concerns: T_max=1413K exceeds 115% of inlet T0=1108K",
+          "T_min": -383.95,
+          "T_max": 1412.88,
+          "n_T_valid_900_2000K": 740,
+          "n_T_negative": 2155,
+          "n_T_near_zero_lt10K": 4190,
+          "P_max_kPa": 1422.78
+        }
+      }
+    }
+  }
+}

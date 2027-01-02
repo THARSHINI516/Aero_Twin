@@ -1,0 +1,750 @@
+{
+  "conclusion": {
+    "coordinate_system": "Cylindrical (LEO solver) \u2014 extracted as (r\u03b8, r, x) approx in mm",
+    "hub_shroud_geometry": {
+      "hub_csv": "x=[247.0,258.0]mm, r=[12.054,12.825]mm",
+      "shroud_csv": "x=[247.0,258.0]mm, r=[14.400,15.716]mm",
+      "scale_mismatch": "Hub/shroud r=[12-15]mm vs extracted Y=[\u221285,+400]mm \u2014 different scales"
+    },
+    "separation_feasibility": "Reliable blade-surface vs endwall separation NOT possible from coordinates alone because: (1) hub/shroud geometry is in a different coordinate scale than extracted data, (2) the mesh connectivity tables are required to identify surface type per node, (3) temperature-only filtering (T>900K) would be a proxy for geometry, not a geometric classification. The T>900K points (~10-12% per zone) are likely blade-passage surface points, but this cannot be confirmed geometrically without the full mesh.",
+    "recommendation": "Use T>900K as a pragmatic filter for blade-surface temperature data. Label explicitly as 'temperature-filtered, not geometrically-classified'. Full geometric classification requires FEPolyhedral connectivity tables from pytecplot."
+  },
+  "hub_geometry_pts": 1000,
+  "shroud_geometry_pts": 100,
+  "files": {
+    "EEE-HPT-0-SURFDATA.npz": {
+      "blade_row": "HPT_Stator1",
+      "zones": {
+        "zone0": {
+          "X_mm": {
+            "min": -52.94,
+            "max": 6340.21,
+            "mean": 5181.16,
+            "std": 2440.96
+          },
+          "Y_mm": {
+            "min": -61.02,
+            "max": 339.74,
+            "mean": 99.55,
+            "std": 170.17
+          },
+          "Z_mm": {
+            "min": 336.14,
+            "max": 1257.9,
+            "mean": 669.06,
+            "std": 338.57
+          },
+          "n_pts": 6385,
+          "Y_percentiles": {
+            "0": -61.02,
+            "5": -56.08,
+            "10": -52.41,
+            "25": -38.05,
+            "50": -2.48,
+            "75": 323.69,
+            "90": 328.55,
+            "95": 333.55,
+            "100": 339.74
+          },
+          "Z_percentiles": {
+            "0": 336.14,
+            "5": 343.99,
+            "10": 349.66,
+            "25": 363.38,
+            "50": 667.72,
+            "75": 932.07,
+            "90": 1239.25,
+            "95": 1252.4,
+            "100": 1257.9
+          },
+          "near_hub_10pct_Y": 2278,
+          "near_shroud_10pct_Y": 2288,
+          "midspan_pts": 1819,
+          "geometry_note": "Hub/shroud classification is approximate. Extracted coordinates appear in mm-scale cylindrical system (X~r\u03b8, Y~r, Z~axial). Hub/shroud csv uses different scale (x:247-256mm, r:12-15mm). Reliable geometric separation requires the full mesh connectivity.",
+          "T_max_near_hub_K": 1587.1,
+          "T_max_near_shroud_K": 1.1,
+          "T_max_midspan_K": 1588.3,
+          "n_T_valid_900_2000K": 686
+        },
+        "zone1": {
+          "X_mm": {
+            "min": -71.8,
+            "max": 6345.58,
+            "mean": 5195.77,
+            "std": 2424.27
+          },
+          "Y_mm": {
+            "min": -68.46,
+            "max": 325.75,
+            "mean": 94.83,
+            "std": 166.93
+          },
+          "Z_mm": {
+            "min": 301.87,
+            "max": 1262.26,
+            "mean": 653.88,
+            "std": 366.45
+          },
+          "n_pts": 5526,
+          "Y_percentiles": {
+            "0": -68.46,
+            "5": -57.17,
+            "10": -51.81,
+            "25": -41.32,
+            "50": -3.42,
+            "75": 315.51,
+            "90": 325.22,
+            "95": 325.58,
+            "100": 325.75
+          },
+          "Z_percentiles": {
+            "0": 301.87,
+            "5": 314.64,
+            "10": 315.77,
+            "25": 324.36,
+            "50": 655.2,
+            "75": 1001.75,
+            "90": 1244.14,
+            "95": 1248.81,
+            "100": 1262.26
+          },
+          "near_hub_10pct_Y": 1823,
+          "near_shroud_10pct_Y": 1952,
+          "midspan_pts": 1751,
+          "geometry_note": "Hub/shroud classification is approximate. Extracted coordinates appear in mm-scale cylindrical system (X~r\u03b8, Y~r, Z~axial). Hub/shroud csv uses different scale (x:247-256mm, r:12-15mm). Reliable geometric separation requires the full mesh connectivity.",
+          "T_max_near_hub_K": 1648.7,
+          "T_max_near_shroud_K": 306.3,
+          "T_max_midspan_K": 1649.3,
+          "n_T_valid_900_2000K": 664
+        },
+        "zone2": {
+          "X_mm": {
+            "min": -84.36,
+            "max": 6345.13,
+            "mean": 5194.44,
+            "std": 2425.91
+          },
+          "Y_mm": {
+            "min": -80.21,
+            "max": 373.14,
+            "mean": 107.74,
+            "std": 192.06
+          },
+          "Z_mm": {
+            "min": 363.43,
+            "max": 1265.46,
+            "mean": 702.82,
+            "std": 357.47
+          },
+          "n_pts": 5526,
+          "Y_percentiles": {
+            "0": -80.21,
+            "5": -67.36,
+            "10": -60.4,
+            "25": -49.68,
+            "50": -4.78,
+            "75": 364.95,
+            "90": 366.65,
+            "95": 369.0,
+            "100": 373.14
+          },
+          "Z_percentiles": {
+            "0": 363.43,
+            "5": 364.73,
+            "10": 365.64,
+            "25": 365.8,
+            "50": 744.34,
+            "75": 1088.53,
+            "90": 1248.49,
+            "95": 1251.96,
+            "100": 1265.46
+          },
+          "near_hub_10pct_Y": 1829,
+          "near_shroud_10pct_Y": 1952,
+          "midspan_pts": 1745,
+          "geometry_note": "Hub/shroud classification is approximate. Extracted coordinates appear in mm-scale cylindrical system (X~r\u03b8, Y~r, Z~axial). Hub/shroud csv uses different scale (x:247-256mm, r:12-15mm). Reliable geometric separation requires the full mesh connectivity.",
+          "T_max_near_hub_K": 1655.5,
+          "T_max_near_shroud_K": 40.9,
+          "T_max_midspan_K": 1656.1,
+          "n_T_valid_900_2000K": 664
+        }
+      }
+    },
+    "EEE-HPT-1-SURFDATA.npz": {
+      "blade_row": "HPT_Rotor1",
+      "zones": {
+        "zone0": {
+          "X_mm": {
+            "min": -18.06,
+            "max": 6379.68,
+            "mean": 5218.32,
+            "std": 2449.84
+          },
+          "Y_mm": {
+            "min": -20.33,
+            "max": 339.45,
+            "mean": 113.78,
+            "std": 160.13
+          },
+          "Z_mm": {
+            "min": 337.74,
+            "max": 812.61,
+            "mean": 484.35,
+            "std": 148.3
+          },
+          "n_pts": 6385,
+          "Y_percentiles": {
+            "0": -20.33,
+            "5": -19.72,
+            "10": -18.53,
+            "25": -10.08,
+            "50": 3.54,
+            "75": 324.86,
+            "90": 329.21,
+            "95": 334.25,
+            "100": 339.45
+          },
+          "Z_percentiles": {
+            "0": 337.74,
+            "5": 344.75,
+            "10": 349.67,
+            "25": 363.28,
+            "50": 441.3,
+            "75": 578.24,
+            "90": 751.58,
+            "95": 773.12,
+            "100": 812.61
+          },
+          "near_hub_10pct_Y": 4097,
+          "near_shroud_10pct_Y": 2288,
+          "midspan_pts": 0,
+          "geometry_note": "Hub/shroud classification is approximate. Extracted coordinates appear in mm-scale cylindrical system (X~r\u03b8, Y~r, Z~axial). Hub/shroud csv uses different scale (x:247-256mm, r:12-15mm). Reliable geometric separation requires the full mesh connectivity.",
+          "T_max_near_hub_K": 7.7,
+          "T_max_near_shroud_K": 33.3,
+          "T_max_midspan_K": 1568.6,
+          "n_T_valid_900_2000K": 686
+        },
+        "zone1": {
+          "X_mm": {
+            "min": -56.07,
+            "max": 6392.95,
+            "mean": 5234.4,
+            "std": 2435.03
+          },
+          "Y_mm": {
+            "min": -55.23,
+            "max": 325.47,
+            "mean": 107.97,
+            "std": 159.76
+          },
+          "Z_mm": {
+            "min": 318.53,
+            "max": 774.79,
+            "mean": 465.0,
+            "std": 151.48
+          },
+          "n_pts": 5526,
+          "Y_percentiles": {
+            "0": -55.23,
+            "5": -27.32,
+            "10": -18.69,
+            "25": -12.68,
+            "50": -1.0,
+            "75": 323.15,
+            "90": 324.95,
+            "95": 325.08,
+            "100": 325.47
+          },
+          "Z_percentiles": {
+            "0": 318.53,
+            "5": 322.87,
+            "10": 322.98,
+            "25": 324.46,
+            "50": 465.62,
+            "75": 603.41,
+            "90": 691.93,
+            "95": 727.04,
+            "100": 774.79
+          },
+          "near_hub_10pct_Y": 927,
+          "near_shroud_10pct_Y": 1952,
+          "midspan_pts": 2647,
+          "geometry_note": "Hub/shroud classification is approximate. Extracted coordinates appear in mm-scale cylindrical system (X~r\u03b8, Y~r, Z~axial). Hub/shroud csv uses different scale (x:247-256mm, r:12-15mm). Reliable geometric separation requires the full mesh connectivity.",
+          "T_max_near_hub_K": 1667.5,
+          "T_max_near_shroud_K": 227.0,
+          "T_max_midspan_K": 1666.7,
+          "n_T_valid_900_2000K": 664
+        },
+        "zone2": {
+          "X_mm": {
+            "min": -57.14,
+            "max": 6390.51,
+            "mean": 5234.13,
+            "std": 2434.29
+          },
+          "Y_mm": {
+            "min": -56.18,
+            "max": 366.23,
+            "mean": 123.05,
+            "std": 179.59
+          },
+          "Z_mm": {
+            "min": 364.26,
+            "max": 819.61,
+            "mean": 501.64,
+            "std": 163.19
+          },
+          "n_pts": 5526,
+          "Y_percentiles": {
+            "0": -56.18,
+            "5": -30.07,
+            "10": -21.17,
+            "25": -13.15,
+            "50": 3.09,
+            "75": 365.67,
+            "90": 365.96,
+            "95": 366.05,
+            "100": 366.23
+          },
+          "Z_percentiles": {
+            "0": 364.26,
+            "5": 365.39,
+            "10": 365.46,
+            "25": 365.98,
+            "50": 440.97,
+            "75": 665.99,
+            "90": 770.08,
+            "95": 796.12,
+            "100": 819.61
+          },
+          "near_hub_10pct_Y": 1346,
+          "near_shroud_10pct_Y": 1952,
+          "midspan_pts": 2228,
+          "geometry_note": "Hub/shroud classification is approximate. Extracted coordinates appear in mm-scale cylindrical system (X~r\u03b8, Y~r, Z~axial). Hub/shroud csv uses different scale (x:247-256mm, r:12-15mm). Reliable geometric separation requires the full mesh connectivity.",
+          "T_max_near_hub_K": 1698.6,
+          "T_max_near_shroud_K": 352.1,
+          "T_max_midspan_K": 1706.3,
+          "n_T_valid_900_2000K": 664
+        }
+      }
+    },
+    "EEE-HPT-2-SURFDATA.npz": {
+      "blade_row": "HPT_Stator2",
+      "zones": {
+        "zone0": {
+          "X_mm": {
+            "min": 6406.27,
+            "max": 6451.32,
+            "mean": 6432.46,
+            "std": 16.62
+          },
+          "Y_mm": {
+            "min": 6405.86,
+            "max": 6451.63,
+            "mean": 6432.45,
+            "std": 16.61
+          },
+          "Z_mm": {
+            "min": 6403.89,
+            "max": 6452.92,
+            "mean": 6433.09,
+            "std": 17.39
+          },
+          "n_pts": 953,
+          "Y_percentiles": {
+            "0": 6405.86,
+            "5": 6406.68,
+            "10": 6407.66,
+            "25": 6415.01,
+            "50": 6437.0,
+            "75": 6448.87,
+            "90": 6450.95,
+            "95": 6451.31,
+            "100": 6451.63
+          },
+          "Z_percentiles": {
+            "0": 6403.89,
+            "5": 6405.47,
+            "10": 6406.63,
+            "25": 6415.08,
+            "50": 6438.4,
+            "75": 6450.12,
+            "90": 6451.87,
+            "95": 6452.27,
+            "100": 6452.92
+          },
+          "near_hub_10pct_Y": 166,
+          "near_shroud_10pct_Y": 292,
+          "midspan_pts": 495,
+          "geometry_note": "Hub/shroud classification is approximate. Extracted coordinates appear in mm-scale cylindrical system (X~r\u03b8, Y~r, Z~axial). Hub/shroud csv uses different scale (x:247-256mm, r:12-15mm). Reliable geometric separation requires the full mesh connectivity.",
+          "T_max_near_hub_K": 6450.7,
+          "T_max_near_shroud_K": 6423.8,
+          "T_max_midspan_K": 6453.9,
+          "n_T_valid_900_2000K": 0
+        },
+        "zone2": {
+          "X_mm": {
+            "min": 277.93,
+            "max": 1327.48,
+            "mean": 797.38,
+            "std": 449.39
+          },
+          "Y_mm": {
+            "min": -1.8,
+            "max": 1322.52,
+            "mean": 710.92,
+            "std": 652.35
+          },
+          "Z_mm": {
+            "min": -1.34,
+            "max": 1.05,
+            "mean": 0.29,
+            "std": 0.34
+          },
+          "n_pts": 5390,
+          "Y_percentiles": {
+            "0": -1.8,
+            "5": -0.38,
+            "10": -0.17,
+            "25": 0.13,
+            "50": 1302.11,
+            "75": 1309.31,
+            "90": 1315.06,
+            "95": 1317.42,
+            "100": 1322.52
+          },
+          "Z_percentiles": {
+            "0": -1.34,
+            "5": -0.27,
+            "10": -0.15,
+            "25": 0.06,
+            "50": 0.29,
+            "75": 0.57,
+            "90": 0.73,
+            "95": 0.78,
+            "100": 1.05
+          },
+          "near_hub_10pct_Y": 2464,
+          "near_shroud_10pct_Y": 2926,
+          "midspan_pts": 0,
+          "geometry_note": "Hub/shroud classification is approximate. Extracted coordinates appear in mm-scale cylindrical system (X~r\u03b8, Y~r, Z~axial). Hub/shroud csv uses different scale (x:247-256mm, r:12-15mm). Reliable geometric separation requires the full mesh connectivity.",
+          "T_max_near_hub_K": 1.5,
+          "T_max_near_shroud_K": 0.0,
+          "T_max_midspan_K": 1.6,
+          "n_T_valid_900_2000K": 0
+        },
+        "zone3": {
+          "X_mm": {
+            "min": 6392.95,
+            "max": 6457.67,
+            "mean": 6428.24,
+            "std": 20.89
+          },
+          "Y_mm": {
+            "min": 6392.95,
+            "max": 6457.67,
+            "mean": 6428.54,
+            "std": 21.46
+          },
+          "Z_mm": {
+            "min": 6392.95,
+            "max": 6457.67,
+            "mean": 6431.04,
+            "std": 18.79
+          },
+          "n_pts": 841,
+          "Y_percentiles": {
+            "0": 6392.95,
+            "5": 6396.75,
+            "10": 6400.52,
+            "25": 6406.55,
+            "50": 6432.44,
+            "75": 6450.07,
+            "90": 6453.54,
+            "95": 6455.34,
+            "100": 6457.67
+          },
+          "Z_percentiles": {
+            "0": 6392.95,
+            "5": 6402.79,
+            "10": 6406.27,
+            "25": 6411.28,
+            "50": 6435.91,
+            "75": 6449.55,
+            "90": 6451.47,
+            "95": 6453.53,
+            "100": 6457.67
+          },
+          "near_hub_10pct_Y": 72,
+          "near_shroud_10pct_Y": 170,
+          "midspan_pts": 599,
+          "geometry_note": "Hub/shroud classification is approximate. Extracted coordinates appear in mm-scale cylindrical system (X~r\u03b8, Y~r, Z~axial). Hub/shroud csv uses different scale (x:247-256mm, r:12-15mm). Reliable geometric separation requires the full mesh connectivity.",
+          "T_max_near_hub_K": 6451.7,
+          "T_max_near_shroud_K": 6451.5,
+          "T_max_midspan_K": 6452.1,
+          "n_T_valid_900_2000K": 0
+        },
+        "zone4": {
+          "X_mm": {
+            "min": 277.11,
+            "max": 1361.0,
+            "mean": 729.49,
+            "std": 442.65
+          },
+          "Y_mm": {
+            "min": -137.63,
+            "max": 1361.88,
+            "mean": 799.8,
+            "std": 636.49
+          },
+          "Z_mm": {
+            "min": -724.72,
+            "max": 111.99,
+            "mean": 0.12,
+            "std": 20.24
+          },
+          "n_pts": 4680,
+          "Y_percentiles": {
+            "0": -137.63,
+            "5": 0.15,
+            "10": 0.4,
+            "25": 3.25,
+            "50": 1303.77,
+            "75": 1307.49,
+            "90": 1310.96,
+            "95": 1313.46,
+            "100": 1361.88
+          },
+          "Z_percentiles": {
+            "0": -724.72,
+            "5": -0.23,
+            "10": -0.06,
+            "25": 0.26,
+            "50": 0.62,
+            "75": 0.86,
+            "90": 2.03,
+            "95": 3.05,
+            "100": 111.99
+          },
+          "near_hub_10pct_Y": 1779,
+          "near_shroud_10pct_Y": 2860,
+          "midspan_pts": 41,
+          "geometry_note": "Hub/shroud classification is approximate. Extracted coordinates appear in mm-scale cylindrical system (X~r\u03b8, Y~r, Z~axial). Hub/shroud csv uses different scale (x:247-256mm, r:12-15mm). Reliable geometric separation requires the full mesh connectivity.",
+          "T_max_near_hub_K": 2.3,
+          "T_max_near_shroud_K": 1.7,
+          "T_max_midspan_K": 2.2,
+          "n_T_valid_900_2000K": 0
+        },
+        "zone5": {
+          "X_mm": {
+            "min": -70.9,
+            "max": 6460.54,
+            "mean": 5283.97,
+            "std": 2463.31
+          },
+          "Y_mm": {
+            "min": -67.69,
+            "max": 380.95,
+            "mean": 115.76,
+            "std": 191.5
+          },
+          "Z_mm": {
+            "min": 327.85,
+            "max": 529.71,
+            "mean": 398.42,
+            "std": 53.85
+          },
+          "n_pts": 5526,
+          "Y_percentiles": {
+            "0": -67.69,
+            "5": -55.07,
+            "10": -49.48,
+            "25": -38.26,
+            "50": 1.08,
+            "75": 367.98,
+            "90": 379.74,
+            "95": 380.23,
+            "100": 380.95
+          },
+          "Z_percentiles": {
+            "0": 327.85,
+            "5": 343.05,
+            "10": 348.59,
+            "25": 366.83,
+            "50": 379.23,
+            "75": 427.68,
+            "90": 493.17,
+            "95": 508.97,
+            "100": 529.71
+          },
+          "near_hub_10pct_Y": 2033,
+          "near_shroud_10pct_Y": 1952,
+          "midspan_pts": 1541,
+          "geometry_note": "Hub/shroud classification is approximate. Extracted coordinates appear in mm-scale cylindrical system (X~r\u03b8, Y~r, Z~axial). Hub/shroud csv uses different scale (x:247-256mm, r:12-15mm). Reliable geometric separation requires the full mesh connectivity.",
+          "T_max_near_hub_K": 1362.8,
+          "T_max_near_shroud_K": 230.5,
+          "T_max_midspan_K": 1362.8,
+          "n_T_valid_900_2000K": 664
+        }
+      }
+    },
+    "EEE-HPT-3-SURFDATA.npz": {
+      "blade_row": "HPT_Rotor2",
+      "zones": {
+        "zone0": {
+          "X_mm": {
+            "min": -17.14,
+            "max": 6497.56,
+            "mean": 5312.78,
+            "std": 2493.4
+          },
+          "Y_mm": {
+            "min": -19.08,
+            "max": 335.67,
+            "mean": 111.2,
+            "std": 154.09
+          },
+          "Z_mm": {
+            "min": 164.51,
+            "max": 381.21,
+            "mean": 310.7,
+            "std": 67.02
+          },
+          "n_pts": 6385,
+          "Y_percentiles": {
+            "0": -19.08,
+            "5": -18.04,
+            "10": -17.0,
+            "25": -8.61,
+            "50": 6.92,
+            "75": 311.37,
+            "90": 318.12,
+            "95": 328.36,
+            "100": 335.67
+          },
+          "Z_percentiles": {
+            "0": 164.51,
+            "5": 197.03,
+            "10": 213.8,
+            "25": 235.99,
+            "50": 338.88,
+            "75": 374.01,
+            "90": 380.45,
+            "95": 380.87,
+            "100": 381.21
+          },
+          "near_hub_10pct_Y": 4097,
+          "near_shroud_10pct_Y": 2288,
+          "midspan_pts": 0,
+          "geometry_note": "Hub/shroud classification is approximate. Extracted coordinates appear in mm-scale cylindrical system (X~r\u03b8, Y~r, Z~axial). Hub/shroud csv uses different scale (x:247-256mm, r:12-15mm). Reliable geometric separation requires the full mesh connectivity.",
+          "T_max_near_hub_K": 1306.3,
+          "T_max_near_shroud_K": 14.2,
+          "T_max_midspan_K": 1369.5,
+          "n_T_valid_900_2000K": 686
+        },
+        "zone1": {
+          "X_mm": {
+            "min": -63.32,
+            "max": 6553.2,
+            "mean": 5337.17,
+            "std": 2477.91
+          },
+          "Y_mm": {
+            "min": -62.43,
+            "max": 316.14,
+            "mean": 102.58,
+            "std": 154.18
+          },
+          "Z_mm": {
+            "min": 191.07,
+            "max": 335.16,
+            "mean": 284.56,
+            "std": 38.64
+          },
+          "n_pts": 6168,
+          "Y_percentiles": {
+            "0": -62.43,
+            "5": -34.7,
+            "10": -23.95,
+            "25": -13.57,
+            "50": 1.06,
+            "75": 310.64,
+            "90": 311.08,
+            "95": 311.28,
+            "100": 316.14
+          },
+          "Z_percentiles": {
+            "0": 191.07,
+            "5": 212.57,
+            "10": 224.28,
+            "25": 239.78,
+            "50": 310.65,
+            "75": 310.97,
+            "90": 311.48,
+            "95": 318.25,
+            "100": 335.16
+          },
+          "near_hub_10pct_Y": 596,
+          "near_shroud_10pct_Y": 2176,
+          "midspan_pts": 3396,
+          "geometry_note": "Hub/shroud classification is approximate. Extracted coordinates appear in mm-scale cylindrical system (X~r\u03b8, Y~r, Z~axial). Hub/shroud csv uses different scale (x:247-256mm, r:12-15mm). Reliable geometric separation requires the full mesh connectivity.",
+          "T_max_near_hub_K": 1434.5,
+          "T_max_near_shroud_K": 158.2,
+          "T_max_midspan_K": 1456.2,
+          "n_T_valid_900_2000K": 740
+        },
+        "zone2": {
+          "X_mm": {
+            "min": -74.42,
+            "max": 6553.2,
+            "mean": 5337.97,
+            "std": 2477.32
+          },
+          "Y_mm": {
+            "min": -73.3,
+            "max": 397.28,
+            "mean": 128.04,
+            "std": 187.82
+          },
+          "Z_mm": {
+            "min": 178.25,
+            "max": 396.15,
+            "mean": 321.47,
+            "std": 73.36
+          },
+          "n_pts": 6168,
+          "Y_percentiles": {
+            "0": -73.3,
+            "5": -39.57,
+            "10": -27.74,
+            "25": -15.72,
+            "50": 7.11,
+            "75": 380.63,
+            "90": 381.12,
+            "95": 381.66,
+            "100": 397.28
+          },
+          "Z_percentiles": {
+            "0": 178.25,
+            "5": 196.18,
+            "10": 207.85,
+            "25": 229.42,
+            "50": 361.44,
+            "75": 380.98,
+            "90": 381.11,
+            "95": 381.2,
+            "100": 396.15
+          },
+          "near_hub_10pct_Y": 663,
+          "near_shroud_10pct_Y": 2176,
+          "midspan_pts": 3329,
+          "geometry_note": "Hub/shroud classification is approximate. Extracted coordinates appear in mm-scale cylindrical system (X~r\u03b8, Y~r, Z~axial). Hub/shroud csv uses different scale (x:247-256mm, r:12-15mm). Reliable geometric separation requires the full mesh connectivity.",
+          "T_max_near_hub_K": 1406.7,
+          "T_max_near_shroud_K": 239.2,
+          "T_max_midspan_K": 1412.9,
+          "n_T_valid_900_2000K": 740
+        }
+      }
+    }
+  }
+}

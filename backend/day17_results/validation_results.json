@@ -1,0 +1,212 @@
+{
+  "n_pass": 41,
+  "n_fail": 0,
+  "overall": "PASS",
+  "checks": [
+    {
+      "label": "exists: reference_temperature_analysis.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "exists: file2_recovery_analysis.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "exists: wall_temperature_analysis.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "exists: geometry_analysis.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "exists: cfd_quality_reassessment.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "exists: pinn_requirements.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "T_ref_found is False",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "temperature_storage is ABSOLUTE_KELVIN",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "adiabatic_walls confirmed",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "file2 has zone_assessments",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "file2 has recovery_possible",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "file2 has pytecplot_available",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "wall_temp has interpretation",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "WallT classification NOT_ABSOLUTE_KELVIN",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "suitable_for_absolute_BC is False",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "geometry_analysis has conclusion",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "geometry_analysis has files",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "quality_reassessment has summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "quality_reassessment has files",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "INVALID zones exist",
+      "status": "PASS",
+      "detail": "INVALID=4"
+    },
+    {
+      "label": "pinn_requirements has blockers",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "blockers list not empty",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "steady_state blocker documented",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "temperature domain blocker documented",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "blade_surface_counts.csv exists",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "EEE-HPT-0-SURFDATA.plt readable",
+      "status": "PASS",
+      "detail": "1228KB"
+    },
+    {
+      "label": "EEE-HPT-1-SURFDATA.plt readable",
+      "status": "PASS",
+      "detail": "1228KB"
+    },
+    {
+      "label": "EEE-HPT-2-SURFDATA.plt readable",
+      "status": "PASS",
+      "detail": "1228KB"
+    },
+    {
+      "label": "EEE-HPT-3-SURFDATA.plt readable",
+      "status": "PASS",
+      "detail": "1318KB"
+    },
+    {
+      "label": "EEE-HPT-0-SURFDATA.npz exists",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "EEE-HPT-1-SURFDATA.npz exists",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "EEE-HPT-2-SURFDATA.npz exists",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "EEE-HPT-3-SURFDATA.npz exists",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "Day15 baseline_metrics.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "Day15 pinn_metrics.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "Day15 physics_comparison.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "Day16 cfd_inventory.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "Day16 pinn_compatibility.json",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "pinn_model.pt loads OK",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "label": "pinn checkpoint out_min OK",
+      "status": "PASS",
+      "detail": "out_min=277.02"
+    },
+    {
+      "label": "temperature_model.pt loads OK",
+      "status": "PASS",
+      "detail": ""
+    }
+  ]
+}

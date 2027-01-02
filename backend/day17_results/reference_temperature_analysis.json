@@ -1,0 +1,68 @@
+{
+  "investigation_conclusion": {
+    "T_ref_found": false,
+    "T_ref_value_K": null,
+    "T_ref_source": "No explicit T_ref documented in any file",
+    "temperature_storage": "ABSOLUTE_KELVIN",
+    "evidence": "INOUT files state 'Deg K' explicitly; inlet T0 matches published GE EEE conditions",
+    "adiabatic_walls": true,
+    "wall_heat_flux_units": "KCAL/M^2/H",
+    "wall_heat_flux_value": 0.0
+  },
+  "solver_reference_values": {
+    "gauge_pressure_kNm2": 727.8182,
+    "ref_density_kgm3": 2.706043,
+    "ref_velocity_ms": 153.4455,
+    "dynamic_temperature_scale_K": 20.4744,
+    "note": "These are numerical reference values for the LEO solver, not a temperature reference"
+  },
+  "inlet_conditions_per_blade_row": {
+    "EEE-HPT-0.INOUT": {
+      "inlet_T0_K": 1588.669,
+      "inlet_P0_kNm2": 1258.689,
+      "wall_heat_flux": 0.0,
+      "coordinate_system": "CYLINDRIAL COORIDNATES"
+    },
+    "EEE-HPT-1.INOUT": {
+      "inlet_T0_K": 1822.343,
+      "inlet_P0_kNm2": 9839.492,
+      "wall_heat_flux": 0.0,
+      "coordinate_system": "CYLINDRIAL COORIDNATES"
+    },
+    "EEE-HPT-2.INOUT": {
+      "inlet_T0_K": 1415.959,
+      "inlet_P0_kNm2": 1143.941,
+      "wall_heat_flux": 0.0,
+      "coordinate_system": "CYLINDRIAL COORIDNATES"
+    },
+    "EEE-HPT-3.INOUT": {
+      "inlet_T0_K": 1421.228,
+      "inlet_P0_kNm2": 1252.537,
+      "wall_heat_flux": 0.0,
+      "coordinate_system": "CYLINDRIAL COORIDNATES"
+    }
+  },
+  "near_zero_temperature_explanation": {
+    "hypothesis": "Endwall/endplate mesh cells with zero temperature placeholder values, or mesh connectivity data misread as temperatures",
+    "evidence": "File 2 zones 0,2,3,4 show X=Y=Z=T\u22486400 confirming connectivity table misread",
+    "recommendation": "Filter to T > 500K for blade surface analysis; do not attempt T_ref correction without documentation"
+  },
+  "negative_temperature_explanation": {
+    "hypothesis": "IEEE-754 floating-point bit patterns from connectivity tables being interpreted as negative float values",
+    "evidence": "Values like -2245K are exactly -2^11 in integer = mesh node indices",
+    "recommendation": "These are NOT differential temperatures; they are garbled data"
+  },
+  "keyword_search_results": {
+    "readme.md": 0,
+    "EEE-HPT.json": 12,
+    "EEE-HPT-0.INOUT": 0,
+    "EEE-HPT-1.INOUT": 0,
+    "EEE-HPT-2.INOUT": 0,
+    "EEE-HPT-3.INOUT": 0,
+    "EEE-HPT-0.MEANVALUE": 0,
+    "EEE-HPT-1.MEANVALUE": 0,
+    "EEE-HPT-2.MEANVALUE": 0,
+    "EEE-HPT-3.MEANVALUE": 0,
+    "EEE-HPT-0-MPI-.MEANVALUE": 0
+  }
+}

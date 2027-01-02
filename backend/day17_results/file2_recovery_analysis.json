@@ -1,0 +1,247 @@
+{
+  "file": "EEE-HPT-2-SURFDATA.plt",
+  "file_size_bytes": 1258164,
+  "magic_ok": true,
+  "eoh_position": 1416,
+  "all_299_positions": [
+    1044,
+    1176,
+    1296,
+    1420,
+    70436,
+    73056,
+    461572,
+    522532,
+    859868
+  ],
+  "header_zone_count": 3,
+  "data_zone_markers": [
+    1420,
+    70436,
+    73056,
+    461572,
+    522532,
+    859868
+  ],
+  "pytecplot_available": true,
+  "pytecplot_version": "1.7.5",
+  "zone_assessments": [
+    {
+      "marker_pos": 1420,
+      "next_boundary": 70436,
+      "first_10_int32_after_marker": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "n_int32_equals_1": 18,
+      "is_likely_zone_marker": true,
+      "is_likely_false_positive": false,
+      "n_pts_if_valid": 953,
+      "data_start": 1820,
+      "validation": {
+        "X_mm": {
+          "min": 6406.27,
+          "max": 6451.32,
+          "n_finite": 953
+        },
+        "Y_mm": {
+          "min": 6405.86,
+          "max": 6451.63,
+          "n_finite": 953
+        },
+        "Z_mm": {
+          "min": 6403.89,
+          "max": 6452.92,
+          "n_finite": 953
+        },
+        "StaticPressure_kPa": {
+          "min": 6402.03,
+          "max": 6453.75,
+          "n_finite": 953
+        },
+        "StaticTemperature_K": {
+          "min": 6401.66,
+          "max": 6453.94,
+          "n_finite": 953
+        }
+      }
+    },
+    {
+      "marker_pos": 70436,
+      "next_boundary": 73056,
+      "first_10_int32_after_marker": [
+        1134150961,
+        1134178904,
+        1134113969,
+        1134181455,
+        1134162021,
+        1134043312,
+        1134045353,
+        1134034016,
+        1133945909,
+        1133817634
+      ],
+      "n_int32_equals_1": 0,
+      "is_likely_zone_marker": false,
+      "is_likely_false_positive": true,
+      "n_pts_if_valid": null,
+      "data_start": null,
+      "validation": null
+    },
+    {
+      "marker_pos": 73056,
+      "next_boundary": 461572,
+      "first_10_int32_after_marker": [
+        1133754484,
+        1133619252,
+        1133489193,
+        1133377963,
+        1133339905,
+        1133417655,
+        1133435545,
+        1133297926,
+        1133177562,
+        1133159502
+      ],
+      "n_int32_equals_1": 0,
+      "is_likely_zone_marker": false,
+      "is_likely_false_positive": true,
+      "n_pts_if_valid": null,
+      "data_start": null,
+      "validation": null
+    },
+    {
+      "marker_pos": 461572,
+      "next_boundary": 522532,
+      "first_10_int32_after_marker": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "n_int32_equals_1": 18,
+      "is_likely_zone_marker": true,
+      "is_likely_false_positive": false,
+      "n_pts_if_valid": 841,
+      "data_start": 461980,
+      "validation": {
+        "X_mm": {
+          "min": 6392.95,
+          "max": 6457.67,
+          "n_finite": 841
+        },
+        "Y_mm": {
+          "min": 6392.95,
+          "max": 6457.67,
+          "n_finite": 841
+        },
+        "Z_mm": {
+          "min": 6392.95,
+          "max": 6457.67,
+          "n_finite": 841
+        },
+        "StaticPressure_kPa": {
+          "min": 6406.2,
+          "max": 6451.41,
+          "n_finite": 841
+        },
+        "StaticTemperature_K": {
+          "min": 6392.95,
+          "max": 6452.1,
+          "n_finite": 841
+        }
+      }
+    },
+    {
+      "marker_pos": 522532,
+      "next_boundary": 859868,
+      "first_10_int32_after_marker": [
+        1133894096,
+        1133911645,
+        1133935319,
+        1133948685,
+        1133971801,
+        1133983702,
+        1134019324,
+        1134087226,
+        1134074136,
+        1140402894
+      ],
+      "n_int32_equals_1": 0,
+      "is_likely_zone_marker": false,
+      "is_likely_false_positive": true,
+      "n_pts_if_valid": null,
+      "data_start": null,
+      "validation": null
+    },
+    {
+      "marker_pos": 859868,
+      "next_boundary": 1258164,
+      "first_10_int32_after_marker": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "n_int32_equals_1": 18,
+      "is_likely_zone_marker": true,
+      "is_likely_false_positive": false,
+      "n_pts_if_valid": 5526,
+      "data_start": 860292,
+      "validation": {
+        "X_mm": {
+          "min": -70.9,
+          "max": 6460.54,
+          "n_finite": 5526
+        },
+        "Y_mm": {
+          "min": -67.69,
+          "max": 380.95,
+          "n_finite": 5526
+        },
+        "Z_mm": {
+          "min": 327.85,
+          "max": 529.71,
+          "n_finite": 5526
+        },
+        "StaticPressure_kPa": {
+          "min": 330.21,
+          "max": 1362.77,
+          "n_finite": 5526
+        },
+        "StaticTemperature_K": {
+          "min": -1640.41,
+          "max": 1362.77,
+          "n_finite": 5526
+        }
+      }
+    }
+  ],
+  "true_zone_count": 3,
+  "false_positive_count": 3,
+  "ambiguous_count": 0,
+  "n_recoverable_zones": 3,
+  "recovery_possible": true,
+  "recovery_conclusion": "Full recovery requires pytecplot or knowledge of FEPolyhedral connectivity block sizes. False-positive 299.0 values in the connectivity tables make zone boundary identification unreliable.",
+  "recommendation": "Install pytecplot (requires Tecplot 360 EX licence) for correct zone parsing. File 2 Zone 5 (already extracted in Day 14) remains the only usable zone."
+}

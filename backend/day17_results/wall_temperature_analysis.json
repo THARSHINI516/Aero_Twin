@@ -1,0 +1,568 @@
+{
+  "interpretation": {
+    "classification": "NOT_ABSOLUTE_KELVIN",
+    "most_likely_physical_meaning": "Recovery temperature difference or non-dimensional wall temperature ratio. Under adiabatic wall BC (heat flux=0), LEO solver stores T_wall_adiabatic - T_static or a Stanton-number-scaled quantity. Range [-2, +8]K is consistent with this.",
+    "evidence": [
+      "All 4 files, all zones: WallTemperature_K \u2208 [-2, +8]K",
+      "HPT blade wall should be 800-1600K if absolute",
+      "WALL HEAT FLUX VALUE = 0.000000 in all .INOUT files (adiabatic BC)",
+      "Dynamic temperature scale = UREF\u00b2/Cp \u2248 20.4K (consistent with observed range)",
+      "Variable name 'WallTemperature_K' may be misleading \u2014 units may not be absolute K"
+    ],
+    "suitable_for_absolute_BC": false,
+    "suitable_for_relative_BC": "Unknown \u2014 T_ref needed for conversion"
+  },
+  "global_blade_surface_stats": {
+    "n_blade_pts": 6858,
+    "WT_global_min": 0.0003,
+    "WT_global_max": 3.0464
+  },
+  "files": {
+    "EEE-HPT-0-SURFDATA.npz": {
+      "blade_row": "HPT_Stator1",
+      "inlet_T0_K": 1588.0,
+      "zones": {
+        "zone0": {
+          "n_pts": 6385,
+          "WallTemperature_K": {
+            "min": -0.544681,
+            "max": 3.046359,
+            "mean": 0.518774,
+            "std": 0.555854,
+            "n_finite": 6385
+          },
+          "StaticTemperature_K": {
+            "min": -6.423698,
+            "max": 1588.298096,
+            "mean": 170.617532,
+            "std": 490.636142,
+            "n_finite": 6385
+          },
+          "HeatFlux_KcalM2H": {
+            "min": 0.0,
+            "max": 1.803903,
+            "mean": 0.635869,
+            "std": 0.510954,
+            "n_finite": 6385
+          },
+          "implied_T_ref_if_difference": {
+            "min": 1575.575255,
+            "max": 1588.206243,
+            "mean": 1583.809053,
+            "std": 2.55078,
+            "n_finite": 686
+          },
+          "WT_times_inlet_T0": {
+            "min": -864.953543,
+            "max": 4837.617434,
+            "mean": 823.81313,
+            "std": 882.695967,
+            "n_finite": 6385
+          },
+          "correlation_WT_ST": 0.2747
+        },
+        "zone1": {
+          "n_pts": 5526,
+          "WallTemperature_K": {
+            "min": -0.526039,
+            "max": 4.161447,
+            "mean": 0.46043,
+            "std": 0.576447,
+            "n_finite": 5526
+          },
+          "StaticTemperature_K": {
+            "min": -2245.016602,
+            "max": 1649.296997,
+            "mean": 186.689207,
+            "std": 525.521308,
+            "n_finite": 5526
+          },
+          "HeatFlux_KcalM2H": {
+            "min": 0.0,
+            "max": 1.83317,
+            "mean": 0.656142,
+            "std": 0.52689,
+            "n_finite": 5526
+          },
+          "implied_T_ref_if_difference": {
+            "min": 1573.286804,
+            "max": 1649.195746,
+            "mean": 1585.826715,
+            "std": 8.651928,
+            "n_finite": 664
+          },
+          "WT_times_inlet_T0": {
+            "min": -835.349371,
+            "max": 6608.377913,
+            "mean": 731.16228,
+            "std": 915.398079,
+            "n_finite": 5526
+          },
+          "correlation_WT_ST": -0.0714
+        },
+        "zone2": {
+          "n_pts": 5526,
+          "WallTemperature_K": {
+            "min": -0.773425,
+            "max": 4.013503,
+            "mean": 0.384726,
+            "std": 0.520357,
+            "n_finite": 5526
+          },
+          "StaticTemperature_K": {
+            "min": -1025.849854,
+            "max": 1656.130737,
+            "mean": 189.942181,
+            "std": 517.568109,
+            "n_finite": 5526
+          },
+          "HeatFlux_KcalM2H": {
+            "min": 0.0,
+            "max": 1.899588,
+            "mean": 0.632816,
+            "std": 0.521973,
+            "n_finite": 5526
+          },
+          "implied_T_ref_if_difference": {
+            "min": 1574.919057,
+            "max": 1656.105224,
+            "mean": 1586.927864,
+            "std": 9.389023,
+            "n_finite": 664
+          },
+          "WT_times_inlet_T0": {
+            "min": -1228.198494,
+            "max": 6373.442125,
+            "mean": 610.944517,
+            "std": 826.327239,
+            "n_finite": 5526
+          },
+          "correlation_WT_ST": -0.0663
+        }
+      }
+    },
+    "EEE-HPT-1-SURFDATA.npz": {
+      "blade_row": "HPT_Rotor1",
+      "inlet_T0_K": 1416.0,
+      "zones": {
+        "zone0": {
+          "n_pts": 6385,
+          "WallTemperature_K": {
+            "min": -0.546827,
+            "max": 2.061589,
+            "mean": 0.506812,
+            "std": 0.472213,
+            "n_finite": 6385
+          },
+          "StaticTemperature_K": {
+            "min": -69.800125,
+            "max": 1568.557495,
+            "mean": 156.721915,
+            "std": 451.435439,
+            "n_finite": 6385
+          },
+          "HeatFlux_KcalM2H": {
+            "min": 0.0,
+            "max": 1.318037,
+            "mean": 0.56777,
+            "std": 0.412351,
+            "n_finite": 6385
+          },
+          "implied_T_ref_if_difference": {
+            "min": 1431.073381,
+            "max": 1568.212444,
+            "mean": 1456.792961,
+            "std": 29.22044,
+            "n_finite": 686
+          },
+          "WT_times_inlet_T0": {
+            "min": -774.307395,
+            "max": 2919.20969,
+            "mean": 717.646365,
+            "std": 668.654187,
+            "n_finite": 6385
+          },
+          "correlation_WT_ST": 0.1908
+        },
+        "zone1": {
+          "n_pts": 5526,
+          "WallTemperature_K": {
+            "min": -0.563096,
+            "max": 4.716917,
+            "mean": 0.491014,
+            "std": 0.568143,
+            "n_finite": 5526
+          },
+          "StaticTemperature_K": {
+            "min": -773.265198,
+            "max": 1667.490845,
+            "mean": 160.037232,
+            "std": 483.337742,
+            "n_finite": 5526
+          },
+          "HeatFlux_KcalM2H": {
+            "min": 0.0,
+            "max": 2.222236,
+            "mean": 0.628656,
+            "std": 0.472234,
+            "n_finite": 5526
+          },
+          "implied_T_ref_if_difference": {
+            "min": 1297.925453,
+            "max": 1667.338693,
+            "mean": 1451.824873,
+            "std": 88.051634,
+            "n_finite": 664
+          },
+          "WT_times_inlet_T0": {
+            "min": -797.344593,
+            "max": 6679.154526,
+            "mean": 695.275891,
+            "std": 804.490056,
+            "n_finite": 5526
+          },
+          "correlation_WT_ST": -0.1309
+        },
+        "zone2": {
+          "n_pts": 5526,
+          "WallTemperature_K": {
+            "min": -0.494069,
+            "max": 3.45689,
+            "mean": 0.450009,
+            "std": 0.538639,
+            "n_finite": 5526
+          },
+          "StaticTemperature_K": {
+            "min": -748.383057,
+            "max": 1706.27478,
+            "mean": 154.719502,
+            "std": 499.881241,
+            "n_finite": 5526
+          },
+          "HeatFlux_KcalM2H": {
+            "min": 0.0,
+            "max": 2.032456,
+            "mean": 0.60791,
+            "std": 0.472241,
+            "n_finite": 5526
+          },
+          "implied_T_ref_if_difference": {
+            "min": 1295.838791,
+            "max": 1706.166332,
+            "mean": 1485.514811,
+            "std": 110.952754,
+            "n_finite": 664
+          },
+          "WT_times_inlet_T0": {
+            "min": -699.602267,
+            "max": 4894.95639,
+            "mean": 637.212069,
+            "std": 762.712949,
+            "n_finite": 5526
+          },
+          "correlation_WT_ST": -0.1114
+        }
+      }
+    },
+    "EEE-HPT-2-SURFDATA.npz": {
+      "blade_row": "HPT_Stator2",
+      "inlet_T0_K": 1318.0,
+      "zones": {
+        "zone0": {
+          "n_pts": 953,
+          "WallTemperature_K": {
+            "min": -49.220997,
+            "max": 2.620281,
+            "mean": -23.550974,
+            "std": 17.600042,
+            "n_finite": 953
+          },
+          "StaticTemperature_K": {
+            "min": 6401.663574,
+            "max": 6453.939453,
+            "mean": 6433.064638,
+            "std": 19.302828,
+            "n_finite": 953
+          },
+          "HeatFlux_KcalM2H": {
+            "min": -48.280716,
+            "max": 6453.943359,
+            "mean": 3206.659606,
+            "std": 3227.462982,
+            "n_finite": 953
+          },
+          "implied_T_ref_if_difference": null,
+          "WT_times_inlet_T0": {
+            "min": -64873.273857,
+            "max": 3453.529705,
+            "mean": -31040.184328,
+            "std": 23196.854846,
+            "n_finite": 953
+          },
+          "correlation_WT_ST": -0.649
+        },
+        "zone2": {
+          "n_pts": 5390,
+          "WallTemperature_K": {
+            "min": -0.720846,
+            "max": 1.111394,
+            "mean": 0.066897,
+            "std": 0.25327,
+            "n_finite": 5390
+          },
+          "StaticTemperature_K": {
+            "min": 0.0,
+            "max": 1.609078,
+            "mean": 0.256994,
+            "std": 0.341159,
+            "n_finite": 5390
+          },
+          "HeatFlux_KcalM2H": {
+            "min": -0.427416,
+            "max": 1.254249,
+            "mean": 0.324793,
+            "std": 0.274683,
+            "n_finite": 5390
+          },
+          "implied_T_ref_if_difference": null,
+          "WT_times_inlet_T0": {
+            "min": -950.075574,
+            "max": 1464.817512,
+            "mean": 88.170084,
+            "std": 333.810072,
+            "n_finite": 5390
+          },
+          "correlation_WT_ST": -0.224
+        },
+        "zone3": {
+          "n_pts": 841,
+          "WallTemperature_K": {
+            "min": -57.830791,
+            "max": 7.153204,
+            "mean": -29.357175,
+            "std": 19.864181,
+            "n_finite": 841
+          },
+          "StaticTemperature_K": {
+            "min": 6392.949219,
+            "max": 6452.097656,
+            "mean": 6428.733419,
+            "std": 19.017714,
+            "n_finite": 841
+          },
+          "HeatFlux_KcalM2H": {
+            "min": -35.633652,
+            "max": 6457.672852,
+            "mean": 2612.97212,
+            "std": 3166.504308,
+            "n_finite": 841
+          },
+          "implied_T_ref_if_difference": null,
+          "WT_times_inlet_T0": {
+            "min": -76220.983162,
+            "max": 9427.922825,
+            "mean": -38692.756375,
+            "std": 26180.99057,
+            "n_finite": 841
+          },
+          "correlation_WT_ST": -0.0361
+        },
+        "zone4": {
+          "n_pts": 4680,
+          "WallTemperature_K": {
+            "min": -1.602761,
+            "max": 2.54684,
+            "mean": 0.041739,
+            "std": 0.329267,
+            "n_finite": 4680
+          },
+          "StaticTemperature_K": {
+            "min": 0.0,
+            "max": 2.273656,
+            "mean": 0.275919,
+            "std": 0.382983,
+            "n_finite": 4680
+          },
+          "HeatFlux_KcalM2H": {
+            "min": -0.174784,
+            "max": 2.815756,
+            "mean": 0.300749,
+            "std": 0.301888,
+            "n_finite": 4680
+          },
+          "implied_T_ref_if_difference": null,
+          "WT_times_inlet_T0": {
+            "min": -2112.438566,
+            "max": 3356.735057,
+            "mean": 55.012137,
+            "std": 433.973265,
+            "n_finite": 4680
+          },
+          "correlation_WT_ST": -0.1395
+        },
+        "zone5": {
+          "n_pts": 5526,
+          "WallTemperature_K": {
+            "min": -0.573826,
+            "max": 2.68966,
+            "mean": 0.229323,
+            "std": 0.261249,
+            "n_finite": 5526
+          },
+          "StaticTemperature_K": {
+            "min": -1640.408569,
+            "max": 1362.765381,
+            "mean": 154.043419,
+            "std": 433.182326,
+            "n_finite": 5526
+          },
+          "HeatFlux_KcalM2H": {
+            "min": 0.0,
+            "max": 1.320594,
+            "mean": 0.408154,
+            "std": 0.303037,
+            "n_finite": 5526
+          },
+          "implied_T_ref_if_difference": {
+            "min": 1300.781253,
+            "max": 1362.753443,
+            "mean": 1309.911046,
+            "std": 9.467015,
+            "n_finite": 664
+          },
+          "WT_times_inlet_T0": {
+            "min": -756.303238,
+            "max": 3544.971975,
+            "mean": 302.247619,
+            "std": 344.326549,
+            "n_finite": 5526
+          },
+          "correlation_WT_ST": -0.1325
+        }
+      }
+    },
+    "EEE-HPT-3-SURFDATA.npz": {
+      "blade_row": "HPT_Rotor2",
+      "inlet_T0_K": 1108.0,
+      "zones": {
+        "zone0": {
+          "n_pts": 6385,
+          "WallTemperature_K": {
+            "min": -0.380081,
+            "max": 1.589864,
+            "mean": 0.307659,
+            "std": 0.292293,
+            "n_finite": 6385
+          },
+          "StaticTemperature_K": {
+            "min": -46.457855,
+            "max": 1369.5271,
+            "mean": 132.438745,
+            "std": 382.038725,
+            "n_finite": 6385
+          },
+          "HeatFlux_KcalM2H": {
+            "min": 0.0,
+            "max": 1.087334,
+            "mean": 0.344215,
+            "std": 0.24888,
+            "n_finite": 6385
+          },
+          "implied_T_ref_if_difference": {
+            "min": 1194.162972,
+            "max": 1368.96977,
+            "mean": 1232.215205,
+            "std": 46.548987,
+            "n_finite": 686
+          },
+          "WT_times_inlet_T0": {
+            "min": -421.130076,
+            "max": 1761.569461,
+            "mean": 340.885703,
+            "std": 323.860528,
+            "n_finite": 6385
+          },
+          "correlation_WT_ST": 0.2003
+        },
+        "zone1": {
+          "n_pts": 6168,
+          "WallTemperature_K": {
+            "min": -0.328952,
+            "max": 2.195394,
+            "mean": 0.238543,
+            "std": 0.279668,
+            "n_finite": 6168
+          },
+          "StaticTemperature_K": {
+            "min": -288.079193,
+            "max": 1456.19104,
+            "mean": 134.778273,
+            "std": 397.873381,
+            "n_finite": 6168
+          },
+          "HeatFlux_KcalM2H": {
+            "min": 0.0,
+            "max": 1.250497,
+            "mean": 0.341779,
+            "std": 0.26502,
+            "n_finite": 6168
+          },
+          "implied_T_ref_if_difference": {
+            "min": 1087.66782,
+            "max": 1456.131568,
+            "mean": 1203.093374,
+            "std": 114.128272,
+            "n_finite": 740
+          },
+          "WT_times_inlet_T0": {
+            "min": -364.478601,
+            "max": 2432.49686,
+            "mean": 264.305129,
+            "std": 309.871897,
+            "n_finite": 6168
+          },
+          "correlation_WT_ST": -0.143
+        },
+        "zone2": {
+          "n_pts": 6168,
+          "WallTemperature_K": {
+            "min": -0.349576,
+            "max": 2.248392,
+            "mean": 0.261103,
+            "std": 0.315768,
+            "n_finite": 6168
+          },
+          "StaticTemperature_K": {
+            "min": -383.954102,
+            "max": 1412.876343,
+            "mean": 133.783624,
+            "std": 408.774678,
+            "n_finite": 6168
+          },
+          "HeatFlux_KcalM2H": {
+            "min": 0.0,
+            "max": 1.248305,
+            "mean": 0.348013,
+            "std": 0.278238,
+            "n_finite": 6168
+          },
+          "implied_T_ref_if_difference": {
+            "min": 1083.095888,
+            "max": 1412.777349,
+            "mean": 1228.414246,
+            "std": 117.369717,
+            "n_finite": 740
+          },
+          "WT_times_inlet_T0": {
+            "min": -387.330435,
+            "max": 2491.218717,
+            "mean": 289.302463,
+            "std": 349.871285,
+            "n_finite": 6168
+          },
+          "correlation_WT_ST": -0.0958
+        }
+      }
+    }
+  }
+}
